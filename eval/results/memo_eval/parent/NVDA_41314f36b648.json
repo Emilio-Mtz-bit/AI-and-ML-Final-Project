@@ -1,0 +1,358 @@
+{
+ "ticker": "NVDA",
+ "cache_key": "NVDA_41314f36b648",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-01-25",
+  "clusters": "2026-01-25",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2027,
+    "fiscal_period": "Q2",
+    "period_end": "2026-07-26",
+    "filed_date": "2026-08-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-01-25",
+    "filed_date": "2026-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 14870,
+  "output_tokens": 3057,
+  "cost_usd_estimate": 0.1206,
+  "seconds": 23.9,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:17:18+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "NVIDIA (NVDA) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\"",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Micron Technology (MU), Western Digital (WDC), Arista Networks (ANET), Lam Research (LRCX) and Palantir (PLTR).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal year 2026, on revenue of $215.9B; filings used are the FY2026 10-K (period ended January 25, 2026) and the Q2 FY2027 10-Q (period ended July 26, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:NVDA_10K_FY2026_MDA_019",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with operating margin of 60.4% versus a 34.2% median and net margin of 55.6% versus 34.4%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are at the top of the cluster, with return on equity of 76.3% versus a 20.7% median and return on assets of 58.1% versus 17.4%, though both are below their 2025 levels.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 65.5% exceeds the 41.7% cluster median but has slowed from 125.8% in 2024 and 114.2% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 71.1% trails the 80.2% cluster median, though it is above the 64.1% nearest-peer median, and it fell from 75.0% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage and liquidity ratios rank as worse than the cluster, with debt/equity of 0.05x versus 0.00x and a current ratio of 3.91x versus 7.24x, although debt/equity fell from 0.23x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The Q2 FY2027 10-Q highlights export-control risk, including uncertain replacement rules and pending legislation such as the GAIN AI Act and RASA that could materially affect the business.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007"
+    ]
+   },
+   {
+    "text": "The 10-K also flags geopolitical and disruption risk, with component manufacturing and final assembly concentrated in areas including China, Hong Kong, Israel, Korea and Taiwan.",
+    "citations": [
+     "P:NVDA_10K_FY2026_1A_027"
+    ]
+   },
+   {
+    "text": "As of July 26, 2026, cash, cash equivalents and marketable debt securities were $56,586 million, versus $49,670 million at January 25, 2026, plus $42.8 billion of marketable equity securities.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   },
+   {
+    "text": "As of July 26, 2026, NVIDIA had $33.5 billion of senior notes outstanding and nothing drawn on a $25.0 billion commercial paper program, and management believes liquidity is sufficient for at least twelve months.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Supply and capacity commitments rose from $119 billion to $279 billion as of July 26, 2026, and new SB Energy guarantees are capped at $105 billion in the aggregate.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The peer-cluster fit has low reliability and the company is flagged as a density outlier, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder and should not be read as a signal about the company's credit health.",
+    "citations": [
+     "T:distress"
+    ]
+   },
+   {
+    "text": "Rapidly growing off-balance-sheet exposure merits monitoring, including $279 billion of supply commitments, guarantees capped at $105 billion, and equity investment commitments of $25 billion as of July 26, 2026.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   },
+   {
+    "text": "The decline in gross margin to 71.1% and slowing revenue growth to 65.5% are trends to track against peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the $279 billion in supply and capacity commitments is non-cancellable, and how would it behave if demand slowed?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   },
+   {
+    "text": "What is the realistic loss exposure under the SB Energy and other land, power and shell guarantees, given dependence on OpenAI and early-stage partners?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005",
+     "P:NVDA_10K_FY2026_MDA_002"
+    ]
+   },
+   {
+    "text": "How do extended payment terms with large customers affect receivables quality and operating cash conversion in coming quarters?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "NVIDIA (NVDA) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\"",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Micron Technology (MU), Western Digital (WDC), Arista Networks (ANET), Lam Research (LRCX) and Palantir (PLTR).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal year 2026, on revenue of $215.9B; filings used are the FY2026 10-K (period ended January 25, 2026) and the Q2 FY2027 10-Q (period ended July 26, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:NVDA_10K_FY2026_MDA_019",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with operating margin of 60.4% versus a 34.2% median and net margin of 55.6% versus 34.4%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are at the top of the cluster, with return on equity of 76.3% versus a 20.7% median and return on assets of 58.1% versus 17.4%, though both are below their 2025 levels.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 65.5% exceeds the 41.7% cluster median but has slowed from 125.8% in 2024 and 114.2% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 71.1% trails the 80.2% cluster median, though it is above the 64.1% nearest-peer median, and it fell from 75.0% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage and liquidity ratios rank as worse than the cluster, with debt/equity of 0.05x versus 0.00x and a current ratio of 3.91x versus 7.24x, although debt/equity fell from 0.23x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The Q2 FY2027 10-Q highlights export-control risk, including uncertain replacement rules and pending legislation such as the GAIN AI Act and RASA that could materially affect the business.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007"
+    ]
+   },
+   {
+    "text": "The 10-K also flags geopolitical and disruption risk, with component manufacturing and final assembly concentrated in areas including China, Hong Kong, Israel, Korea and Taiwan.",
+    "citations": [
+     "P:NVDA_10K_FY2026_1A_027"
+    ]
+   },
+   {
+    "text": "As of July 26, 2026, cash, cash equivalents and marketable debt securities were $56,586 million, versus $49,670 million at January 25, 2026, plus $42.8 billion of marketable equity securities.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   },
+   {
+    "text": "As of July 26, 2026, NVIDIA had $33.5 billion of senior notes outstanding and nothing drawn on a $25.0 billion commercial paper program, and management believes liquidity is sufficient for at least twelve months.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Supply and capacity commitments rose from $119 billion to $279 billion as of July 26, 2026, and new SB Energy guarantees are capped at $105 billion in the aggregate.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The peer-cluster fit has low reliability and the company is flagged as a density outlier, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder and should not be read as a signal about the company's credit health.",
+    "citations": [
+     "T:distress"
+    ]
+   },
+   {
+    "text": "Rapidly growing off-balance-sheet exposure merits monitoring, including $279 billion of supply commitments, guarantees capped at $105 billion, and equity investment commitments of $25 billion as of July 26, 2026.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   },
+   {
+    "text": "The decline in gross margin to 71.1% and slowing revenue growth to 65.5% are trends to track against peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the $279 billion in supply and capacity commitments is non-cancellable, and how would it behave if demand slowed?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ]
+   },
+   {
+    "text": "What is the realistic loss exposure under the SB Energy and other land, power and shell guarantees, given dependence on OpenAI and early-stage partners?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005",
+     "P:NVDA_10K_FY2026_MDA_002"
+    ]
+   },
+   {
+    "text": "How do extended payment terms with large customers affect receivables quality and operating cash conversion in coming quarters?",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: NVIDIA (NVDA)\n\n*Ratios: fiscal year ending 2026-01-25. Filings: 10-Q Q2 2027 (period ending 2026-07-26, filed 2026-08-26); 10-K FY 2026 (period ending 2026-01-25, filed 2026-02-25).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- NVIDIA (NVDA) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\" [T:ratios] [T:peers]\n- Its nearest peers are Micron Technology (MU), Western Digital (WDC), Arista Networks (ANET), Lam Research (LRCX) and Palantir (PLTR). [T:peers]\n- Ratios cover fiscal year 2026, on revenue of $215.9B; filings used are the FY2026 10-K (period ended January 25, 2026) and the Q2 FY2027 10-Q (period ended July 26, 2026). [T:ratios] [P:NVDA_10K_FY2026_MDA_019] [P:NVDA_10Q_FY2027Q2_MDA_022]\n\n## Position vs. peers\n- Profitability is well above the cluster, with operating margin of 60.4% versus a 34.2% median and net margin of 55.6% versus 34.4%. [T:ratios]\n- Returns are at the top of the cluster, with return on equity of 76.3% versus a 20.7% median and return on assets of 58.1% versus 17.4%, though both are below their 2025 levels. [T:ratios]\n- Revenue growth of 65.5% exceeds the 41.7% cluster median but has slowed from 125.8% in 2024 and 114.2% in 2025. [T:ratios]\n- Gross margin of 71.1% trails the 80.2% cluster median, though it is above the 64.1% nearest-peer median, and it fell from 75.0% in 2025. [T:ratios]\n- Leverage and liquidity ratios rank as worse than the cluster, with debt/equity of 0.05x versus 0.00x and a current ratio of 3.91x versus 7.24x, although debt/equity fell from 0.23x in 2024. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The Q2 FY2027 10-Q highlights export-control risk, including uncertain replacement rules and pending legislation such as the GAIN AI Act and RASA that could materially affect the business. [P:NVDA_10Q_FY2027Q2_1A_007]\n- The 10-K also flags geopolitical and disruption risk, with component manufacturing and final assembly concentrated in areas including China, Hong Kong, Israel, Korea and Taiwan. [P:NVDA_10K_FY2026_1A_027]\n- As of July 26, 2026, cash, cash equivalents and marketable debt securities were $56,586 million, versus $49,670 million at January 25, 2026, plus $42.8 billion of marketable equity securities. [P:NVDA_10Q_FY2027Q2_MDA_021] [P:NVDA_10Q_FY2027Q2_MDA_022]\n- As of July 26, 2026, NVIDIA had $33.5 billion of senior notes outstanding and nothing drawn on a $25.0 billion commercial paper program, and management believes liquidity is sufficient for at least twelve months. [P:NVDA_10Q_FY2027Q2_1A_007] [P:NVDA_10Q_FY2027Q2_MDA_022]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- Supply and capacity commitments rose from $119 billion to $279 billion as of July 26, 2026, and new SB Energy guarantees are capped at $105 billion in the aggregate. [P:NVDA_10Q_FY2027Q2_MDA_005]\n\n## What to watch\n- The peer-cluster fit has low reliability and the company is flagged as a density outlier, so comparisons should rely on the nearest peers rather than the cluster label. [T:peers]\n- The risk score is a placeholder and should not be read as a signal about the company's credit health. [T:distress]\n- Rapidly growing off-balance-sheet exposure merits monitoring, including $279 billion of supply commitments, guarantees capped at $105 billion, and equity investment commitments of $25 billion as of July 26, 2026. [P:NVDA_10Q_FY2027Q2_MDA_005]\n- The decline in gross margin to 71.1% and slowing revenue growth to 65.5% are trends to track against peers. [T:ratios]\n\n## Open questions\n- How much of the $279 billion in supply and capacity commitments is non-cancellable, and how would it behave if demand slowed? [P:NVDA_10Q_FY2027Q2_MDA_005]\n- What is the realistic loss exposure under the SB Energy and other land, power and shell guarantees, given dependence on OpenAI and early-stage partners? [P:NVDA_10Q_FY2027Q2_MDA_005] [P:NVDA_10K_FY2026_MDA_002]\n- How do extended payment terms with large customers affect receivables quality and operating cash conversion in coming quarters? [P:NVDA_10Q_FY2027Q2_MDA_021]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

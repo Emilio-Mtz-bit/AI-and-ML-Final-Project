@@ -1,0 +1,362 @@
+{
+ "ticker": "LAZR",
+ "cache_key": "LAZR_70ea2bbc13e0",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2024-12-31",
+  "clusters": "2024-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2025,
+    "fiscal_period": "Q3",
+    "period_end": "2025-09-30",
+    "filed_date": "2025-11-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758057/000175805725000018/lazr-20250930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2024,
+    "fiscal_period": "FY",
+    "period_end": "2024-12-31",
+    "filed_date": "2025-03-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758057/000162828025015432/lazr-20241231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 12003,
+  "output_tokens": 2796,
+  "cost_usd_estimate": 0.1039,
+  "seconds": 22.1,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:18:20+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Luminar Technologies (LAZR) is classified in Automotive Parts & Equipment and was assigned afterwards to the 20-company \"High-investment growth software\" cluster, as a test case not used to fit the clusters.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are C3.ai (AI), Synaptics (SYNA), Snap (SNAP), Fastly (FSLY) and Unity Software (U).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2024, and the filings are the FY2024 10-K and the Q3 2025 10-Q, using only data and filings published before 2025-12-01.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:LAZR_10K_FY2024_MDA_023",
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is far below the cluster in 2024, with an operating margin of -577.0% versus a cluster median of 2.6%, though it improved from -1087.0% in 2022.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin was -34.1% against a cluster median of 77.0%, improving from -148.1% in 2022, while free-cash-flow margin was -373.7% versus 24.3%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / assets reached 137.1% versus a cluster median of 1.8%, rising from 89.1% in 2022 and 120.1% in 2023, and interest coverage was -16.1x versus 35.6x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 4.05x is better than the 1.69x cluster median, but it declined from 7.15x in 2022.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth slowed to 8.1% from 71.5% in 2023, below the 13.4% cluster median, and ROE and debt/equity are not meaningful because shareholders' equity is negative.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Going-concern language was found: as of the Q3 2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern for at least twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_GC_002",
+     "P:LAZR_10Q_FY2025Q3_GC_007"
+    ]
+   },
+   {
+    "text": "The 10-Q states that without additional cash it will not meet operating and liquidity needs during the first quarter of 2026 and may breach the minimum liquidity covenant before the end of the fourth quarter of 2025.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "The company says it may need to curtail or cease operations and/or potentially seek relief under the U.S. Bankruptcy Code, while exploring a capital restructuring, capital raises or a potential asset sale.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "As of September 30, 2025, the company reported an accumulated deficit of $2.3 billion and expects continued operating losses for at least the foreseeable future.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Risk factors note curtailed supplier payments, stopped payments related to Iris LiDAR products for Volvo amid an ongoing dispute, and possible loss of trade credit and key employees.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ]
+   },
+   {
+    "text": "The outlook search gave only a weak match; the 10-Q describes a wind-down of the data and insurance businesses expected to cut operating expenses by approximately $31.6 million on a full-year run-rate basis.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The top priority is the red flag on going-concern language, tied to near-term funding needs, a possible minimum liquidity covenant breach and the outcome of the restructuring process.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "The management outlook produced only a weak match in the filings and needs analyst review.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Cluster fit has low reliability because the company is far from every cluster centre, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder from an undefined model and says nothing about the company itself.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "Did the company breach the minimum liquidity covenant under the 2030 Convertible Notes and Senior Notes indentures before the end of the fourth quarter of 2025?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "What terms, if any, has the capital restructuring or potential asset sale process produced, and how would existing holders be affected?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004",
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "How material is the Volvo dispute to revenue and supplier relationships, given the stopped payments on Iris LiDAR products?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Luminar Technologies (LAZR) is classified in Automotive Parts & Equipment and was assigned afterwards to the 20-company \"High-investment growth software\" cluster, as a test case not used to fit the clusters.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are C3.ai (AI), Synaptics (SYNA), Snap (SNAP), Fastly (FSLY) and Unity Software (U).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2024, and the filings are the FY2024 10-K and the Q3 2025 10-Q, using only data and filings published before 2025-12-01.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:LAZR_10K_FY2024_MDA_023",
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is far below the cluster in 2024, with an operating margin of -577.0% versus a cluster median of 2.6%, though it improved from -1087.0% in 2022.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin was -34.1% against a cluster median of 77.0%, improving from -148.1% in 2022, while free-cash-flow margin was -373.7% versus 24.3%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / assets reached 137.1% versus a cluster median of 1.8%, rising from 89.1% in 2022 and 120.1% in 2023, and interest coverage was -16.1x versus 35.6x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 4.05x is better than the 1.69x cluster median, but it declined from 7.15x in 2022.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth slowed to 8.1% from 71.5% in 2023, below the 13.4% cluster median, and ROE and debt/equity are not meaningful because shareholders' equity is negative.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Going-concern language was found: as of the Q3 2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern for at least twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_GC_002",
+     "P:LAZR_10Q_FY2025Q3_GC_007"
+    ]
+   },
+   {
+    "text": "The 10-Q states that without additional cash it will not meet operating and liquidity needs during the first quarter of 2026 and may breach the minimum liquidity covenant before the end of the fourth quarter of 2025.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "The company says it may need to curtail or cease operations and/or potentially seek relief under the U.S. Bankruptcy Code, while exploring a capital restructuring, capital raises or a potential asset sale.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "As of September 30, 2025, the company reported an accumulated deficit of $2.3 billion and expects continued operating losses for at least the foreseeable future.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Risk factors note curtailed supplier payments, stopped payments related to Iris LiDAR products for Volvo amid an ongoing dispute, and possible loss of trade credit and key employees.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ]
+   },
+   {
+    "text": "The outlook search gave only a weak match; the 10-Q describes a wind-down of the data and insurance businesses expected to cut operating expenses by approximately $31.6 million on a full-year run-rate basis.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The top priority is the red flag on going-concern language, tied to near-term funding needs, a possible minimum liquidity covenant breach and the outcome of the restructuring process.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "The management outlook produced only a weak match in the filings and needs analyst review.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Cluster fit has low reliability because the company is far from every cluster centre, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder from an undefined model and says nothing about the company itself.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "Did the company breach the minimum liquidity covenant under the 2030 Convertible Notes and Senior Notes indentures before the end of the fourth quarter of 2025?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "What terms, if any, has the capital restructuring or potential asset sale process produced, and how would existing holders be affected?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004",
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ]
+   },
+   {
+    "text": "How material is the Volvo dispute to revenue and supplier relationships, given the stopped payments on Iris LiDAR products?",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Luminar Technologies (LAZR)\n\n*Ratios: fiscal year ending 2024-12-31. Filings: 10-Q Q3 2025 (period ending 2025-09-30, filed 2025-11-13); 10-K FY 2024 (period ending 2024-12-31, filed 2025-03-28).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Luminar Technologies (LAZR) is classified in Automotive Parts & Equipment and was assigned afterwards to the 20-company \"High-investment growth software\" cluster, as a test case not used to fit the clusters. [T:peers]\n- Its nearest peers are C3.ai (AI), Synaptics (SYNA), Snap (SNAP), Fastly (FSLY) and Unity Software (U). [T:peers]\n- Ratios cover fiscal 2024, and the filings are the FY2024 10-K and the Q3 2025 10-Q, using only data and filings published before 2025-12-01. [T:ratios] [T:checklist] [P:LAZR_10K_FY2024_MDA_023] [P:LAZR_10Q_FY2025Q3_MDA_034]\n\n## Position vs. peers\n- Profitability is far below the cluster in 2024, with an operating margin of -577.0% versus a cluster median of 2.6%, though it improved from -1087.0% in 2022. [T:ratios]\n- Gross margin was -34.1% against a cluster median of 77.0%, improving from -148.1% in 2022, while free-cash-flow margin was -373.7% versus 24.3%. [T:ratios]\n- Debt / assets reached 137.1% versus a cluster median of 1.8%, rising from 89.1% in 2022 and 120.1% in 2023, and interest coverage was -16.1x versus 35.6x. [T:ratios]\n- The current ratio of 4.05x is better than the 1.69x cluster median, but it declined from 7.15x in 2022. [T:ratios]\n- Revenue growth slowed to 8.1% from 71.5% in 2023, below the 13.4% cluster median, and ROE and debt/equity are not meaningful because shareholders' equity is negative. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- Going-concern language was found: as of the Q3 2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern for at least twelve months. [T:checklist] [P:LAZR_10Q_FY2025Q3_GC_002] [P:LAZR_10Q_FY2025Q3_GC_007]\n- The 10-Q states that without additional cash it will not meet operating and liquidity needs during the first quarter of 2026 and may breach the minimum liquidity covenant before the end of the fourth quarter of 2025. [P:LAZR_10Q_FY2025Q3_MDA_037]\n- The company says it may need to curtail or cease operations and/or potentially seek relief under the U.S. Bankruptcy Code, while exploring a capital restructuring, capital raises or a potential asset sale. [P:LAZR_10Q_FY2025Q3_MDA_037]\n- As of September 30, 2025, the company reported an accumulated deficit of $2.3 billion and expects continued operating losses for at least the foreseeable future. [P:LAZR_10Q_FY2025Q3_MDA_034]\n- Risk factors note curtailed supplier payments, stopped payments related to Iris LiDAR products for Volvo amid an ongoing dispute, and possible loss of trade credit and key employees. [P:LAZR_10Q_FY2025Q3_1A_004]\n- The outlook search gave only a weak match; the 10-Q describes a wind-down of the data and insurance businesses expected to cut operating expenses by approximately $31.6 million on a full-year run-rate basis. [T:checklist] [P:LAZR_10Q_FY2025Q3_MDA_005]\n\n## What to watch\n- The top priority is the red flag on going-concern language, tied to near-term funding needs, a possible minimum liquidity covenant breach and the outcome of the restructuring process. [T:checklist] [P:LAZR_10Q_FY2025Q3_MDA_037]\n- The management outlook produced only a weak match in the filings and needs analyst review. [T:checklist]\n- Cluster fit has low reliability because the company is far from every cluster centre, so comparisons should rely on the nearest peers rather than the cluster label. [T:peers]\n- The risk score is a placeholder from an undefined model and says nothing about the company itself. [T:distress]\n\n## Open questions\n- Did the company breach the minimum liquidity covenant under the 2030 Convertible Notes and Senior Notes indentures before the end of the fourth quarter of 2025? [P:LAZR_10Q_FY2025Q3_MDA_037]\n- What terms, if any, has the capital restructuring or potential asset sale process produced, and how would existing holders be affected? [P:LAZR_10Q_FY2025Q3_1A_004] [P:LAZR_10Q_FY2025Q3_MDA_037]\n- How material is the Volvo dispute to revenue and supplier relationships, given the stopped payments on Iris LiDAR products? [P:LAZR_10Q_FY2025Q3_1A_004]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

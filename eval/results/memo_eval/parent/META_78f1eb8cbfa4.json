@@ -1,0 +1,346 @@
+{
+ "ticker": "META",
+ "cache_key": "META_78f1eb8cbfa4",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-31",
+  "clusters": "2025-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-31",
+    "filed_date": "2026-01-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 15602,
+  "output_tokens": 2828,
+  "cost_usd_estimate": 0.119,
+  "seconds": 23.7,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:19:13+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Meta Platforms (META) is an Interactive Media & Services company placed in the 33-member \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Cadence Design Systems, Intuit, Broadcom, Nutanix and Autodesk.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 41.4% compares with a 27.4% cluster median (94th percentile), after moving from 34.7% in 2023 to 42.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 82.0% and revenue growth of 22.2% are both better than the cluster medians of 64.3% and 14.0%, and both rose each year shown.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 2.60x is above the 1.72x cluster median, though down from 2.98x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median but still assessed as in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Main risks include heavy AI and Reality Labs spending; Reality Labs reduced operating profit by approximately $12.78 billion in the nine months ended September 30, 2026, versus approximately $19.19 billion for full-year 2025.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10K_FY2025_1A_041"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, Meta had $454.52 billion of non-cancelable contractual commitments, mostly tied to third-party cloud capacity and technical infrastructure, plus roughly $355.73 billion of leases not yet commenced.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, up from $81.59 billion as of December 31, 2025, and $10.80 billion of money market funds was reclassified as restricted.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ]
+   },
+   {
+    "text": "Notes outstanding totaled $84.00 billion as of September 30, 2026, with $2.75 billion maturing in August 2027, and management expects available funds to be sufficient over the next 12 months and beyond.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management cites macroeconomic and geopolitical uncertainty and lower Reels monetization, expects 2026 Reality Labs operating losses of about $18 billion to $19 billion, and plans a non-voting Class C share recapitalization effective January 2027.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The key item to monitor is rising leverage alongside very large infrastructure commitments, as debt/equity reached 0.27x and the company expects to keep raising capital through debt, equity or other financing.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin dropped to 22.9% in 2025 while capital expenditures reached $85.82 billion in the first nine months of 2026, so cash conversion merits attention.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   },
+   {
+    "text": "The only screen flag concerns the placeholder risk score, which reflects model status rather than any finding about Meta.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $121.41 billion of contractual commitments due in 2027 be funded relative to operating cash flow and planned debt or Class C equity issuance?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Could the Class C recapitalization face stockholder litigation, and how dilutive might future Class C equity offerings be?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "What drove the fiscal 2025 decline in free-cash-flow margin, and has the trend continued through 2026?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Meta Platforms (META) is an Interactive Media & Services company placed in the 33-member \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Cadence Design Systems, Intuit, Broadcom, Nutanix and Autodesk.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 41.4% compares with a 27.4% cluster median (94th percentile), after moving from 34.7% in 2023 to 42.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 82.0% and revenue growth of 22.2% are both better than the cluster medians of 64.3% and 14.0%, and both rose each year shown.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 2.60x is above the 1.72x cluster median, though down from 2.98x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median but still assessed as in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Main risks include heavy AI and Reality Labs spending; Reality Labs reduced operating profit by approximately $12.78 billion in the nine months ended September 30, 2026, versus approximately $19.19 billion for full-year 2025.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10K_FY2025_1A_041"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, Meta had $454.52 billion of non-cancelable contractual commitments, mostly tied to third-party cloud capacity and technical infrastructure, plus roughly $355.73 billion of leases not yet commenced.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, up from $81.59 billion as of December 31, 2025, and $10.80 billion of money market funds was reclassified as restricted.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ]
+   },
+   {
+    "text": "Notes outstanding totaled $84.00 billion as of September 30, 2026, with $2.75 billion maturing in August 2027, and management expects available funds to be sufficient over the next 12 months and beyond.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management cites macroeconomic and geopolitical uncertainty and lower Reels monetization, expects 2026 Reality Labs operating losses of about $18 billion to $19 billion, and plans a non-voting Class C share recapitalization effective January 2027.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The key item to monitor is rising leverage alongside very large infrastructure commitments, as debt/equity reached 0.27x and the company expects to keep raising capital through debt, equity or other financing.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin dropped to 22.9% in 2025 while capital expenditures reached $85.82 billion in the first nine months of 2026, so cash conversion merits attention.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   },
+   {
+    "text": "The only screen flag concerns the placeholder risk score, which reflects model status rather than any finding about Meta.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $121.41 billion of contractual commitments due in 2027 be funded relative to operating cash flow and planned debt or Class C equity issuance?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Could the Class C recapitalization face stockholder litigation, and how dilutive might future Class C equity offerings be?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "What drove the fiscal 2025 decline in free-cash-flow margin, and has the trend continued through 2026?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Meta Platforms (META)\n\n*Ratios: fiscal year ending 2025-12-31. Filings: 10-Q Q3 2026 (period ending 2026-09-30, filed 2026-10-22); 10-K FY 2025 (period ending 2025-12-31, filed 2026-01-29).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Meta Platforms (META) is an Interactive Media & Services company placed in the 33-member \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets. [T:peers]\n- Its nearest peers are Cadence Design Systems, Intuit, Broadcom, Nutanix and Autodesk. [T:peers]\n- Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026. [T:ratios] [P:META_10K_FY2025_MDA_003] [P:META_10Q_FY2026Q3_MDA_031]\n\n## Position vs. peers\n- Operating margin of 41.4% compares with a 27.4% cluster median (94th percentile), after moving from 34.7% in 2023 to 42.2% in 2024. [T:ratios]\n- Gross margin of 82.0% and revenue growth of 22.2% are both better than the cluster medians of 64.3% and 14.0%, and both rose each year shown. [T:ratios]\n- The current ratio of 2.60x is above the 1.72x cluster median, though down from 2.98x in 2024. [T:ratios]\n- Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median but still assessed as in line with peers. [T:ratios]\n- Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- Main risks include heavy AI and Reality Labs spending; Reality Labs reduced operating profit by approximately $12.78 billion in the nine months ended September 30, 2026, versus approximately $19.19 billion for full-year 2025. [P:META_10Q_FY2026Q3_MDA_009] [P:META_10K_FY2025_1A_041]\n- As of September 30, 2026, Meta had $454.52 billion of non-cancelable contractual commitments, mostly tied to third-party cloud capacity and technical infrastructure, plus roughly $355.73 billion of leases not yet commenced. [P:META_10Q_FY2026Q3_MDA_034] [P:META_10Q_FY2026Q3_1A_005]\n- Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, up from $81.59 billion as of December 31, 2025, and $10.80 billion of money market funds was reclassified as restricted. [P:META_10Q_FY2026Q3_MDA_031] [P:META_10K_FY2025_MDA_035]\n- Notes outstanding totaled $84.00 billion as of September 30, 2026, with $2.75 billion maturing in August 2027, and management expects available funds to be sufficient over the next 12 months and beyond. [P:META_10Q_FY2026Q3_MDA_034]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- Management cites macroeconomic and geopolitical uncertainty and lower Reels monetization, expects 2026 Reality Labs operating losses of about $18 billion to $19 billion, and plans a non-voting Class C share recapitalization effective January 2027. [P:META_10Q_FY2026Q3_MDA_009] [P:META_10Q_FY2026Q3_1A_005]\n\n## What to watch\n- The key item to monitor is rising leverage alongside very large infrastructure commitments, as debt/equity reached 0.27x and the company expects to keep raising capital through debt, equity or other financing. [T:ratios] [P:META_10Q_FY2026Q3_MDA_034]\n- Free-cash-flow margin dropped to 22.9% in 2025 while capital expenditures reached $85.82 billion in the first nine months of 2026, so cash conversion merits attention. [T:ratios] [P:META_10Q_FY2026Q3_MDA_031]\n- The only screen flag concerns the placeholder risk score, which reflects model status rather than any finding about Meta. [T:distress]\n\n## Open questions\n- How will the $121.41 billion of contractual commitments due in 2027 be funded relative to operating cash flow and planned debt or Class C equity issuance? [P:META_10Q_FY2026Q3_MDA_034]\n- Could the Class C recapitalization face stockholder litigation, and how dilutive might future Class C equity offerings be? [P:META_10Q_FY2026Q3_1A_005]\n- What drove the fiscal 2025 decline in free-cash-flow margin, and has the trend continued through 2026?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

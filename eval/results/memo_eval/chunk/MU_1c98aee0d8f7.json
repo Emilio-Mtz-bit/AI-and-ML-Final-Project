@@ -1,0 +1,344 @@
+{
+ "ticker": "MU",
+ "cache_key": "MU_1c98aee0d8f7",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-09-03",
+  "clusters": "2026-09-03",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-09-03",
+    "filed_date": "2026-10-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10745,
+  "output_tokens": 2366,
+  "cost_usd_estimate": 0.0903,
+  "seconds": 19.4,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:20:44+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Micron Technology (MU) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\"",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are NVIDIA (NVDA), Arista Networks (ANET), Western Digital (WDC), Palantir (PLTR) and Analog Devices (ADI).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026, ended September 3, 2026, and passages come from the FY2026 10-K filed October 9, 2026, with no 10-Q filed after it.",
+    "citations": [
+     "T:ratios",
+     "T:checklist"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 74.6% versus a cluster median of 34.2%, up from 5.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 63.8% and return on equity of 61.4% compare with cluster medians of 34.4% and 20.7%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth reached 256.3% in 2026 against a cluster median of 41.7%, after 61.6% in 2024 and 48.9% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 3.31x is below the cluster median of 7.24x but close to the nearest-peer median of 3.05x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 44.3% sits slightly below the 45.9% cluster median, while debt to equity fell to 0.02x from 0.25x in 2024, against a cluster median of 0.00x.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is still a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K warns that economic downturns could reduce demand for memory and storage, causing significant decreases in average selling prices and product sales.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_030"
+    ]
+   },
+   {
+    "text": "Other cited risks include government incentives that are subject to reduction, termination or clawback, and intellectual property claims that could bring significant costs.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_023",
+     "P:MU_10K_FY2026_1A_058"
+    ]
+   },
+   {
+    "text": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, compared with $11.94 billion as of August 28, 2025.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ]
+   },
+   {
+    "text": "In 2026 Micron made $10.04 billion of debt repayments and received $12.75 billion of customer contract liability deposits on strategic customer agreements.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects take-or-pay strategic customer agreements to yield gross margins, even at floor pricing, \"meaningfully above our peak quarterly margins in any past cycle.\"",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "No red flags were raised, and the placeholder risk score reflects a model still in development rather than a concern about the company.",
+    "citations": [
+     "T:distress",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Micron ranks in the bottom quartile of its cluster on free-cash-flow margin, debt to equity, debt to assets and current ratio.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Management notes that cash generated from operations is highly dependent on selling prices, which can vary significantly from period to period.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of fiscal 2026 revenue and gross margin is covered by take-or-pay strategic customer agreements, and where do the price bands sit?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ]
+   },
+   {
+    "text": "What are the repayment or performance obligations attached to the $12.75 billion of customer contract liability deposits?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018"
+    ]
+   },
+   {
+    "text": "How exposed are current margins to a reversal in average selling prices, given the 2023 inventory write-down history?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_004"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Micron Technology (MU) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\"",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are NVIDIA (NVDA), Arista Networks (ANET), Western Digital (WDC), Palantir (PLTR) and Analog Devices (ADI).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026, ended September 3, 2026, and passages come from the FY2026 10-K filed October 9, 2026, with no 10-Q filed after it.",
+    "citations": [
+     "T:ratios",
+     "T:checklist"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 74.6% versus a cluster median of 34.2%, up from 5.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 63.8% and return on equity of 61.4% compare with cluster medians of 34.4% and 20.7%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth reached 256.3% in 2026 against a cluster median of 41.7%, after 61.6% in 2024 and 48.9% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 3.31x is below the cluster median of 7.24x but close to the nearest-peer median of 3.05x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 44.3% sits slightly below the 45.9% cluster median, while debt to equity fell to 0.02x from 0.25x in 2024, against a cluster median of 0.00x.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is still a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K warns that economic downturns could reduce demand for memory and storage, causing significant decreases in average selling prices and product sales.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_030"
+    ]
+   },
+   {
+    "text": "Other cited risks include government incentives that are subject to reduction, termination or clawback, and intellectual property claims that could bring significant costs.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_023",
+     "P:MU_10K_FY2026_1A_058"
+    ]
+   },
+   {
+    "text": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, compared with $11.94 billion as of August 28, 2025.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ]
+   },
+   {
+    "text": "In 2026 Micron made $10.04 billion of debt repayments and received $12.75 billion of customer contract liability deposits on strategic customer agreements.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects take-or-pay strategic customer agreements to yield gross margins, even at floor pricing, \"meaningfully above our peak quarterly margins in any past cycle.\"",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "No red flags were raised, and the placeholder risk score reflects a model still in development rather than a concern about the company.",
+    "citations": [
+     "T:distress",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Micron ranks in the bottom quartile of its cluster on free-cash-flow margin, debt to equity, debt to assets and current ratio.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Management notes that cash generated from operations is highly dependent on selling prices, which can vary significantly from period to period.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of fiscal 2026 revenue and gross margin is covered by take-or-pay strategic customer agreements, and where do the price bands sit?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ]
+   },
+   {
+    "text": "What are the repayment or performance obligations attached to the $12.75 billion of customer contract liability deposits?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018"
+    ]
+   },
+   {
+    "text": "How exposed are current margins to a reversal in average selling prices, given the 2023 inventory write-down history?",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_004"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Micron Technology (MU)\n\n*Ratios: fiscal year ending 2026-09-03. Filings: 10-K FY 2026 (period ending 2026-09-03, filed 2026-10-09).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Micron Technology (MU) is a semiconductor company placed in the five-member peer cluster labeled \"High-growth, cash-rich winners.\" [T:peers]\n- Its nearest peers are NVIDIA (NVDA), Arista Networks (ANET), Western Digital (WDC), Palantir (PLTR) and Analog Devices (ADI). [T:peers]\n- Ratios cover fiscal 2026, ended September 3, 2026, and passages come from the FY2026 10-K filed October 9, 2026, with no 10-Q filed after it. [T:ratios] [T:checklist]\n\n## Position vs. peers\n- Profitability is well above the cluster, with an operating margin of 74.6% versus a cluster median of 34.2%, up from 5.2% in 2024. [T:ratios]\n- Net margin of 63.8% and return on equity of 61.4% compare with cluster medians of 34.4% and 20.7%. [T:ratios]\n- Revenue growth reached 256.3% in 2026 against a cluster median of 41.7%, after 61.6% in 2024 and 48.9% in 2025. [T:ratios]\n- The current ratio of 3.31x is below the cluster median of 7.24x but close to the nearest-peer median of 3.05x. [T:ratios]\n- Free-cash-flow margin of 44.3% sits slightly below the 45.9% cluster median, while debt to equity fell to 0.02x from 0.25x in 2024, against a cluster median of 0.00x. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is still a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K warns that economic downturns could reduce demand for memory and storage, causing significant decreases in average selling prices and product sales. [P:MU_10K_FY2026_1A_030]\n- Other cited risks include government incentives that are subject to reduction, termination or clawback, and intellectual property claims that could bring significant costs. [P:MU_10K_FY2026_1A_023] [P:MU_10K_FY2026_1A_058]\n- Cash and marketable investments totaled $73.45 billion as of September 3, 2026, compared with $11.94 billion as of August 28, 2025. [P:MU_10K_FY2026_MDA_010]\n- In 2026 Micron made $10.04 billion of debt repayments and received $12.75 billion of customer contract liability deposits on strategic customer agreements. [P:MU_10K_FY2026_MDA_018]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- Management expects take-or-pay strategic customer agreements to yield gross margins, even at floor pricing, \"meaningfully above our peak quarterly margins in any past cycle.\" [P:MU_10K_FY2026_MDA_002]\n\n## What to watch\n- No red flags were raised, and the placeholder risk score reflects a model still in development rather than a concern about the company. [T:distress] [T:checklist]\n- Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label. [T:peers]\n- Micron ranks in the bottom quartile of its cluster on free-cash-flow margin, debt to equity, debt to assets and current ratio. [T:ratios]\n- Management notes that cash generated from operations is highly dependent on selling prices, which can vary significantly from period to period. [P:MU_10K_FY2026_MDA_010]\n\n## Open questions\n- How much of fiscal 2026 revenue and gross margin is covered by take-or-pay strategic customer agreements, and where do the price bands sit? [P:MU_10K_FY2026_MDA_002]\n- What are the repayment or performance obligations attached to the $12.75 billion of customer contract liability deposits? [P:MU_10K_FY2026_MDA_018]\n- How exposed are current margins to a reversal in average selling prices, given the 2023 inventory write-down history? [P:MU_10K_FY2026_MDA_004]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

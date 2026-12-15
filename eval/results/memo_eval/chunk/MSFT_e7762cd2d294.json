@@ -1,0 +1,336 @@
+{
+ "ticker": "MSFT",
+ "cache_key": "MSFT_e7762cd2d294",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-06-30",
+  "clusters": "2026-06-30",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-06-30",
+    "filed_date": "2026-07-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10802,
+  "output_tokens": 1715,
+  "cost_usd_estimate": 0.0775,
+  "seconds": 14.1,
+  "fell_back": false,
+  "generated_at": "2026-12-14T01:30:58+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Microsoft (MSFT), a Systems Software company, sits in the 33-member \"Profitable tech leaders\" cluster, whose profile features high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Fortinet (FTNT), Alphabet (GOOGL), Cisco Systems (CSCO), F5 (FFIV) and Arista Networks (ANET).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $331.8B), and filings include the FY2026 10-K filed July 29, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 46.8% is the highest in the cluster versus a 27.4% median and has risen from 44.6% in 2024 and 45.6% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 40.3% is better than the 26.2% cluster median, up from 36.0% in 2024 and 36.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 20.2% is worse than the 28.9% cluster median and has declined from 30.2% in 2024 and 25.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.44x is below the 0.58x cluster median and has eased from 0.48x in 2024, while debt to assets of 5.3% compares favorably with the 16.5% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 1.23x sits below the 1.74x cluster median, though the screen assesses it as in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Key risks cited include reputational and brand damage, adverse economic conditions that could reduce IT spending, litigation including AI-related claims, and uncertainties in government contracts.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005",
+     "P:MSFT_10K_FY2026_1A_037"
+    ]
+   },
+   {
+    "text": "The 10-K warns that significant investments, including in AI, may not achieve expected returns and new products may not reach historical operating margins.",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_010"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management states that cloud and datacenter infrastructure investments \"will continue to increase our operating costs and may decrease our operating margins,\" with capital spending continuing to support cloud and AI growth.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The bottom-quartile free-cash-flow margin and asset turnover, both trending down since 2024, are the main relative weaknesses to monitor.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Continued capital spending on cloud and AI infrastructure, which management says may decrease operating margins, is relevant context for those trends.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ]
+   },
+   {
+    "text": "The risk score warning reflects only that the model is a placeholder, not a concern about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the decline in free-cash-flow margin is attributable to datacenter and AI capital expenditures versus working-capital effects?",
+    "citations": []
+   },
+   {
+    "text": "What drove the drop in cash, cash equivalents, and short-term investments to $64.5 billion as of September 30, 2026, and the rise in equity and other investments?",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "Are there any material legal or government-contract matters that could become probable and reasonably estimable in coming periods?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Microsoft (MSFT), a Systems Software company, sits in the 33-member \"Profitable tech leaders\" cluster, whose profile features high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Fortinet (FTNT), Alphabet (GOOGL), Cisco Systems (CSCO), F5 (FFIV) and Arista Networks (ANET).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $331.8B), and filings include the FY2026 10-K filed July 29, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 46.8% is the highest in the cluster versus a 27.4% median and has risen from 44.6% in 2024 and 45.6% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 40.3% is better than the 26.2% cluster median, up from 36.0% in 2024 and 36.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 20.2% is worse than the 28.9% cluster median and has declined from 30.2% in 2024 and 25.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.44x is below the 0.58x cluster median and has eased from 0.48x in 2024, while debt to assets of 5.3% compares favorably with the 16.5% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 1.23x sits below the 1.74x cluster median, though the screen assesses it as in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Key risks cited include reputational and brand damage, adverse economic conditions that could reduce IT spending, litigation including AI-related claims, and uncertainties in government contracts.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005",
+     "P:MSFT_10K_FY2026_1A_037"
+    ]
+   },
+   {
+    "text": "The 10-K warns that significant investments, including in AI, may not achieve expected returns and new products may not reach historical operating margins.",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_010"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management states that cloud and datacenter infrastructure investments \"will continue to increase our operating costs and may decrease our operating margins,\" with capital spending continuing to support cloud and AI growth.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The bottom-quartile free-cash-flow margin and asset turnover, both trending down since 2024, are the main relative weaknesses to monitor.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Continued capital spending on cloud and AI infrastructure, which management says may decrease operating margins, is relevant context for those trends.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ]
+   },
+   {
+    "text": "The risk score warning reflects only that the model is a placeholder, not a concern about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the decline in free-cash-flow margin is attributable to datacenter and AI capital expenditures versus working-capital effects?",
+    "citations": []
+   },
+   {
+    "text": "What drove the drop in cash, cash equivalents, and short-term investments to $64.5 billion as of September 30, 2026, and the rise in equity and other investments?",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ]
+   },
+   {
+    "text": "Are there any material legal or government-contract matters that could become probable and reasonably estimable in coming periods?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Microsoft (MSFT)\n\n*Ratios: fiscal year ending 2026-06-30. Filings: 10-Q Q1 2027 (period ending 2026-09-30, filed 2026-10-28); 10-K FY 2026 (period ending 2026-06-30, filed 2026-07-29).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Microsoft (MSFT), a Systems Software company, sits in the 33-member \"Profitable tech leaders\" cluster, whose profile features high operating margin, free-cash-flow margin and return on assets. [T:peers]\n- Its nearest peers are Fortinet (FTNT), Alphabet (GOOGL), Cisco Systems (CSCO), F5 (FFIV) and Arista Networks (ANET). [T:peers]\n- Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $331.8B), and filings include the FY2026 10-K filed July 29, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026. [T:ratios] [P:MSFT_10K_FY2026_MDA_021] [P:MSFT_10Q_FY2027Q1_MDA_021]\n\n## Position vs. peers\n- Operating margin of 46.8% is the highest in the cluster versus a 27.4% median and has risen from 44.6% in 2024 and 45.6% in 2025. [T:ratios]\n- Net margin of 40.3% is better than the 26.2% cluster median, up from 36.0% in 2024 and 36.1% in 2025. [T:ratios]\n- Free-cash-flow margin of 20.2% is worse than the 28.9% cluster median and has declined from 30.2% in 2024 and 25.4% in 2025. [T:ratios]\n- Asset turnover of 0.44x is below the 0.58x cluster median and has eased from 0.48x in 2024, while debt to assets of 5.3% compares favorably with the 16.5% median. [T:ratios]\n- The current ratio of 1.23x sits below the 1.74x cluster median, though the screen assesses it as in line with peers. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- Key risks cited include reputational and brand damage, adverse economic conditions that could reduce IT spending, litigation including AI-related claims, and uncertainties in government contracts. [P:MSFT_10Q_FY2027Q1_1A_005] [P:MSFT_10K_FY2026_1A_037]\n- The 10-K warns that significant investments, including in AI, may not achieve expected returns and new products may not reach historical operating margins. [P:MSFT_10K_FY2026_1A_010]\n- Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026. [P:MSFT_10Q_FY2027Q1_MDA_021]\n- Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months. [P:MSFT_10Q_FY2027Q1_MDA_021]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- Management states that cloud and datacenter infrastructure investments \"will continue to increase our operating costs and may decrease our operating margins,\" with capital spending continuing to support cloud and AI growth. [P:MSFT_10Q_FY2027Q1_MDA_004] [P:MSFT_10Q_FY2027Q1_MDA_026]\n\n## What to watch\n- The bottom-quartile free-cash-flow margin and asset turnover, both trending down since 2024, are the main relative weaknesses to monitor. [T:ratios]\n- Continued capital spending on cloud and AI infrastructure, which management says may decrease operating margins, is relevant context for those trends. [P:MSFT_10Q_FY2027Q1_MDA_004] [P:MSFT_10Q_FY2027Q1_MDA_026]\n- The risk score warning reflects only that the model is a placeholder, not a concern about the company. [T:distress]\n\n## Open questions\n- How much of the decline in free-cash-flow margin is attributable to datacenter and AI capital expenditures versus working-capital effects?\n- What drove the drop in cash, cash equivalents, and short-term investments to $64.5 billion as of September 30, 2026, and the rise in equity and other investments? [P:MSFT_10Q_FY2027Q1_MDA_021]\n- Are there any material legal or government-contract matters that could become probable and reasonably estimable in coming periods?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

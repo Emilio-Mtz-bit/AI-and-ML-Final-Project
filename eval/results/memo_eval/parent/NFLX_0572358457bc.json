@@ -1,0 +1,352 @@
+{
+ "ticker": "NFLX",
+ "cache_key": "NFLX_0572358457bc",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-31",
+  "clusters": "2025-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-31",
+    "filed_date": "2026-01-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 13112,
+  "output_tokens": 2724,
+  "cost_usd_estimate": 0.1069,
+  "seconds": 21.3,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:21:23+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Netflix (NFLX) is a Movies & Entertainment company placed in the 33-member \"Profitable tech leaders\" peer cluster, with fiscal 2025 revenue of $45.2B.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Applied Materials (AMAT), TE Connectivity (TEL), Gartner (IT), Lam Research (LRCX) and Apple (AAPL).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended December 31, 2025, and the filings reviewed are the FY2025 10-K filed January 23, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:NFLX_10K_FY2025_MDA_002",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Gross margin of 48.5% sits at the bottom of the cluster versus a 65.9% cluster median, though close to the 50.0% nearest-peer median, and it rose from 41.5% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is higher than peers, with debt/equity at 0.54x versus a 0.30x cluster median and debt/assets at 26.0% versus 15.9%, although debt/equity eased from 0.71x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and debt service also trail the cluster, with a current ratio of 1.19x versus 1.74x and interest coverage of 17.2x versus 44.4x, though coverage improved from 9.94x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 20.9% is below the 28.9% cluster median but above the 18.1% nearest-peer median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.81x is better than the 0.57x cluster median, and operating margin of 29.5% is in line with the 27.4% cluster median after rising from 20.6% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight international operations exposure, including currency fluctuations, local content quotas and tax disputes, plus rising litigation and dependence on proprietary and third-party technology such as its own CDN.",
+    "citations": [
+     "P:NFLX_10K_FY2025_1A_039",
+     "P:NFLX_10K_FY2025_1A_015",
+     "P:NFLX_10K_FY2025_1A_026"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, cash, cash equivalents, restricted cash and short-term investments were $8,226,455 thousand, down from $9,067,872 thousand at December 31, 2025, mainly due to stock repurchases, capital spending and acquisitions.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "Debt was $15,132,394 thousand as of September 30, 2026, up from $14,462,836 thousand, and principal and interest due in the next twelve months was $3,194 million versus $1,690 million at December 31, 2025.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10K_FY2025_MDA_014"
+    ]
+   },
+   {
+    "text": "Operating cash flow in 2026 included a $2.8 billion termination fee tied to the terminated WBD transaction, and management expects cash flows and financing access to be sufficient for the next twelve months and beyond.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10Q_FY2026Q3_MDA_022"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The filings gave only a weak match for management outlook; the Q3 2026 results section shows revenue up 12% and operating margin of 34.6% versus 28.2% a year earlier.",
+    "citations": [
+     "T:checklist",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Netflix is a borderline cluster member (stability 0.548), so the nearest peers are a better comparison than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "It ranks in the bottom quartile of its cluster on gross margin, free-cash-flow margin, debt/equity, debt/assets, current ratio and interest coverage, which together point to leverage and liquidity as the main comparative gaps.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Management outlook drew only a weak filing match and needs analyst review, and the risk score cannot be used because the model is still a placeholder.",
+    "citations": [
+     "T:checklist",
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the rise in debt service due within twelve months, to $3,194 million as of September 30, 2026, be funded alongside continued stock repurchases?",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "How much of 2026 operating cash flow strength reflects the one-off $2.8 billion WBD termination fee rather than recurring operations?",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "What forward guidance does management provide outside the MD&A excerpts, given the weak outlook match in the filings?",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Netflix (NFLX) is a Movies & Entertainment company placed in the 33-member \"Profitable tech leaders\" peer cluster, with fiscal 2025 revenue of $45.2B.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Applied Materials (AMAT), TE Connectivity (TEL), Gartner (IT), Lam Research (LRCX) and Apple (AAPL).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended December 31, 2025, and the filings reviewed are the FY2025 10-K filed January 23, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:NFLX_10K_FY2025_MDA_002",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Gross margin of 48.5% sits at the bottom of the cluster versus a 65.9% cluster median, though close to the 50.0% nearest-peer median, and it rose from 41.5% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is higher than peers, with debt/equity at 0.54x versus a 0.30x cluster median and debt/assets at 26.0% versus 15.9%, although debt/equity eased from 0.71x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and debt service also trail the cluster, with a current ratio of 1.19x versus 1.74x and interest coverage of 17.2x versus 44.4x, though coverage improved from 9.94x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 20.9% is below the 28.9% cluster median but above the 18.1% nearest-peer median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.81x is better than the 0.57x cluster median, and operating margin of 29.5% is in line with the 27.4% cluster median after rising from 20.6% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight international operations exposure, including currency fluctuations, local content quotas and tax disputes, plus rising litigation and dependence on proprietary and third-party technology such as its own CDN.",
+    "citations": [
+     "P:NFLX_10K_FY2025_1A_039",
+     "P:NFLX_10K_FY2025_1A_015",
+     "P:NFLX_10K_FY2025_1A_026"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, cash, cash equivalents, restricted cash and short-term investments were $8,226,455 thousand, down from $9,067,872 thousand at December 31, 2025, mainly due to stock repurchases, capital spending and acquisitions.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "Debt was $15,132,394 thousand as of September 30, 2026, up from $14,462,836 thousand, and principal and interest due in the next twelve months was $3,194 million versus $1,690 million at December 31, 2025.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10K_FY2025_MDA_014"
+    ]
+   },
+   {
+    "text": "Operating cash flow in 2026 included a $2.8 billion termination fee tied to the terminated WBD transaction, and management expects cash flows and financing access to be sufficient for the next twelve months and beyond.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10Q_FY2026Q3_MDA_022"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The filings gave only a weak match for management outlook; the Q3 2026 results section shows revenue up 12% and operating margin of 34.6% versus 28.2% a year earlier.",
+    "citations": [
+     "T:checklist",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Netflix is a borderline cluster member (stability 0.548), so the nearest peers are a better comparison than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "It ranks in the bottom quartile of its cluster on gross margin, free-cash-flow margin, debt/equity, debt/assets, current ratio and interest coverage, which together point to leverage and liquidity as the main comparative gaps.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Management outlook drew only a weak filing match and needs analyst review, and the risk score cannot be used because the model is still a placeholder.",
+    "citations": [
+     "T:checklist",
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the rise in debt service due within twelve months, to $3,194 million as of September 30, 2026, be funded alongside continued stock repurchases?",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "How much of 2026 operating cash flow strength reflects the one-off $2.8 billion WBD termination fee rather than recurring operations?",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ]
+   },
+   {
+    "text": "What forward guidance does management provide outside the MD&A excerpts, given the weak outlook match in the filings?",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Netflix (NFLX)\n\n*Ratios: fiscal year ending 2025-12-31. Filings: 10-Q Q3 2026 (period ending 2026-09-30, filed 2026-10-21); 10-K FY 2025 (period ending 2025-12-31, filed 2026-01-23).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Netflix (NFLX) is a Movies & Entertainment company placed in the 33-member \"Profitable tech leaders\" peer cluster, with fiscal 2025 revenue of $45.2B. [T:ratios] [T:peers]\n- Its nearest peers are Applied Materials (AMAT), TE Connectivity (TEL), Gartner (IT), Lam Research (LRCX) and Apple (AAPL). [T:peers]\n- Ratios cover the fiscal year ended December 31, 2025, and the filings reviewed are the FY2025 10-K filed January 23, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026. [T:ratios] [P:NFLX_10K_FY2025_MDA_002] [P:NFLX_10Q_FY2026Q3_MDA_004]\n\n## Position vs. peers\n- Gross margin of 48.5% sits at the bottom of the cluster versus a 65.9% cluster median, though close to the 50.0% nearest-peer median, and it rose from 41.5% in 2023. [T:ratios]\n- Leverage is higher than peers, with debt/equity at 0.54x versus a 0.30x cluster median and debt/assets at 26.0% versus 15.9%, although debt/equity eased from 0.71x in 2023. [T:ratios]\n- Liquidity and debt service also trail the cluster, with a current ratio of 1.19x versus 1.74x and interest coverage of 17.2x versus 44.4x, though coverage improved from 9.94x in 2023. [T:ratios]\n- Free-cash-flow margin of 20.9% is below the 28.9% cluster median but above the 18.1% nearest-peer median. [T:ratios]\n- Asset turnover of 0.81x is better than the 0.57x cluster median, and operating margin of 29.5% is in line with the 27.4% cluster median after rising from 20.6% in 2023. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K risk factors highlight international operations exposure, including currency fluctuations, local content quotas and tax disputes, plus rising litigation and dependence on proprietary and third-party technology such as its own CDN. [P:NFLX_10K_FY2025_1A_039] [P:NFLX_10K_FY2025_1A_015] [P:NFLX_10K_FY2025_1A_026]\n- As of September 30, 2026, cash, cash equivalents, restricted cash and short-term investments were $8,226,455 thousand, down from $9,067,872 thousand at December 31, 2025, mainly due to stock repurchases, capital spending and acquisitions. [P:NFLX_10Q_FY2026Q3_MDA_018]\n- Debt was $15,132,394 thousand as of September 30, 2026, up from $14,462,836 thousand, and principal and interest due in the next twelve months was $3,194 million versus $1,690 million at December 31, 2025. [P:NFLX_10Q_FY2026Q3_MDA_018] [P:NFLX_10K_FY2025_MDA_014]\n- Operating cash flow in 2026 included a $2.8 billion termination fee tied to the terminated WBD transaction, and management expects cash flows and financing access to be sufficient for the next twelve months and beyond. [P:NFLX_10Q_FY2026Q3_MDA_018] [P:NFLX_10Q_FY2026Q3_MDA_022]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- The filings gave only a weak match for management outlook; the Q3 2026 results section shows revenue up 12% and operating margin of 34.6% versus 28.2% a year earlier. [T:checklist] [P:NFLX_10Q_FY2026Q3_MDA_004]\n\n## What to watch\n- Netflix is a borderline cluster member (stability 0.548), so the nearest peers are a better comparison than the cluster label. [T:peers]\n- It ranks in the bottom quartile of its cluster on gross margin, free-cash-flow margin, debt/equity, debt/assets, current ratio and interest coverage, which together point to leverage and liquidity as the main comparative gaps. [T:ratios]\n- Management outlook drew only a weak filing match and needs analyst review, and the risk score cannot be used because the model is still a placeholder. [T:checklist] [T:distress]\n\n## Open questions\n- How will the rise in debt service due within twelve months, to $3,194 million as of September 30, 2026, be funded alongside continued stock repurchases? [P:NFLX_10Q_FY2026Q3_MDA_018]\n- How much of 2026 operating cash flow strength reflects the one-off $2.8 billion WBD termination fee rather than recurring operations? [P:NFLX_10Q_FY2026Q3_MDA_018]\n- What forward guidance does management provide outside the MD&A excerpts, given the weak outlook match in the filings? [T:checklist]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

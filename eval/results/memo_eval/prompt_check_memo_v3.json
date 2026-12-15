@@ -1,0 +1,134 @@
+{
+ "ORCL": {
+  "memo": "ORCL_ec488e201d17",
+  "stats": {
+   "sentences": 22,
+   "kept": 22,
+   "dropped": 0,
+   "unverified_numbers": 0
+  },
+  "cites_T_filings": 2,
+  "before": {
+   "partially_supported": 2,
+   "supported": 5
+  },
+  "after": {
+   "supported": 7
+  },
+  "after_flagged": [],
+  "what_to_watch": [
+   "The main priority is the combination of a -35.2% free-cash-flow margin and above-peer leverage, both in the bottom quartile of the cluster alongside debt/assets and asset turnover.",
+   "The negative free-cash-flow margin may reflect the $55.7 billion of fiscal 2026 capital expenditures, though the filings do not state this link directly.",
+   "The weak checklist match on main risks means the risk factor review should be completed by an analyst.",
+   "The risk score warning reflects only that the model is not yet defined, not a finding about Oracle."
+  ],
+  "cost_usd": 0.188
+ },
+ "INTC": {
+  "memo": "INTC_7544cdfca1aa",
+  "stats": {
+   "sentences": 22,
+   "kept": 22,
+   "dropped": 0,
+   "unverified_numbers": 0
+  },
+  "cites_T_filings": 4,
+  "before": {
+   "partially_supported": 1,
+   "supported": 6
+  },
+  "after": {
+   "supported": 7
+  },
+  "after_flagged": [],
+  "what_to_watch": [
+   "Intel ranks in the bottom quartile of its cluster on gross, operating and net margin, free-cash-flow margin, returns, revenue growth, interest coverage and asset turnover.",
+   "Client-market demand weakness and component supply constraints, which management expects to persist, are the stated near-term operating pressures to track.",
+   "The 10-K warns that 2025 discretionary working-capital actions that benefited cash flow may cause a corresponding detriment in future periods as they reverse or normalize.",
+   "The distress score is only a placeholder, so a model-based risk assessment is still pending rather than signaling a company-specific concern."
+  ],
+  "cost_usd": 0.183
+ },
+ "TXN": {
+  "memo": "TXN_3eb5891ce519",
+  "stats": {
+   "sentences": 21,
+   "kept": 21,
+   "dropped": 0,
+   "unverified_numbers": 0
+  },
+  "cites_T_filings": 4,
+  "before": {
+   "partially_supported": 1,
+   "supported": 8
+  },
+  "after": {
+   "supported": 7,
+   "partially_supported": 1
+  },
+  "after_flagged": [
+   {
+    "section": "what_to_watch",
+    "text": "The multi-year decline in operating margin and interest coverage is worth tracking alongside management's statement that higher factory loadings increase profit margins.",
+    "issue": "contradicts_source",
+    "reason": "Operating margin declined, but interest coverage rose from 10.8x to 11.1x in 2025, so it is not a multi-year decline."
+   }
+  ],
+  "what_to_watch": [
+   "The only screen flag is that the risk score is a placeholder, which reflects model development status and is not a finding about the company.",
+   "Debt financing for the Silicon Labs acquisition, expected to close in the first half of 2027, may add to a debt-to-equity ratio that has risen to 0.86x.",
+   "The multi-year decline in operating margin and interest coverage is worth tracking alongside management's statement that higher factory loadings increase profit margins."
+  ],
+  "cost_usd": 0.16
+ },
+ "HPE": {
+  "memo": "HPE_dfd5cfd9ba5f",
+  "stats": {
+   "sentences": 22,
+   "kept": 22,
+   "dropped": 0,
+   "unverified_numbers": 0
+  },
+  "cites_T_filings": 3,
+  "before": {
+   "supported": 5,
+   "partially_supported": 1
+  },
+  "after": {
+   "supported": 6
+  },
+  "after_flagged": [],
+  "what_to_watch": [
+   "The main-risks checklist item returned only a weak match in the filings and needs analyst review of the full risk factors.",
+   "HPE sits in the bottom quartile of its cluster on operating, net and free-cash-flow margins, returns, current ratio and interest coverage, all of which weakened in fiscal 2025.",
+   "Component shortages, tariff uncertainty and elevated inventory flagged in the Q3 FY2026 10-Q may weigh on margin recovery.",
+   "The risk score is a development placeholder and says nothing about HPE's condition."
+  ],
+  "cost_usd": 0.155
+ },
+ "AAPL": {
+  "memo": "AAPL_42ce82983617",
+  "stats": {
+   "sentences": 22,
+   "kept": 22,
+   "dropped": 0,
+   "unverified_numbers": 1
+  },
+  "cites_T_filings": 1,
+  "before": {
+   "supported": 5,
+   "partially_supported": 1
+  },
+  "after": {
+   "supported": 7
+  },
+  "after_flagged": [],
+  "what_to_watch": [
+   "Cluster membership is borderline (stability 0.536, below 0.7), so the nearest peers are a better comparison guide than the cluster median.",
+   "On that basis, the bottom-quartile gross margin looks less unusual, since it is in line with the 48.9% nearest-peer median, while debt/equity and current ratio remain below nearest peers.",
+   "Memory and storage cost pressure is the key filing-level item, as management cites higher memory costs and expects gross margins to face downward pressure.",
+   "The placeholder risk score is a limitation of the screening tool and says nothing about Apple's credit condition."
+  ],
+  "cost_usd": 0.174
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "ticker": "HPE",
+ "cache_key": "HPE_dfd5cfd9ba5f",
+ "prompt_version": "memo_v3",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-10-31",
+  "clusters": "2025-10-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-07-31",
+    "filed_date": "2026-09-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-10-31",
+    "filed_date": "2025-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 12794,
+  "output_tokens": 2603,
+  "cost_usd_estimate": 0.1032,
+  "seconds": 21.0,
+  "fell_back": false,
+  "generated_at": "2026-12-15T04:46:35+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Hewlett Packard Enterprise (HPE) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 28-company \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Corning (GLW), Coherent (COHR), Zebra Technologies (ZBRA), MKS Instruments (MKSI) and Oracle (ORCL).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025, ended October 31, 2025; filings read are the FY2025 10-K filed December 18, 2025 and the Q3 FY2026 10-Q for the period ended July 31, 2026, filed September 3, 2026.",
+    "citations": [
+     "T:ratios",
+     "T:filings"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin was -1.3% in fiscal 2025 against a cluster median of 13.0%, down from 7.2% in 2023 and 7.3% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 0.2% and free-cash-flow margin of 1.8% trail cluster medians of 7.4% and 12.6%, after 8.6% and 6.6% respectively in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage fell to -0.40x from 2.82x in 2024, versus a cluster median of 5.25x, and the current ratio of 1.01x compares with a 2.02x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 13.8% is in line with peers (cluster median 8.3%), while debt/equity rose to 1.07x from 0.78x in 2023, against a 0.92x cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "No gross margin value is available for HPE in any year shown, so that comparison cannot be made.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The main-risks search gave only a weak match; the 10-K risk summary cites supplier dependence, intense competition and integration of Juniper Networks following the Merger, among others.",
+    "citations": [
+     "T:checklist",
+     "P:HPE_10K_FY2025_1A_002"
+    ]
+   },
+   {
+    "text": "As of July 31, 2026, cash, cash equivalents and restricted cash were $6,278 million and total debt was $20,244 million, versus $5,859 million and $22,365 million as of October 31, 2025.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042",
+     "T:filings"
+    ]
+   },
+   {
+    "text": "Available borrowing resources were $6,531 million as of July 31, 2026, and management expects funds and operating cash to meet liquidity needs for at least the next twelve months.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042",
+     "P:HPE_10Q_FY2026Q3_MDA_039",
+     "T:filings"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "In the Q3 FY2026 10-Q, management expects the macroeconomic environment to continue \"with the potential to impact revenue and margin growth in the near term.\"",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "The same 10-Q reports memory and other component shortages expected to continue in the medium term, and higher-than-normal inventory levels that may increase further.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main-risks checklist item returned only a weak match in the filings and needs analyst review of the full risk factors.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "HPE sits in the bottom quartile of its cluster on operating, net and free-cash-flow margins, returns, current ratio and interest coverage, all of which weakened in fiscal 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Component shortages, tariff uncertainty and elevated inventory flagged in the Q3 FY2026 10-Q may weigh on margin recovery.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and says nothing about HPE's condition.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the fiscal 2025 drop in operating margin and interest coverage relates to the Juniper Networks Merger and its financing?",
+    "citations": [
+     "P:HPE_10K_FY2025_MDA_046",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Did proceeds from the announced H3C divestiture contribute to the decline in total debt between October 31, 2025 and July 31, 2026?",
+    "citations": [
+     "P:HPE_10K_FY2025_MDA_046",
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ]
+   },
+   {
+    "text": "How are higher inventory levels and advance memory purchases affecting free cash flow in fiscal 2026?",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Hewlett Packard Enterprise (HPE) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 28-company \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Corning (GLW), Coherent (COHR), Zebra Technologies (ZBRA), MKS Instruments (MKSI) and Oracle (ORCL).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025, ended October 31, 2025; filings read are the FY2025 10-K filed December 18, 2025 and the Q3 FY2026 10-Q for the period ended July 31, 2026, filed September 3, 2026.",
+    "citations": [
+     "T:ratios",
+     "T:filings"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin was -1.3% in fiscal 2025 against a cluster median of 13.0%, down from 7.2% in 2023 and 7.3% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Net margin of 0.2% and free-cash-flow margin of 1.8% trail cluster medians of 7.4% and 12.6%, after 8.6% and 6.6% respectively in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage fell to -0.40x from 2.82x in 2024, versus a cluster median of 5.25x, and the current ratio of 1.01x compares with a 2.02x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 13.8% is in line with peers (cluster median 8.3%), while debt/equity rose to 1.07x from 0.78x in 2023, against a 0.92x cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "No gross margin value is available for HPE in any year shown, so that comparison cannot be made.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The main-risks search gave only a weak match; the 10-K risk summary cites supplier dependence, intense competition and integration of Juniper Networks following the Merger, among others.",
+    "citations": [
+     "T:checklist",
+     "P:HPE_10K_FY2025_1A_002"
+    ]
+   },
+   {
+    "text": "As of July 31, 2026, cash, cash equivalents and restricted cash were $6,278 million and total debt was $20,244 million, versus $5,859 million and $22,365 million as of October 31, 2025.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042",
+     "T:filings"
+    ]
+   },
+   {
+    "text": "Available borrowing resources were $6,531 million as of July 31, 2026, and management expects funds and operating cash to meet liquidity needs for at least the next twelve months.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042",
+     "P:HPE_10Q_FY2026Q3_MDA_039",
+     "T:filings"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "In the Q3 FY2026 10-Q, management expects the macroeconomic environment to continue \"with the potential to impact revenue and margin growth in the near term.\"",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "The same 10-Q reports memory and other component shortages expected to continue in the medium term, and higher-than-normal inventory levels that may increase further.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main-risks checklist item returned only a weak match in the filings and needs analyst review of the full risk factors.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "HPE sits in the bottom quartile of its cluster on operating, net and free-cash-flow margins, returns, current ratio and interest coverage, all of which weakened in fiscal 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Component shortages, tariff uncertainty and elevated inventory flagged in the Q3 FY2026 10-Q may weigh on margin recovery.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and says nothing about HPE's condition.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the fiscal 2025 drop in operating margin and interest coverage relates to the Juniper Networks Merger and its financing?",
+    "citations": [
+     "P:HPE_10K_FY2025_MDA_046",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Did proceeds from the announced H3C divestiture contribute to the decline in total debt between October 31, 2025 and July 31, 2026?",
+    "citations": [
+     "P:HPE_10K_FY2025_MDA_046",
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ]
+   },
+   {
+    "text": "How are higher inventory levels and advance memory purchases affecting free cash flow in fiscal 2026?",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Hewlett Packard Enterprise (HPE)\n\n*Ratios: fiscal year ending 2025-10-31. Filings: 10-Q Q3 2026 (period ending 2026-07-31, filed 2026-09-03); 10-K FY 2025 (period ending 2025-10-31, filed 2025-12-18).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-15.*\n\n## Snapshot\n- Hewlett Packard Enterprise (HPE) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 28-company \"Leveraged, lower-return\" peer cluster. [T:peers]\n- Its nearest peers are Corning (GLW), Coherent (COHR), Zebra Technologies (ZBRA), MKS Instruments (MKSI) and Oracle (ORCL). [T:peers]\n- Ratios cover fiscal 2025, ended October 31, 2025; filings read are the FY2025 10-K filed December 18, 2025 and the Q3 FY2026 10-Q for the period ended July 31, 2026, filed September 3, 2026. [T:ratios] [T:filings]\n\n## Position vs. peers\n- Operating margin was -1.3% in fiscal 2025 against a cluster median of 13.0%, down from 7.2% in 2023 and 7.3% in 2024. [T:ratios]\n- Net margin of 0.2% and free-cash-flow margin of 1.8% trail cluster medians of 7.4% and 12.6%, after 8.6% and 6.6% respectively in 2024. [T:ratios]\n- Interest coverage fell to -0.40x from 2.82x in 2024, versus a cluster median of 5.25x, and the current ratio of 1.01x compares with a 2.02x median. [T:ratios]\n- Revenue growth of 13.8% is in line with peers (cluster median 8.3%), while debt/equity rose to 1.07x from 0.78x in 2023, against a 0.92x cluster median. [T:ratios]\n- No gross margin value is available for HPE in any year shown, so that comparison cannot be made. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The main-risks search gave only a weak match; the 10-K risk summary cites supplier dependence, intense competition and integration of Juniper Networks following the Merger, among others. [T:checklist] [P:HPE_10K_FY2025_1A_002]\n- As of July 31, 2026, cash, cash equivalents and restricted cash were $6,278 million and total debt was $20,244 million, versus $5,859 million and $22,365 million as of October 31, 2025. [P:HPE_10Q_FY2026Q3_MDA_042] [T:filings]\n- Available borrowing resources were $6,531 million as of July 31, 2026, and management expects funds and operating cash to meet liquidity needs for at least the next twelve months. [P:HPE_10Q_FY2026Q3_MDA_042] [P:HPE_10Q_FY2026Q3_MDA_039] [T:filings]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- In the Q3 FY2026 10-Q, management expects the macroeconomic environment to continue \"with the potential to impact revenue and margin growth in the near term.\" [P:HPE_10Q_FY2026Q3_MDA_003]\n- The same 10-Q reports memory and other component shortages expected to continue in the medium term, and higher-than-normal inventory levels that may increase further. [P:HPE_10Q_FY2026Q3_MDA_003]\n\n## What to watch\n- The main-risks checklist item returned only a weak match in the filings and needs analyst review of the full risk factors. [T:checklist]\n- HPE sits in the bottom quartile of its cluster on operating, net and free-cash-flow margins, returns, current ratio and interest coverage, all of which weakened in fiscal 2025. [T:ratios]\n- Component shortages, tariff uncertainty and elevated inventory flagged in the Q3 FY2026 10-Q may weigh on margin recovery. [P:HPE_10Q_FY2026Q3_MDA_003] [T:ratios]\n- The risk score is a development placeholder and says nothing about HPE's condition. [T:distress]\n\n## Open questions\n- How much of the fiscal 2025 drop in operating margin and interest coverage relates to the Juniper Networks Merger and its financing? [P:HPE_10K_FY2025_MDA_046] [T:ratios]\n- Did proceeds from the announced H3C divestiture contribute to the decline in total debt between October 31, 2025 and July 31, 2026? [P:HPE_10K_FY2025_MDA_046] [P:HPE_10Q_FY2026Q3_MDA_042]\n- How are higher inventory levels and advance memory purchases affecting free cash flow in fiscal 2026? [P:HPE_10Q_FY2026Q3_MDA_003]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

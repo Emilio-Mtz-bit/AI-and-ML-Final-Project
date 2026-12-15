@@ -1,0 +1,346 @@
+{
+ "ticker": "TXN",
+ "cache_key": "TXN_2c8d61109d35",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-31",
+  "clusters": "2025-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-31",
+    "filed_date": "2026-02-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 11733,
+  "output_tokens": 2637,
+  "cost_usd_estimate": 0.0997,
+  "seconds": 20.6,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:21:44+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Texas Instruments (TXN) is a semiconductor company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers MKS Instruments, Entegris, KLA, NXP Semiconductors and Keysight Technologies.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal year 2025, ended December 31, 2025, on revenue of $17.7B.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Filing passages come from the FY2025 10-K filed February 6, 2026, and the Q3 2026 10-Q for the period ended September 30, 2026, filed October 23, 2026.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is clearly above the cluster: operating margin was 34.1% versus a 11.9% cluster median, and net margin was 28.3% versus 6.9%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Margins have trended down over the period shown, with operating margin moving from 41.9% in 2023 to 34.9% in 2024 and 34.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are also well above the cluster, with return on assets of 14.5% versus 2.9% and return on equity of 30.7% versus 7.3%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and coverage are stronger than peers, with a current ratio of 4.35x versus 1.68x and interest coverage of 11.1x versus 4.48x, though coverage was 20.8x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / equity of 0.86x is in line with the 0.94x cluster median but has risen from 0.66x in 2023 and 0.80x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K cites demand risk from semiconductor cyclicality, loss or curtailment of purchases by large customers, inventory adjustments, tariffs and export controls.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_004"
+    ]
+   },
+   {
+    "text": "Other listed risks include possible impairment of a \"significant amount of goodwill\" and costly compliance with complex laws and regulations.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_020",
+     "P:TXN_10K_FY2025_1A_014"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, TXN had $4.21 billion of cash and cash equivalents and $3.93 billion of short-term investments, with its revolving credit facility undrawn and no commercial paper outstanding.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   },
+   {
+    "text": "These balances compare with $3.23 billion of cash and cash equivalents and $1.66 billion of short-term investments as of December 31, 2025.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009"
+    ]
+   },
+   {
+    "text": "TXN agreed to acquire Silicon Labs in an all-cash deal valued at about $7.5 billion, expected to close in the first half of 2027, funded by cash and debt, including a $5 billion delayed draw term loan undrawn as of September 30, 2026.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management states it has the resources to fund its needs for at least the next 12 months, expecting $2 billion to $3 billion of 2026 capital expenditures.",
+    "citations": [
+     "T:checklist",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The only screen flag concerns the placeholder risk score, which reflects model status rather than any signal about the company.",
+    "citations": [
+     "T:distress",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Leverage merits monitoring, as debt / equity rose to 0.86x in 2025 and the Silicon Labs purchase is to be partly debt-financed.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ]
+   },
+   {
+    "text": "Margin direction is also worth tracking, since management ties profit margins to factory loadings and expects LFAB loadings to increase over time.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much new debt will be drawn to close Silicon Labs, and how would that affect debt / equity and interest coverage?",
+    "citations": []
+   },
+   {
+    "text": "Why does the screen's 14.7% free-cash-flow margin differ from the 16.6% of revenue the 10-K reports for 2025 free cash flow?",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10K_FY2025_MDA_002"
+    ]
+   },
+   {
+    "text": "Given that TXN's returns far exceed a \"Leveraged, lower-return\" cluster profile, are the nearest peers a better benchmark than the cluster median?",
+    "citations": [
+     "T:peers"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Texas Instruments (TXN) is a semiconductor company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers MKS Instruments, Entegris, KLA, NXP Semiconductors and Keysight Technologies.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal year 2025, ended December 31, 2025, on revenue of $17.7B.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Filing passages come from the FY2025 10-K filed February 6, 2026, and the Q3 2026 10-Q for the period ended September 30, 2026, filed October 23, 2026.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is clearly above the cluster: operating margin was 34.1% versus a 11.9% cluster median, and net margin was 28.3% versus 6.9%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Margins have trended down over the period shown, with operating margin moving from 41.9% in 2023 to 34.9% in 2024 and 34.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are also well above the cluster, with return on assets of 14.5% versus 2.9% and return on equity of 30.7% versus 7.3%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and coverage are stronger than peers, with a current ratio of 4.35x versus 1.68x and interest coverage of 11.1x versus 4.48x, though coverage was 20.8x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / equity of 0.86x is in line with the 0.94x cluster median but has risen from 0.66x in 2023 and 0.80x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K cites demand risk from semiconductor cyclicality, loss or curtailment of purchases by large customers, inventory adjustments, tariffs and export controls.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_004"
+    ]
+   },
+   {
+    "text": "Other listed risks include possible impairment of a \"significant amount of goodwill\" and costly compliance with complex laws and regulations.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_020",
+     "P:TXN_10K_FY2025_1A_014"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, TXN had $4.21 billion of cash and cash equivalents and $3.93 billion of short-term investments, with its revolving credit facility undrawn and no commercial paper outstanding.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   },
+   {
+    "text": "These balances compare with $3.23 billion of cash and cash equivalents and $1.66 billion of short-term investments as of December 31, 2025.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009"
+    ]
+   },
+   {
+    "text": "TXN agreed to acquire Silicon Labs in an all-cash deal valued at about $7.5 billion, expected to close in the first half of 2027, funded by cash and debt, including a $5 billion delayed draw term loan undrawn as of September 30, 2026.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management states it has the resources to fund its needs for at least the next 12 months, expecting $2 billion to $3 billion of 2026 capital expenditures.",
+    "citations": [
+     "T:checklist",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The only screen flag concerns the placeholder risk score, which reflects model status rather than any signal about the company.",
+    "citations": [
+     "T:distress",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Leverage merits monitoring, as debt / equity rose to 0.86x in 2025 and the Silicon Labs purchase is to be partly debt-financed.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ]
+   },
+   {
+    "text": "Margin direction is also worth tracking, since management ties profit margins to factory loadings and expects LFAB loadings to increase over time.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_004"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much new debt will be drawn to close Silicon Labs, and how would that affect debt / equity and interest coverage?",
+    "citations": []
+   },
+   {
+    "text": "Why does the screen's 14.7% free-cash-flow margin differ from the 16.6% of revenue the 10-K reports for 2025 free cash flow?",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10K_FY2025_MDA_002"
+    ]
+   },
+   {
+    "text": "Given that TXN's returns far exceed a \"Leveraged, lower-return\" cluster profile, are the nearest peers a better benchmark than the cluster median?",
+    "citations": [
+     "T:peers"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Texas Instruments (TXN)\n\n*Ratios: fiscal year ending 2025-12-31. Filings: 10-Q Q3 2026 (period ending 2026-09-30, filed 2026-10-23); 10-K FY 2025 (period ending 2025-12-31, filed 2026-02-06).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Texas Instruments (TXN) is a semiconductor company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers MKS Instruments, Entegris, KLA, NXP Semiconductors and Keysight Technologies. [T:ratios] [T:peers]\n- Ratios cover fiscal year 2025, ended December 31, 2025, on revenue of $17.7B. [T:ratios]\n- Filing passages come from the FY2025 10-K filed February 6, 2026, and the Q3 2026 10-Q for the period ended September 30, 2026, filed October 23, 2026. [P:TXN_10K_FY2025_MDA_009] [P:TXN_10Q_FY2026Q3_MDA_015]\n\n## Position vs. peers\n- Profitability is clearly above the cluster: operating margin was 34.1% versus a 11.9% cluster median, and net margin was 28.3% versus 6.9%. [T:ratios]\n- Margins have trended down over the period shown, with operating margin moving from 41.9% in 2023 to 34.9% in 2024 and 34.1% in 2025. [T:ratios]\n- Returns are also well above the cluster, with return on assets of 14.5% versus 2.9% and return on equity of 30.7% versus 7.3%. [T:ratios]\n- Liquidity and coverage are stronger than peers, with a current ratio of 4.35x versus 1.68x and interest coverage of 11.1x versus 4.48x, though coverage was 20.8x in 2023. [T:ratios]\n- Debt / equity of 0.86x is in line with the 0.94x cluster median but has risen from 0.66x in 2023 and 0.80x in 2024. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K cites demand risk from semiconductor cyclicality, loss or curtailment of purchases by large customers, inventory adjustments, tariffs and export controls. [P:TXN_10K_FY2025_1A_004]\n- Other listed risks include possible impairment of a \"significant amount of goodwill\" and costly compliance with complex laws and regulations. [P:TXN_10K_FY2025_1A_020] [P:TXN_10K_FY2025_1A_014]\n- As of September 30, 2026, TXN had $4.21 billion of cash and cash equivalents and $3.93 billion of short-term investments, with its revolving credit facility undrawn and no commercial paper outstanding. [P:TXN_10Q_FY2026Q3_MDA_015]\n- These balances compare with $3.23 billion of cash and cash equivalents and $1.66 billion of short-term investments as of December 31, 2025. [P:TXN_10K_FY2025_MDA_009]\n- TXN agreed to acquire Silicon Labs in an all-cash deal valued at about $7.5 billion, expected to close in the first half of 2027, funded by cash and debt, including a $5 billion delayed draw term loan undrawn as of September 30, 2026. [P:TXN_10Q_FY2026Q3_MDA_017]\n- No going-concern language was found, and management states it has the resources to fund its needs for at least the next 12 months, expecting $2 billion to $3 billion of 2026 capital expenditures. [T:checklist] [P:TXN_10Q_FY2026Q3_MDA_015]\n\n## What to watch\n- The only screen flag concerns the placeholder risk score, which reflects model status rather than any signal about the company. [T:distress] [T:checklist]\n- Leverage merits monitoring, as debt / equity rose to 0.86x in 2025 and the Silicon Labs purchase is to be partly debt-financed. [T:ratios] [P:TXN_10Q_FY2026Q3_MDA_017]\n- Margin direction is also worth tracking, since management ties profit margins to factory loadings and expects LFAB loadings to increase over time. [T:ratios] [P:TXN_10Q_FY2026Q3_MDA_004]\n\n## Open questions\n- How much new debt will be drawn to close Silicon Labs, and how would that affect debt / equity and interest coverage?\n- Why does the screen's 14.7% free-cash-flow margin differ from the 16.6% of revenue the 10-K reports for 2025 free cash flow? [T:ratios] [P:TXN_10K_FY2025_MDA_002]\n- Given that TXN's returns far exceed a \"Leveraged, lower-return\" cluster profile, are the nearest peers a better benchmark than the cluster median? [T:peers]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

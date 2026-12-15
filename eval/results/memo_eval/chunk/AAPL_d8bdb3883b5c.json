@@ -1,0 +1,338 @@
+{
+ "ticker": "AAPL",
+ "cache_key": "AAPL_d8bdb3883b5c",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-09-26",
+  "clusters": "2026-09-26",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-09-26",
+    "filed_date": "2026-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10047,
+  "output_tokens": 1724,
+  "cost_usd_estimate": 0.0747,
+  "seconds": 14.0,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:17:57+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Apple (AAPL) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 33-member \"Profitable tech leaders\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Lam Research (LRCX), Seagate Technology (STX), Netflix (NFLX), Western Digital (WDC) and Manhattan Associates (MANH).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended September 26, 2026, revenue $478.8B), and the latest filing is the FY2026 10-K filed November 3, 2026, with no later 10-Q.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:AAPL_10K_FY2026_MDA_011"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Gross margin of 48.8% is well below the cluster median of 65.9% (3rd percentile), though close to the nearest-peer median of 48.9% and up from 46.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are strong: return on assets is 32.7% versus a 16.2% cluster median, and asset turnover is 1.18x versus 0.57x, both at the 97th percentile.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Return on equity of 117.9% far exceeds the 28.4% cluster median but has declined from 164.6% in 2024 and 151.9% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is above peers, with debt/equity of 0.71x versus a 0.30x cluster median, although it fell from 1.87x in 2024 and 1.34x in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 1.02x trails the 1.74x cluster median, while interest coverage shows as 100.0x because it is capped where interest expense is minimal.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Key risk factors include reliance on single or limited sources for many critical components, so a supplier disruption could cause substantial recovery time and lost sales.",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_006"
+    ]
+   },
+   {
+    "text": "The company also cites competitive pressure to manage frequent product transitions and significant artificial intelligence investments that \"may not be beneficial or profitable.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_009",
+     "P:AAPL_10K_FY2026_1A_026"
+    ]
+   },
+   {
+    "text": "As of September 26, 2026, cash, cash equivalents and marketable securities totaled $136.9 billion, against $78.7 billion of fixed-rate notes, $10.0 billion of which is payable within 12 months.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_011"
+    ]
+   },
+   {
+    "text": "As of the same date, manufacturing purchase obligations were $89.7 billion, and during 2026 the company repurchased $85.8 billion of stock and paid $15.7 billion of dividends and equivalents.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_012",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management reports supply constraints and rising costs for memory and storage that it expects to intensify, and it expects gross margins to face \"volatility and downward pressure.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Cluster fit is borderline (stability 0.536, below 0.7), so the nearest peers are a better guide than the cluster medians.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Apple ranks in the bottom quartile of its cluster on gross margin, debt/equity and current ratio, which ties to management's warning of downward margin pressure from component costs.",
+    "citations": [
+     "T:ratios",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and carries no information about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the 2026 products gross margin improvement came from one-time tariff refunds rather than lasting mix effects?",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   },
+   {
+    "text": "How will rising memory and storage costs and AI-related commitments affect free cash flow and the pace of the capital return program?",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_1A_026",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ]
+   },
+   {
+    "text": "Does the first 10-Q of fiscal 2027 show any change in liquidity, debt levels or gross margin trends?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Apple (AAPL) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 33-member \"Profitable tech leaders\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Lam Research (LRCX), Seagate Technology (STX), Netflix (NFLX), Western Digital (WDC) and Manhattan Associates (MANH).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended September 26, 2026, revenue $478.8B), and the latest filing is the FY2026 10-K filed November 3, 2026, with no later 10-Q.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:AAPL_10K_FY2026_MDA_011"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Gross margin of 48.8% is well below the cluster median of 65.9% (3rd percentile), though close to the nearest-peer median of 48.9% and up from 46.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Returns are strong: return on assets is 32.7% versus a 16.2% cluster median, and asset turnover is 1.18x versus 0.57x, both at the 97th percentile.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Return on equity of 117.9% far exceeds the 28.4% cluster median but has declined from 164.6% in 2024 and 151.9% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is above peers, with debt/equity of 0.71x versus a 0.30x cluster median, although it fell from 1.87x in 2024 and 1.34x in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 1.02x trails the 1.74x cluster median, while interest coverage shows as 100.0x because it is capped where interest expense is minimal.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "Key risk factors include reliance on single or limited sources for many critical components, so a supplier disruption could cause substantial recovery time and lost sales.",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_006"
+    ]
+   },
+   {
+    "text": "The company also cites competitive pressure to manage frequent product transitions and significant artificial intelligence investments that \"may not be beneficial or profitable.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_009",
+     "P:AAPL_10K_FY2026_1A_026"
+    ]
+   },
+   {
+    "text": "As of September 26, 2026, cash, cash equivalents and marketable securities totaled $136.9 billion, against $78.7 billion of fixed-rate notes, $10.0 billion of which is payable within 12 months.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_011"
+    ]
+   },
+   {
+    "text": "As of the same date, manufacturing purchase obligations were $89.7 billion, and during 2026 the company repurchased $85.8 billion of stock and paid $15.7 billion of dividends and equivalents.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_012",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management reports supply constraints and rising costs for memory and storage that it expects to intensify, and it expects gross margins to face \"volatility and downward pressure.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Cluster fit is borderline (stability 0.536, below 0.7), so the nearest peers are a better guide than the cluster medians.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Apple ranks in the bottom quartile of its cluster on gross margin, debt/equity and current ratio, which ties to management's warning of downward margin pressure from component costs.",
+    "citations": [
+     "T:ratios",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and carries no information about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the 2026 products gross margin improvement came from one-time tariff refunds rather than lasting mix effects?",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_008"
+    ]
+   },
+   {
+    "text": "How will rising memory and storage costs and AI-related commitments affect free cash flow and the pace of the capital return program?",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_1A_026",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ]
+   },
+   {
+    "text": "Does the first 10-Q of fiscal 2027 show any change in liquidity, debt levels or gross margin trends?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Apple (AAPL)\n\n*Ratios: fiscal year ending 2026-09-26. Filings: 10-K FY 2026 (period ending 2026-09-26, filed 2026-11-03).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Apple (AAPL) is in the Technology Hardware, Storage & Peripherals sub-industry and sits in the 33-member \"Profitable tech leaders\" peer cluster. [T:peers]\n- Its nearest peers are Lam Research (LRCX), Seagate Technology (STX), Netflix (NFLX), Western Digital (WDC) and Manhattan Associates (MANH). [T:peers]\n- Ratios cover fiscal 2026 (year ended September 26, 2026, revenue $478.8B), and the latest filing is the FY2026 10-K filed November 3, 2026, with no later 10-Q. [T:ratios] [T:checklist] [P:AAPL_10K_FY2026_MDA_011]\n\n## Position vs. peers\n- Gross margin of 48.8% is well below the cluster median of 65.9% (3rd percentile), though close to the nearest-peer median of 48.9% and up from 46.2% in 2024. [T:ratios]\n- Returns are strong: return on assets is 32.7% versus a 16.2% cluster median, and asset turnover is 1.18x versus 0.57x, both at the 97th percentile. [T:ratios]\n- Return on equity of 117.9% far exceeds the 28.4% cluster median but has declined from 164.6% in 2024 and 151.9% in 2025. [T:ratios]\n- Leverage is above peers, with debt/equity of 0.71x versus a 0.30x cluster median, although it fell from 1.87x in 2024 and 1.34x in 2025. [T:ratios]\n- The current ratio of 1.02x trails the 1.74x cluster median, while interest coverage shows as 100.0x because it is capped where interest expense is minimal. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- Key risk factors include reliance on single or limited sources for many critical components, so a supplier disruption could cause substantial recovery time and lost sales. [P:AAPL_10K_FY2026_1A_006]\n- The company also cites competitive pressure to manage frequent product transitions and significant artificial intelligence investments that \"may not be beneficial or profitable.\" [P:AAPL_10K_FY2026_1A_009] [P:AAPL_10K_FY2026_1A_026]\n- As of September 26, 2026, cash, cash equivalents and marketable securities totaled $136.9 billion, against $78.7 billion of fixed-rate notes, $10.0 billion of which is payable within 12 months. [P:AAPL_10K_FY2026_MDA_011]\n- As of the same date, manufacturing purchase obligations were $89.7 billion, and during 2026 the company repurchased $85.8 billion of stock and paid $15.7 billion of dividends and equivalents. [P:AAPL_10K_FY2026_MDA_012] [P:AAPL_10K_FY2026_MDA_013]\n- No going-concern language was found in the filings. [T:checklist]\n- Management reports supply constraints and rising costs for memory and storage that it expects to intensify, and it expects gross margins to face \"volatility and downward pressure.\" [P:AAPL_10K_FY2026_MDA_002] [P:AAPL_10K_FY2026_MDA_008]\n\n## What to watch\n- Cluster fit is borderline (stability 0.536, below 0.7), so the nearest peers are a better guide than the cluster medians. [T:peers]\n- Apple ranks in the bottom quartile of its cluster on gross margin, debt/equity and current ratio, which ties to management's warning of downward margin pressure from component costs. [T:ratios] [P:AAPL_10K_FY2026_MDA_008]\n- The risk score is a development placeholder and carries no information about the company. [T:distress]\n\n## Open questions\n- How much of the 2026 products gross margin improvement came from one-time tariff refunds rather than lasting mix effects? [P:AAPL_10K_FY2026_MDA_008]\n- How will rising memory and storage costs and AI-related commitments affect free cash flow and the pace of the capital return program? [P:AAPL_10K_FY2026_MDA_002] [P:AAPL_10K_FY2026_1A_026] [P:AAPL_10K_FY2026_MDA_013]\n- Does the first 10-Q of fiscal 2027 show any change in liquidity, debt levels or gross margin trends?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

@@ -1,0 +1,364 @@
+{
+ "ticker": "INTC",
+ "cache_key": "INTC_c4a77aeab9b9",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-27",
+  "clusters": "2025-12-27",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-26",
+    "filed_date": "2026-10-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-27",
+    "filed_date": "2026-01-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10772,
+  "output_tokens": 3237,
+  "cost_usd_estimate": 0.1078,
+  "seconds": 25.1,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:17:43+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Intel (INTC) is a Semiconductors company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers Hewlett Packard Enterprise, Coherent, Skyworks Solutions, Microchip Technology and Trimble.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025, the year ended December 27, 2025, with revenue of $52.9B.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Filing passages come from the FY2025 10-K filed January 23, 2026, and the Q3 2026 10-Q for the period ended September 26, 2026, filed October 30, 2026.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well below the cluster: gross margin was 34.8% versus a 54.7% cluster median, down from 40.0% in 2023 but up from 32.7% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Operating margin of -4.2% (cluster median 13.0%) and free-cash-flow margin of -9.4% (cluster median 12.6%) improved from -22.0% and -29.5% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage was -2.03x against a 5.25x cluster median, and asset turnover of 0.25x sat at the 0th percentile versus a 0.49x median, declining each year since 0.28x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is better than the cluster, with debt/equity of 0.41x versus 0.94x and debt/assets of 22.0% versus 39.8%, although close to nearest-peer medians of 0.43x and 26.2%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 2.02x is in line with peers (cluster median 1.68x), while revenue growth of -0.5% trails the 9.6% cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight catastrophic-event disruption, including water availability for fabs in Arizona and Israel, strategic-transaction risks such as the $2.8 billion charge in Q3 2024 primarily related to Mobileye goodwill, and product security vulnerabilities.",
+    "citations": [
+     "P:INTC_10K_FY2025_1A_054",
+     "P:INTC_10K_FY2025_1A_049",
+     "P:INTC_10K_FY2025_1A_038",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "As of September 26, 2026, total cash and short-term investments were $54,005 million and total debt $50,134 million, versus $37,416 million and $46,585 million as of December 27, 2025.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "In Q3 2026 Intel received net proceeds of $22.6 billion from a public common stock offering, after issuing $6.5 billion of senior notes in Q2 2026.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039",
+     "P:INTC_10Q_FY2026Q3_MDA_040"
+    ]
+   },
+   {
+    "text": "Amended credit facilities reached $15.0 billion of total capacity on October 1, 2026, with no commercial paper or revolver borrowings outstanding as of September 26, 2026; management believes funding is sufficient for the next 12 months.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_040",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "The checklist found no going-concern language in the filings.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects strong data center demand to continue into Q4 2026, while client demand trends are expected to worsen in Q4 2026 and persist in 2027, amid substrate and memory shortages expected to persist into next year.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main pattern is weak profitability and efficiency: Intel sits in the bottom quartile of its cluster on margins, returns, revenue growth, interest coverage and asset turnover.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Watch whether the 2025 recovery in operating and free-cash-flow margins continues as client demand weakens and component shortages persist.",
+    "citations": [
+     "T:ratios",
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "Total debt rose to $50,134 million as of September 26, 2026, though cash and short-term investments also increased to $54,005 million.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "The cluster profile lists high debt/assets, while Intel's debt/assets is at the 11th percentile, so comparisons with the nearest peers may be more informative.",
+    "citations": [
+     "T:peers",
+     "T:ratios"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $22.6 billion equity raise and higher debt be deployed across capital expenditures, and how will that affect free-cash-flow margin?",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "How much of the expected client weakness in Q4 2026 and 2027 can strong data center demand offset, given substrate supply limits?",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "Has the 10-Q updated any risk factors since the 10-K, given that the main-risk review relied on the 10-K only?",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Intel (INTC) is a Semiconductors company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers Hewlett Packard Enterprise, Coherent, Skyworks Solutions, Microchip Technology and Trimble.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025, the year ended December 27, 2025, with revenue of $52.9B.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Filing passages come from the FY2025 10-K filed January 23, 2026, and the Q3 2026 10-Q for the period ended September 26, 2026, filed October 30, 2026.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well below the cluster: gross margin was 34.8% versus a 54.7% cluster median, down from 40.0% in 2023 but up from 32.7% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Operating margin of -4.2% (cluster median 13.0%) and free-cash-flow margin of -9.4% (cluster median 12.6%) improved from -22.0% and -29.5% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage was -2.03x against a 5.25x cluster median, and asset turnover of 0.25x sat at the 0th percentile versus a 0.49x median, declining each year since 0.28x in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is better than the cluster, with debt/equity of 0.41x versus 0.94x and debt/assets of 22.0% versus 39.8%, although close to nearest-peer medians of 0.43x and 26.2%.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 2.02x is in line with peers (cluster median 1.68x), while revenue growth of -0.5% trails the 9.6% cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight catastrophic-event disruption, including water availability for fabs in Arizona and Israel, strategic-transaction risks such as the $2.8 billion charge in Q3 2024 primarily related to Mobileye goodwill, and product security vulnerabilities.",
+    "citations": [
+     "P:INTC_10K_FY2025_1A_054",
+     "P:INTC_10K_FY2025_1A_049",
+     "P:INTC_10K_FY2025_1A_038",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "As of September 26, 2026, total cash and short-term investments were $54,005 million and total debt $50,134 million, versus $37,416 million and $46,585 million as of December 27, 2025.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "In Q3 2026 Intel received net proceeds of $22.6 billion from a public common stock offering, after issuing $6.5 billion of senior notes in Q2 2026.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039",
+     "P:INTC_10Q_FY2026Q3_MDA_040"
+    ]
+   },
+   {
+    "text": "Amended credit facilities reached $15.0 billion of total capacity on October 1, 2026, with no commercial paper or revolver borrowings outstanding as of September 26, 2026; management believes funding is sufficient for the next 12 months.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_040",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "The checklist found no going-concern language in the filings.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects strong data center demand to continue into Q4 2026, while client demand trends are expected to worsen in Q4 2026 and persist in 2027, amid substrate and memory shortages expected to persist into next year.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main pattern is weak profitability and efficiency: Intel sits in the bottom quartile of its cluster on margins, returns, revenue growth, interest coverage and asset turnover.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Watch whether the 2025 recovery in operating and free-cash-flow margins continues as client demand weakens and component shortages persist.",
+    "citations": [
+     "T:ratios",
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "Total debt rose to $50,134 million as of September 26, 2026, though cash and short-term investments also increased to $54,005 million.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "The cluster profile lists high debt/assets, while Intel's debt/assets is at the 11th percentile, so comparisons with the nearest peers may be more informative.",
+    "citations": [
+     "T:peers",
+     "T:ratios"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $22.6 billion equity raise and higher debt be deployed across capital expenditures, and how will that affect free-cash-flow margin?",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ]
+   },
+   {
+    "text": "How much of the expected client weakness in Q4 2026 and 2027 can strong data center demand offset, given substrate supply limits?",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ]
+   },
+   {
+    "text": "Has the 10-Q updated any risk factors since the 10-K, given that the main-risk review relied on the 10-K only?",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Intel (INTC)\n\n*Ratios: fiscal year ending 2025-12-27. Filings: 10-Q Q3 2026 (period ending 2026-09-26, filed 2026-10-30); 10-K FY 2025 (period ending 2025-12-27, filed 2026-01-23).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Intel (INTC) is a Semiconductors company placed in the 28-member \"Leveraged, lower-return\" peer cluster, with nearest peers Hewlett Packard Enterprise, Coherent, Skyworks Solutions, Microchip Technology and Trimble. [T:ratios] [T:peers]\n- Ratios cover fiscal 2025, the year ended December 27, 2025, with revenue of $52.9B. [T:ratios]\n- Filing passages come from the FY2025 10-K filed January 23, 2026, and the Q3 2026 10-Q for the period ended September 26, 2026, filed October 30, 2026. [P:INTC_10K_FY2025_MDA_037] [P:INTC_10Q_FY2026Q3_MDA_039]\n\n## Position vs. peers\n- Profitability is well below the cluster: gross margin was 34.8% versus a 54.7% cluster median, down from 40.0% in 2023 but up from 32.7% in 2024. [T:ratios]\n- Operating margin of -4.2% (cluster median 13.0%) and free-cash-flow margin of -9.4% (cluster median 12.6%) improved from -22.0% and -29.5% in 2024. [T:ratios]\n- Interest coverage was -2.03x against a 5.25x cluster median, and asset turnover of 0.25x sat at the 0th percentile versus a 0.49x median, declining each year since 0.28x in 2023. [T:ratios]\n- Leverage is better than the cluster, with debt/equity of 0.41x versus 0.94x and debt/assets of 22.0% versus 39.8%, although close to nearest-peer medians of 0.43x and 26.2%. [T:ratios]\n- The current ratio of 2.02x is in line with peers (cluster median 1.68x), while revenue growth of -0.5% trails the 9.6% cluster median. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K risk factors highlight catastrophic-event disruption, including water availability for fabs in Arizona and Israel, strategic-transaction risks such as the $2.8 billion charge in Q3 2024 primarily related to Mobileye goodwill, and product security vulnerabilities. [P:INTC_10K_FY2025_1A_054] [P:INTC_10K_FY2025_1A_049] [P:INTC_10K_FY2025_1A_038] [T:checklist]\n- As of September 26, 2026, total cash and short-term investments were $54,005 million and total debt $50,134 million, versus $37,416 million and $46,585 million as of December 27, 2025. [P:INTC_10Q_FY2026Q3_MDA_039]\n- In Q3 2026 Intel received net proceeds of $22.6 billion from a public common stock offering, after issuing $6.5 billion of senior notes in Q2 2026. [P:INTC_10Q_FY2026Q3_MDA_039] [P:INTC_10Q_FY2026Q3_MDA_040]\n- Amended credit facilities reached $15.0 billion of total capacity on October 1, 2026, with no commercial paper or revolver borrowings outstanding as of September 26, 2026; management believes funding is sufficient for the next 12 months. [P:INTC_10Q_FY2026Q3_MDA_040] [P:INTC_10Q_FY2026Q3_MDA_039]\n- The checklist found no going-concern language in the filings. [T:checklist]\n- Management expects strong data center demand to continue into Q4 2026, while client demand trends are expected to worsen in Q4 2026 and persist in 2027, amid substrate and memory shortages expected to persist into next year. [P:INTC_10Q_FY2026Q3_MDA_003]\n\n## What to watch\n- The main pattern is weak profitability and efficiency: Intel sits in the bottom quartile of its cluster on margins, returns, revenue growth, interest coverage and asset turnover. [T:ratios]\n- Watch whether the 2025 recovery in operating and free-cash-flow margins continues as client demand weakens and component shortages persist. [T:ratios] [P:INTC_10Q_FY2026Q3_MDA_003]\n- Total debt rose to $50,134 million as of September 26, 2026, though cash and short-term investments also increased to $54,005 million. [P:INTC_10Q_FY2026Q3_MDA_039]\n- The cluster profile lists high debt/assets, while Intel's debt/assets is at the 11th percentile, so comparisons with the nearest peers may be more informative. [T:peers] [T:ratios]\n\n## Open questions\n- How will the $22.6 billion equity raise and higher debt be deployed across capital expenditures, and how will that affect free-cash-flow margin? [P:INTC_10Q_FY2026Q3_MDA_039]\n- How much of the expected client weakness in Q4 2026 and 2027 can strong data center demand offset, given substrate supply limits? [P:INTC_10Q_FY2026Q3_MDA_003]\n- Has the 10-Q updated any risk factors since the 10-K, given that the main-risk review relied on the 10-K only? [T:checklist]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

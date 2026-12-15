@@ -1,0 +1,352 @@
+{
+ "ticker": "ORCL",
+ "cache_key": "ORCL_4d1274f53b3d",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-05-31",
+  "clusters": "2026-05-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q1",
+    "period_end": "2026-08-31",
+    "filed_date": "2026-09-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-05-31",
+    "filed_date": "2026-06-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 9632,
+  "output_tokens": 2470,
+  "cost_usd_estimate": 0.0879,
+  "seconds": 20.1,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:19:27+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended May 31, 2026, and filings include the 10-K for that year (filed June 22, 2026) and the 10-Q for the quarter ended August 31, 2026 (filed September 11, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 17.3% exceeds the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin is the weakest in the cluster at -35.2% versus a 12.6% median, after falling from 22.3% in 2024 and -0.7% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is worse than peers, with debt/equity of 2.88x versus 0.92x and debt/assets of 46.7% versus 39.2%, although both have declined from 8.76x and 54.1% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.26x trails the 0.49x median and has declined from 0.38x in 2024, while gross margin is not available in the screen.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The main-risks search gave only a weak match, returning general risk factors on economic and political uncertainty, operational disruption and the accuracy of accounting estimates.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_060",
+     "P:ORCL_10K_FY2026_1A_055"
+    ]
+   },
+   {
+    "text": "As of August 31, 2026, working capital was $8,116 million and cash, cash equivalents and marketable securities were $37,077 million, up from $4,803 million and $31,894 million as of May 31, 2026.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "The quarterly increase reflected $19.9 billion of ATM Program equity proceeds and $11.4 billion of customer prepayments, partly offset by $28.5 billion of capital expenditures and $4.6 billion of borrowings reclassified to current liabilities.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "In fiscal 2026, the company issued $42.7 billion of senior notes, net of issuance costs, while spending $55.7 billion on capital expenditures.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management believes existing liquidity and available financing will be sufficient for at least the next twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Management expects cloud and software revenues to continue increasing, and remaining performance obligations were $664 billion as of August 31, 2026 versus $455 billion a year earlier.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main priority is the combination of deeply negative free-cash-flow margin, above-cluster leverage and low asset turnover, all in the bottom quartile of the peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Heavy capital expenditures funded through debt, preferred stock and ATM equity issuance are the key drivers to monitor in coming filings.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "The main-risks checklist item was only a weak match in the filings and needs analyst review.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder from an undefined model and carries no information about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the remaining performance obligations will convert to revenue and operating cash flow over the next twelve months, and on what timeline?",
+    "citations": []
+   },
+   {
+    "text": "What is the planned pace of capital expenditures, and how much additional debt or equity financing is expected to fund it?",
+    "citations": []
+   },
+   {
+    "text": "Which risk factors in the 10-K specifically address capacity build-out, customer concentration in large cloud contracts and refinancing needs?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended May 31, 2026, and filings include the 10-K for that year (filed June 22, 2026) and the 10-Q for the quarter ended August 31, 2026 (filed September 11, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 17.3% exceeds the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin is the weakest in the cluster at -35.2% versus a 12.6% median, after falling from 22.3% in 2024 and -0.7% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is worse than peers, with debt/equity of 2.88x versus 0.92x and debt/assets of 46.7% versus 39.2%, although both have declined from 8.76x and 54.1% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Asset turnover of 0.26x trails the 0.49x median and has declined from 0.38x in 2024, while gross margin is not available in the screen.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The main-risks search gave only a weak match, returning general risk factors on economic and political uncertainty, operational disruption and the accuracy of accounting estimates.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_060",
+     "P:ORCL_10K_FY2026_1A_055"
+    ]
+   },
+   {
+    "text": "As of August 31, 2026, working capital was $8,116 million and cash, cash equivalents and marketable securities were $37,077 million, up from $4,803 million and $31,894 million as of May 31, 2026.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "The quarterly increase reflected $19.9 billion of ATM Program equity proceeds and $11.4 billion of customer prepayments, partly offset by $28.5 billion of capital expenditures and $4.6 billion of borrowings reclassified to current liabilities.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "In fiscal 2026, the company issued $42.7 billion of senior notes, net of issuance costs, while spending $55.7 billion on capital expenditures.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management believes existing liquidity and available financing will be sufficient for at least the next twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Management expects cloud and software revenues to continue increasing, and remaining performance obligations were $664 billion as of August 31, 2026 versus $455 billion a year earlier.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main priority is the combination of deeply negative free-cash-flow margin, above-cluster leverage and low asset turnover, all in the bottom quartile of the peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Heavy capital expenditures funded through debt, preferred stock and ATM equity issuance are the key drivers to monitor in coming filings.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   },
+   {
+    "text": "The main-risks checklist item was only a weak match in the filings and needs analyst review.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder from an undefined model and carries no information about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the remaining performance obligations will convert to revenue and operating cash flow over the next twelve months, and on what timeline?",
+    "citations": []
+   },
+   {
+    "text": "What is the planned pace of capital expenditures, and how much additional debt or equity financing is expected to fund it?",
+    "citations": []
+   },
+   {
+    "text": "Which risk factors in the 10-K specifically address capacity build-out, customer concentration in large cloud contracts and refinancing needs?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Oracle (ORCL)\n\n*Ratios: fiscal year ending 2026-05-31. Filings: 10-Q Q1 2026 (period ending 2026-08-31, filed 2026-09-11); 10-K FY 2026 (period ending 2026-05-31, filed 2026-06-22).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster. [T:ratios] [T:peers]\n- Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning. [T:peers]\n- Ratios cover the fiscal year ended May 31, 2026, and filings include the 10-K for that year (filed June 22, 2026) and the 10-Q for the quarter ended August 31, 2026 (filed September 11, 2026). [T:ratios] [P:ORCL_10K_FY2026_MDA_030] [P:ORCL_10Q_FY2026Q1_MDA_030]\n\n## Position vs. peers\n- Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024. [T:ratios]\n- Revenue growth of 17.3% exceeds the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025. [T:ratios]\n- Free-cash-flow margin is the weakest in the cluster at -35.2% versus a 12.6% median, after falling from 22.3% in 2024 and -0.7% in 2025. [T:ratios]\n- Leverage is worse than peers, with debt/equity of 2.88x versus 0.92x and debt/assets of 46.7% versus 39.2%, although both have declined from 8.76x and 54.1% in 2024. [T:ratios]\n- Asset turnover of 0.26x trails the 0.49x median and has declined from 0.38x in 2024, while gross margin is not available in the screen. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The main-risks search gave only a weak match, returning general risk factors on economic and political uncertainty, operational disruption and the accuracy of accounting estimates. [T:checklist] [P:ORCL_10K_FY2026_1A_060] [P:ORCL_10K_FY2026_1A_055]\n- As of August 31, 2026, working capital was $8,116 million and cash, cash equivalents and marketable securities were $37,077 million, up from $4,803 million and $31,894 million as of May 31, 2026. [P:ORCL_10Q_FY2026Q1_MDA_030]\n- The quarterly increase reflected $19.9 billion of ATM Program equity proceeds and $11.4 billion of customer prepayments, partly offset by $28.5 billion of capital expenditures and $4.6 billion of borrowings reclassified to current liabilities. [P:ORCL_10Q_FY2026Q1_MDA_030]\n- In fiscal 2026, the company issued $42.7 billion of senior notes, net of issuance costs, while spending $55.7 billion on capital expenditures. [P:ORCL_10K_FY2026_MDA_030]\n- No going-concern language was found, and management believes existing liquidity and available financing will be sufficient for at least the next twelve months. [T:checklist] [P:ORCL_10Q_FY2026Q1_MDA_035]\n- Management expects cloud and software revenues to continue increasing, and remaining performance obligations were $664 billion as of August 31, 2026 versus $455 billion a year earlier. [P:ORCL_10Q_FY2026Q1_MDA_005] [P:ORCL_10Q_FY2026Q1_MDA_035]\n\n## What to watch\n- The main priority is the combination of deeply negative free-cash-flow margin, above-cluster leverage and low asset turnover, all in the bottom quartile of the peer cluster. [T:ratios] [T:checklist]\n- Heavy capital expenditures funded through debt, preferred stock and ATM equity issuance are the key drivers to monitor in coming filings. [P:ORCL_10K_FY2026_MDA_030] [P:ORCL_10Q_FY2026Q1_MDA_030]\n- The main-risks checklist item was only a weak match in the filings and needs analyst review. [T:checklist]\n- The risk score is a placeholder from an undefined model and carries no information about the company. [T:distress]\n\n## Open questions\n- How much of the remaining performance obligations will convert to revenue and operating cash flow over the next twelve months, and on what timeline?\n- What is the planned pace of capital expenditures, and how much additional debt or equity financing is expected to fund it?\n- Which risk factors in the 10-K specifically address capacity build-out, customer concentration in large cloud contracts and refinancing needs?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

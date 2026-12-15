@@ -1,0 +1,30 @@
+{
+ "parent": {
+  "memos": 15,
+  "sentences_kept": 321,
+  "sentences_dropped": 0,
+  "unverified_numbers": 2,
+  "coverage_issues": 0,
+  "passage_sentences_judged": 109,
+  "pct_supported": 0.908,
+  "pct_partially_supported": 0.092,
+  "pct_unsupported": 0.0,
+  "pct_context_changes_meaning": 0.0,
+  "avg_input_tokens": 14004,
+  "avg_cost_usd": 0.11
+ },
+ "chunk": {
+  "memos": 15,
+  "sentences_kept": 322,
+  "sentences_dropped": 0,
+  "unverified_numbers": 1,
+  "coverage_issues": 0,
+  "passage_sentences_judged": 109,
+  "pct_supported": 0.899,
+  "pct_partially_supported": 0.101,
+  "pct_unsupported": 0.0,
+  "pct_context_changes_meaning": 0.0,
+  "avg_input_tokens": 10707,
+  "avg_cost_usd": 0.093
+ }
+}

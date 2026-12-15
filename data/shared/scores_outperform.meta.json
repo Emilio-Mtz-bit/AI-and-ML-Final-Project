@@ -1,0 +1,27 @@
+{
+ "model_version": "outperform_gbm_v2",
+ "task": "outperform_spy",
+ "generated_at": "2026-12-15T23:05:32+00:00",
+ "model": "Gradient-boosted trees (depth-1 stumps), 100 trees, learning rate 0.05: the setting the notebook's walk-forward CV chose",
+ "notebook": "Supervised Model/supervised_model_for_stock_performance_v2.ipynb",
+ "training": {
+  "filings": 3046,
+  "companies": 58,
+  "from": "2009-08-10",
+  "to": "2026-09-11"
+ },
+ "evidence": {
+  "cv_mean_auc": 0.5417,
+  "holdout_auc": 0.5268,
+  "long_short": 0.0522,
+  "top10_excess": 0.067,
+  "bottom10_excess": 0.0148,
+  "ci_low": 0.4903,
+  "ci_high": 0.5621,
+  "p_value": 0.1019
+ },
+ "reproduced_holdout_auc": 0.5268,
+ "class_rule": "score percentile among the training companies' filings of the previous 365 days: >= 90% 'Likely to outperform', <= 10% 'Likely to underperform', else 'Neutral'",
+ "horizon_trading_days": 63,
+ "benchmark": "SPY (S&P 500, total return)"
+}

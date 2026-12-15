@@ -1,0 +1,356 @@
+{
+ "ticker": "ORCL",
+ "cache_key": "ORCL_02521d67fc28",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-05-31",
+  "clusters": "2026-05-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q1",
+    "period_end": "2026-08-31",
+    "filed_date": "2026-09-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-05-31",
+    "filed_date": "2026-06-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 14585,
+  "output_tokens": 2638,
+  "cost_usd_estimate": 0.1111,
+  "seconds": 21.7,
+  "fell_back": false,
+  "generated_at": "2026-12-14T14:33:13+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended May 31, 2026, and the filings used are the FY2026 10-K filed June 22, 2026 and the 10-Q for the quarter ended August 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 17.3% beats the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin is the clear weakness at -35.2% versus a 12.6% median, falling from 22.3% in 2024 and -0.7% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is higher than peers, with debt/equity of 2.88x versus 0.92x, although this has declined from 8.76x in 2024, and asset turnover of 0.26x trails the 0.49x median and has fallen each year.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin is not available for Oracle in any year shown, so no peer comparison is possible on that metric.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The checklist found only a weak match for main risks; the cited 10-K risk factors cover macroeconomic conditions and debt, including $129.5 billion of outstanding indebtedness as of May 31, 2026.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_055",
+     "P:ORCL_10K_FY2026_1A_060"
+    ]
+   },
+   {
+    "text": "The 10-K flags refinancing risk and notes that a credit downgrade could raise borrowing costs, affect data center lease terms and increase collateral requirements.",
+    "citations": [
+     "P:ORCL_10K_FY2026_1A_055"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $37,077 million as of August 31, 2026, up from $31,894 million as of May 31, 2026, helped by $19.9 billion of net ATM Program equity proceeds.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Capital expenditures were $28.5 billion in the quarter ended August 31, 2026, and management expects fiscal 2027 capex to exceed fiscal 2026 as data center capacity expands.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Management believes existing liquidity and financing arrangements will be sufficient for at least the next twelve months, and no going-concern language was found in the filings.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "On outlook, cloud revenues were 60% of total revenues for the quarter ended August 31, 2026, and remaining performance obligations reached $664 billion as of that date.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The top priority is the combination of deeply negative free-cash-flow margin, above-peer leverage and falling asset turnover, all in the bottom quartile of the cluster, as data center capex rises.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "The main-risks checklist item returned only a weak match and needs analyst review of the full risk factor section.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder pending model development and should not be read as a signal about Oracle.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the $664 billion in remaining performance obligations is expected to convert to revenue and cash in the near term, and on what capex requirement?",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "What are the debt maturity schedule and the size of new data center lease commitments disclosed in the notes to the financial statements?",
+    "citations": [
+     "P:ORCL_10K_FY2026_1A_055",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Why is gross margin unavailable for Oracle, and can it be reconstructed from segment cost disclosures?",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster.",
+    "citations": [
+     "T:ratios",
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover the fiscal year ended May 31, 2026, and the filings used are the FY2026 10-K filed June 22, 2026 and the 10-Q for the quarter ended August 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Revenue growth of 17.3% beats the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin is the clear weakness at -35.2% versus a 12.6% median, falling from 22.3% in 2024 and -0.7% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is higher than peers, with debt/equity of 2.88x versus 0.92x, although this has declined from 8.76x in 2024, and asset turnover of 0.26x trails the 0.49x median and has fallen each year.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin is not available for Oracle in any year shown, so no peer comparison is possible on that metric.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The checklist found only a weak match for main risks; the cited 10-K risk factors cover macroeconomic conditions and debt, including $129.5 billion of outstanding indebtedness as of May 31, 2026.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_055",
+     "P:ORCL_10K_FY2026_1A_060"
+    ]
+   },
+   {
+    "text": "The 10-K flags refinancing risk and notes that a credit downgrade could raise borrowing costs, affect data center lease terms and increase collateral requirements.",
+    "citations": [
+     "P:ORCL_10K_FY2026_1A_055"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $37,077 million as of August 31, 2026, up from $31,894 million as of May 31, 2026, helped by $19.9 billion of net ATM Program equity proceeds.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Capital expenditures were $28.5 billion in the quarter ended August 31, 2026, and management expects fiscal 2027 capex to exceed fiscal 2026 as data center capacity expands.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Management believes existing liquidity and financing arrangements will be sufficient for at least the next twelve months, and no going-concern language was found in the filings.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035",
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "On outlook, cloud revenues were 60% of total revenues for the quarter ended August 31, 2026, and remaining performance obligations reached $664 billion as of that date.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The top priority is the combination of deeply negative free-cash-flow margin, above-peer leverage and falling asset turnover, all in the bottom quartile of the cluster, as data center capex rises.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "The main-risks checklist item returned only a weak match and needs analyst review of the full risk factor section.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "The risk score is a placeholder pending model development and should not be read as a signal about Oracle.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the $664 billion in remaining performance obligations is expected to convert to revenue and cash in the near term, and on what capex requirement?",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "What are the debt maturity schedule and the size of new data center lease commitments disclosed in the notes to the financial statements?",
+    "citations": [
+     "P:ORCL_10K_FY2026_1A_055",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ]
+   },
+   {
+    "text": "Why is gross margin unavailable for Oracle, and can it be reconstructed from segment cost disclosures?",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Oracle (ORCL)\n\n*Ratios: fiscal year ending 2026-05-31. Filings: 10-Q Q1 2026 (period ending 2026-08-31, filed 2026-09-11); 10-K FY 2026 (period ending 2026-05-31, filed 2026-06-22).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Oracle (ORCL) is a Systems Software company with fiscal 2026 revenue of $67.4B, placed in the 28-member \"Leveraged, lower-return\" peer cluster. [T:ratios] [T:peers]\n- Its nearest peers are IBM, MKS Instruments, Hewlett Packard Enterprise, Microchip Technology and Corning. [T:peers]\n- Ratios cover the fiscal year ended May 31, 2026, and the filings used are the FY2026 10-K filed June 22, 2026 and the 10-Q for the quarter ended August 31, 2026. [T:ratios] [P:ORCL_10K_FY2026_MDA_030] [P:ORCL_10Q_FY2026Q1_MDA_030]\n\n## Position vs. peers\n- Profitability is well above the cluster, with an operating margin of 30.6% versus a 11.9% median and a net margin of 25.4% versus 6.9%, the latter up from 19.8% in 2024. [T:ratios]\n- Revenue growth of 17.3% beats the 8.3% cluster median and accelerated from 6.0% in 2024 and 8.4% in 2025. [T:ratios]\n- Free-cash-flow margin is the clear weakness at -35.2% versus a 12.6% median, falling from 22.3% in 2024 and -0.7% in 2025. [T:ratios]\n- Leverage is higher than peers, with debt/equity of 2.88x versus 0.92x, although this has declined from 8.76x in 2024, and asset turnover of 0.26x trails the 0.49x median and has fallen each year. [T:ratios]\n- Gross margin is not available for Oracle in any year shown, so no peer comparison is possible on that metric. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The checklist found only a weak match for main risks; the cited 10-K risk factors cover macroeconomic conditions and debt, including $129.5 billion of outstanding indebtedness as of May 31, 2026. [T:checklist] [P:ORCL_10K_FY2026_1A_055] [P:ORCL_10K_FY2026_1A_060]\n- The 10-K flags refinancing risk and notes that a credit downgrade could raise borrowing costs, affect data center lease terms and increase collateral requirements. [P:ORCL_10K_FY2026_1A_055]\n- Cash, cash equivalents and marketable securities were $37,077 million as of August 31, 2026, up from $31,894 million as of May 31, 2026, helped by $19.9 billion of net ATM Program equity proceeds. [P:ORCL_10Q_FY2026Q1_MDA_030] [P:ORCL_10Q_FY2026Q1_MDA_035]\n- Capital expenditures were $28.5 billion in the quarter ended August 31, 2026, and management expects fiscal 2027 capex to exceed fiscal 2026 as data center capacity expands. [P:ORCL_10Q_FY2026Q1_MDA_035]\n- Management believes existing liquidity and financing arrangements will be sufficient for at least the next twelve months, and no going-concern language was found in the filings. [P:ORCL_10Q_FY2026Q1_MDA_035] [T:checklist]\n- On outlook, cloud revenues were 60% of total revenues for the quarter ended August 31, 2026, and remaining performance obligations reached $664 billion as of that date. [P:ORCL_10Q_FY2026Q1_MDA_005] [P:ORCL_10Q_FY2026Q1_MDA_035]\n\n## What to watch\n- The top priority is the combination of deeply negative free-cash-flow margin, above-peer leverage and falling asset turnover, all in the bottom quartile of the cluster, as data center capex rises. [T:ratios] [T:checklist] [P:ORCL_10Q_FY2026Q1_MDA_035]\n- The main-risks checklist item returned only a weak match and needs analyst review of the full risk factor section. [T:checklist]\n- The risk score is a placeholder pending model development and should not be read as a signal about Oracle. [T:distress]\n\n## Open questions\n- How much of the $664 billion in remaining performance obligations is expected to convert to revenue and cash in the near term, and on what capex requirement? [P:ORCL_10Q_FY2026Q1_MDA_035]\n- What are the debt maturity schedule and the size of new data center lease commitments disclosed in the notes to the financial statements? [P:ORCL_10K_FY2026_1A_055] [P:ORCL_10Q_FY2026Q1_MDA_035]\n- Why is gross margin unavailable for Oracle, and can it be reconstructed from segment cost disclosures? [T:ratios]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

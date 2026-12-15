@@ -1,0 +1,105 @@
+ticker,name,gics_sub_industry,role,cik,sec_name,sic,sic_description,latest_10k_date,status
+AAPL,Apple,"Technology Hardware, Storage & Peripherals",fit,320193,Apple Inc.,3571,Electronic Computers,2026-11-03,OK
+MSFT,Microsoft,Systems Software,fit,789019,MICROSOFT CORP,7372,Services-Prepackaged Software,2026-07-29,OK
+NVDA,NVIDIA,Semiconductors,fit,1045810,NVIDIA CORP,3674,Semiconductors & Related Devices,2026-02-25,OK
+AVGO,Broadcom,Semiconductors,fit,1730168,Broadcom Inc.,3674,Semiconductors & Related Devices,2025-12-18,OK
+ORCL,Oracle,Systems Software,fit,1341439,ORACLE CORP,7372,Services-Prepackaged Software,2026-06-22,OK
+CRM,Salesforce,Application Software,fit,1108524,"Salesforce, Inc.",7372,Services-Prepackaged Software,2026-03-02,OK
+ADBE,Adobe,Application Software,fit,796343,ADOBE INC.,7372,Services-Prepackaged Software,2026-01-15,OK
+AMD,Advanced Micro Devices,Semiconductors,fit,2488,ADVANCED MICRO DEVICES INC,3674,Semiconductors & Related Devices,2026-02-04,OK
+CSCO,Cisco Systems,Communications Equipment,fit,858877,"CISCO SYSTEMS, INC.",3576,Computer Communications Equipment,2026-09-02,OK
+ACN,Accenture,IT Consulting & Other Services,fit,1467373,Accenture plc,7389,"Services-Business Services, NEC",2026-10-16,OK
+IBM,IBM,IT Consulting & Other Services,fit,51143,INTERNATIONAL BUSINESS MACHINES CORP,3570,Computer & office Equipment,2026-02-24,OK
+INTU,Intuit,Application Software,fit,896878,INTUIT INC.,7372,Services-Prepackaged Software,2026-09-09,OK
+NOW,ServiceNow,Systems Software,fit,1373715,"ServiceNow, Inc.",7372,Services-Prepackaged Software,2026-01-29,OK
+QCOM,Qualcomm,Semiconductors,fit,804328,QUALCOMM INC/DE,3663,Radio & Tv Broadcasting & Communications Equipment,2026-11-04,OK
+TXN,Texas Instruments,Semiconductors,fit,97476,TEXAS INSTRUMENTS INC,3674,Semiconductors & Related Devices,2026-02-06,OK
+AMAT,Applied Materials,Semiconductor Materials & Equipment,fit,6951,APPLIED MATERIALS INC /DE,3674,Semiconductors & Related Devices,2026-12-11,OK
+LRCX,Lam Research,Semiconductor Materials & Equipment,fit,707549,LAM RESEARCH CORP,3559,"Special Industry Machinery, NEC",2026-08-07,OK
+KLAC,KLA,Semiconductor Materials & Equipment,fit,319201,KLA CORP,3827,Optical Instruments & Lenses,2026-08-06,OK
+MU,Micron Technology,Semiconductors,fit,723125,MICRON TECHNOLOGY INC,3674,Semiconductors & Related Devices,2026-10-09,OK
+INTC,Intel,Semiconductors,fit,50863,INTEL CORP,3674,Semiconductors & Related Devices,2026-01-23,OK
+ADI,Analog Devices,Semiconductors,fit,6281,ANALOG DEVICES INC,3674,Semiconductors & Related Devices,2026-11-24,OK
+PANW,Palo Alto Networks,Systems Software,fit,1327567,Palo Alto Networks Inc,3577,"Computer Peripheral Equipment, NEC",2026-09-10,OK
+CRWD,CrowdStrike,Systems Software,fit,1535527,"CrowdStrike Holdings, Inc.",7372,Services-Prepackaged Software,2026-03-05,OK
+SNPS,Synopsys,Application Software,fit,883241,SYNOPSYS INC,7372,Services-Prepackaged Software,2025-12-22,OK
+CDNS,Cadence Design Systems,Application Software,fit,813672,CADENCE DESIGN SYSTEMS INC,7372,Services-Prepackaged Software,2026-02-19,OK
+ANET,Arista Networks,Communications Equipment,fit,1596532,"Arista Networks, Inc.",3576,Computer Communications Equipment,2026-02-17,OK
+DELL,Dell Technologies,"Technology Hardware, Storage & Peripherals",fit,1571996,Dell Technologies Inc.,3571,Electronic Computers,2026-03-16,OK
+HPQ,HP Inc.,"Technology Hardware, Storage & Peripherals",fit,47217,HP INC,3570,Computer & office Equipment,2026-12-04,OK
+HPE,Hewlett Packard Enterprise,"Technology Hardware, Storage & Peripherals",fit,1645590,Hewlett Packard Enterprise Co,3570,Computer & office Equipment,2025-12-18,OK
+NTAP,NetApp,"Technology Hardware, Storage & Peripherals",fit,1002047,"NetApp, Inc.",3572,Computer Storage Devices,2026-06-05,OK
+WDAY,Workday,Application Software,fit,1327811,"Workday, Inc.",7374,Services-Computer Processing & Data Preparation,2026-03-06,OK
+FTNT,Fortinet,Systems Software,fit,1262039,"Fortinet, Inc.",3577,"Computer Peripheral Equipment, NEC",2026-02-25,OK
+APH,Amphenol,Electronic Components,fit,820313,AMPHENOL CORP /DE/,3678,Electronic Connectors,2026-02-11,OK
+TEL,TE Connectivity,Electronic Components,fit,1385157,TE Connectivity plc,5065,"Wholesale-Electronic Parts & Equipment, NEC",2026-11-09,OK
+GLW,Corning,Electronic Components,fit,24741,CORNING INC /NY,3357,Drawing & Insulating of  Nonferrous Wire,2026-02-12,OK
+MCHP,Microchip Technology,Semiconductors,fit,827054,MICROCHIP TECHNOLOGY INC,3674,Semiconductors & Related Devices,2026-05-21,OK
+NXPI,NXP Semiconductors,Semiconductors,fit,1413447,NXP Semiconductors N.V.,3674,Semiconductors & Related Devices,2026-02-19,OK
+ON,ON Semiconductor,Semiconductors,fit,1097864,ON SEMICONDUCTOR CORP,3674,Semiconductors & Related Devices,2026-02-09,OK
+CTSH,Cognizant,IT Consulting & Other Services,fit,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,7371,Services-Computer Programming Services,2026-02-12,OK
+IT,Gartner,IT Consulting & Other Services,fit,749251,GARTNER INC,8741,Services-Management Services,2026-02-12,OK
+ADSK,Autodesk,Application Software,fit,769397,"Autodesk, Inc.",7372,Services-Prepackaged Software,2026-03-03,OK
+PLTR,Palantir,Application Software,fit,1321655,Palantir Technologies Inc.,7372,Services-Prepackaged Software,2026-02-17,OK
+DDOG,Datadog,Application Software,fit,1561550,"Datadog, Inc.",7372,Services-Prepackaged Software,2026-02-18,OK
+KEYS,Keysight Technologies,Electronic Equipment & Instruments,fit,1601046,"Keysight Technologies, Inc.",3823,"Industrial Instruments For Measurement, Display, and Control",2025-12-17,OK
+TER,Teradyne,Semiconductor Materials & Equipment,fit,97210,"TERADYNE, INC",3825,Instruments For Meas & Testing of  Electricity & Elec Signals,2026-02-19,OK
+GOOGL,Alphabet,Interactive Media & Services,fit,1652044,Alphabet Inc.,7370,"Services-Computer Programming, Data Processing, Etc.",2026-02-05,OK
+META,Meta Platforms,Interactive Media & Services,fit,1326801,"Meta Platforms, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",2026-01-29,OK
+AMZN,Amazon,Broadline Retail,fit,1018724,AMAZON COM INC,5961,Retail-Catalog & Mail-Order Houses,2026-02-06,OK
+NFLX,Netflix,Movies & Entertainment,fit,1065280,NETFLIX INC,7841,Services-Video Tape Rental,2026-01-23,OK
+MANH,Manhattan Associates,Application Software,fit,1056696,MANHATTAN ASSOCIATES INC,7372,Services-Prepackaged Software,2026-02-04,OK
+DOCU,DocuSign,Application Software,fit,1261333,"DOCUSIGN, INC.",7372,Services-Prepackaged Software,2026-03-18,OK
+BOX,Box,Application Software,fit,1372612,BOX INC,7372,Services-Prepackaged Software,2026-03-09,OK
+DBX,Dropbox,Application Software,fit,1467623,"DROPBOX, INC.",7372,Services-Prepackaged Software,2026-02-20,OK
+ZM,Zoom Communications,Application Software,fit,1585521,"Zoom Communications, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",2026-02-27,OK
+TWLO,Twilio,Internet Services & Infrastructure,fit,1447669,TWILIO INC,7372,Services-Prepackaged Software,2026-02-24,OK
+OKTA,Okta,Systems Software,fit,1660134,"Okta, Inc.",7372,Services-Prepackaged Software,2026-03-05,OK
+NTNX,Nutanix,Systems Software,fit,1618732,"Nutanix, Inc.",7372,Services-Prepackaged Software,2026-09-18,OK
+P,Everpure (formerly Pure Storage),"Technology Hardware, Storage & Peripherals",fit,1474432,"Everpure, Inc.",3572,Computer Storage Devices,2026-03-25,OK
+SMCI,Super Micro Computer,"Technology Hardware, Storage & Peripherals",fit,1375365,"Super Micro Computer, Inc.",3571,Electronic Computers,2026-08-31,OK
+FFIV,F5,Communications Equipment,fit,1048695,"F5, INC.",3576,Computer Communications Equipment,2026-11-17,OK
+CIEN,Ciena,Communications Equipment,fit,936395,CIENA CORP,3661,Telephone & Telegraph Apparatus,2026-12-11,OK
+LITE,Lumentum,Communications Equipment,fit,1633978,Lumentum Holdings Inc.,3669,"Communications Equipment, NEC",2026-08-17,OK
+COHR,Coherent,Electronic Components,fit,820318,COHERENT CORP.,3827,Optical Instruments & Lenses,2026-08-14,OK
+JBL,Jabil,Electronic Manufacturing Services,fit,898293,JABIL INC,3672,Printed Circuit Boards,2026-10-23,OK
+FLEX,Flex,Electronic Manufacturing Services,fit,866374,FLEX LTD.,3672,Printed Circuit Boards,2026-05-20,OK
+TRMB,Trimble,Electronic Equipment & Instruments,fit,864749,TRIMBLE INC.,3829,"Measuring & Controlling Devices, NEC",2026-02-25,OK
+ZBRA,Zebra Technologies,Electronic Equipment & Instruments,fit,877212,ZEBRA TECHNOLOGIES CORP,3560,General Industrial Machinery & Equipment,2026-02-12,OK
+ENTG,Entegris,Semiconductor Materials & Equipment,fit,1101302,ENTEGRIS INC,3089,"Plastics Products, NEC",2026-02-11,OK
+MKSI,MKS Instruments,Semiconductor Materials & Equipment,fit,1049502,MKS INC,3823,"Industrial Instruments For Measurement, Display, and Control",2026-02-24,OK
+FORM,FormFactor,Semiconductor Materials & Equipment,fit,1039399,FORMFACTOR INC,3674,Semiconductors & Related Devices,2026-02-20,OK
+AMKR,Amkor Technology,Semiconductor Materials & Equipment,fit,1047127,"AMKOR TECHNOLOGY, INC.",3674,Semiconductors & Related Devices,2026-02-20,OK
+LSCC,Lattice Semiconductor,Semiconductors,fit,855658,LATTICE SEMICONDUCTOR CORP,3674,Semiconductors & Related Devices,2026-02-13,OK
+RMBS,Rambus,Semiconductors,fit,917273,RAMBUS INC,3674,Semiconductors & Related Devices,2026-02-18,OK
+CRUS,Cirrus Logic,Semiconductors,fit,772406,"CIRRUS LOGIC, INC.",3674,Semiconductors & Related Devices,2026-05-21,OK
+SWKS,Skyworks Solutions,Semiconductors,fit,4127,"SKYWORKS SOLUTIONS, INC.",3674,Semiconductors & Related Devices,2026-11-10,OK
+MTSI,MACOM Technology,Semiconductors,fit,1493594,"MACOM Technology Solutions Holdings, Inc.",3674,Semiconductors & Related Devices,2026-11-12,OK
+SYNA,Synaptics,Semiconductors,fit,817720,SYNAPTICS Inc,3674,Semiconductors & Related Devices,2026-08-10,OK
+U,Unity Software,Application Software,fit,1810806,Unity Software Inc.,7372,Services-Prepackaged Software,2026-02-11,OK
+PATH,UiPath,Systems Software,fit,1734722,"UiPath, Inc.",7372,Services-Prepackaged Software,2026-03-25,OK
+AI,C3.ai,Application Software,fit,1577526,"C3.ai, Inc.",7372,Services-Prepackaged Software,2026-06-24,OK
+ASAN,Asana,Application Software,fit,1477720,"Asana, Inc.",7372,Services-Prepackaged Software,2026-03-13,OK
+FSLY,Fastly,Internet Services & Infrastructure,fit,1517413,"Fastly, Inc.",7372,Services-Prepackaged Software,2026-02-25,OK
+DOCN,DigitalOcean,Internet Services & Infrastructure,fit,1582961,"DigitalOcean Holdings, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",2026-02-24,OK
+AKAM,Akamai Technologies,Internet Services & Infrastructure,fit,1086222,AKAMAI TECHNOLOGIES INC,7389,"Services-Business Services, NEC",2026-02-20,OK
+RNG,RingCentral,Application Software,fit,1384905,"RingCentral, Inc.",7374,Services-Computer Processing & Data Preparation,2026-02-27,OK
+FIVN,Five9,Application Software,fit,1288847,"Five9, Inc.",7374,Services-Computer Processing & Data Preparation,2026-02-20,OK
+BL,BlackLine,Application Software,fit,1666134,"BLACKLINE, INC.",7372,Services-Prepackaged Software,2026-02-26,OK
+APPN,Appian,Application Software,fit,1441683,APPIAN CORP,7372,Services-Prepackaged Software,2026-02-19,OK
+GTLB,GitLab,Systems Software,fit,1653482,Gitlab Inc.,7372,Services-Prepackaged Software,2026-03-17,OK
+S,SentinelOne,Systems Software,fit,1583708,"SentinelOne, Inc.",7372,Services-Prepackaged Software,2026-03-19,OK
+TENB,Tenable,Systems Software,fit,1660280,"Tenable Holdings, Inc.",7372,Services-Prepackaged Software,2026-02-27,OK
+RPD,Rapid7,Systems Software,fit,1560327,"Rapid7, Inc.",7372,Services-Prepackaged Software,2026-02-19,OK
+QLYS,Qualys,Systems Software,fit,1107843,"QUALYS, INC.",7372,Services-Prepackaged Software,2026-02-20,OK
+EPAM,EPAM Systems,IT Consulting & Other Services,fit,1352010,"EPAM Systems, Inc.",7371,Services-Computer Programming Services,2026-02-26,OK
+DXC,DXC Technology,IT Consulting & Other Services,fit,1688568,DXC Technology Co,7374,Services-Computer Processing & Data Preparation,2026-05-08,OK
+KD,Kyndryl,IT Consulting & Other Services,fit,1867072,"Kyndryl Holdings, Inc.",7373,Services-Computer Integrated Systems Design,2026-05-29,OK
+ARW,Arrow Electronics,Technology Distributors,fit,7536,"ARROW ELECTRONICS, INC.",5065,"Wholesale-Electronic Parts & Equipment, NEC",2026-02-11,OK
+AVT,Avnet,Technology Distributors,fit,8858,AVNET INC,5065,"Wholesale-Electronic Parts & Equipment, NEC",2026-08-14,OK
+WDC,Western Digital,"Technology Hardware, Storage & Peripherals",fit,106040,WESTERN DIGITAL CORP,3572,Computer Storage Devices,2026-08-14,OK
+STX,Seagate Technology,"Technology Hardware, Storage & Peripherals",fit,1137789,Seagate Technology Holdings plc,3572,Computer Storage Devices,2026-08-04,OK
+PINS,Pinterest,Interactive Media & Services,fit,1506293,"PINTEREST, INC.",7370,"Services-Computer Programming, Data Processing, Etc.",2026-02-12,OK
+SNAP,Snap,Interactive Media & Services,fit,1564408,Snap Inc,7370,"Services-Computer Programming, Data Processing, Etc.",2026-02-05,OK
+WOLF,Wolfspeed,Semiconductors,test_case,895419,"WOLFSPEED, INC.",3674,Semiconductors & Related Devices,2026-08-20,OK_TEST_CASE
+LAZR,Luminar Technologies,Automotive Parts & Equipment,test_case,1758057,"Luminar Technologies, Inc./DE",3714,Motor Vehicle Parts & Accessories,2026-03-27,OK_TEST_CASE

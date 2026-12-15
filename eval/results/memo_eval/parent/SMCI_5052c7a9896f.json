@@ -1,0 +1,350 @@
+{
+ "ticker": "SMCI",
+ "cache_key": "SMCI_5052c7a9896f",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-06-30",
+  "clusters": "2026-06-30",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2027,
+    "fiscal_period": "Q1",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-11-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-06-30",
+    "filed_date": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10507,
+  "output_tokens": 2566,
+  "cost_usd_estimate": 0.0933,
+  "seconds": 20.0,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:19:58+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Super Micro Computer (SMCI) is in the Technology Hardware, Storage & Peripherals sub-industry and is grouped in the 16-company \"Low-margin, high-volume\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Avnet (AVT), Jabil (JBL), Amphenol (APH), EPAM Systems (EPAM) and Ciena (CIEN).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $39.1B), with filing text from the FY2026 10-K filed August 31, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Revenue growth of 77.8% is far above the cluster median of 10.5%, following 110.4% in 2024 and 46.6% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 10.8% is well below the cluster median of 21.8% and has declined each year from 13.8% in 2024 and 11.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of -17.8% compares with a cluster median of 5.3%, ranking at the bottom of the cluster after swinging from -17.4% in 2024 to 7.0% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and efficiency screen better than peers, with a current ratio of 3.87x versus a 1.36x median and asset turnover of 1.30x versus 1.11x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is in line, with debt/equity of 0.32x versus a 0.48x median, down from 0.74x in 2025, while interest coverage fell from 62.6x in 2024 to 14.2x in 2026.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder with fake development data.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The checklist found only a weak match for main risks; the retrieved 10-K text flags exposure to lawsuits, government inquiries and investigations that could have a material adverse effect.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ]
+   },
+   {
+    "text": "Cash and cash equivalents were $6,897.5 million as of September 30, 2026, down from $7,521.5 million as of June 30, 2026.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Operating cash flow was negative, with net cash used in operating activities of $(6,809.9) million in fiscal 2026 and $(434.0) million in the quarter ended September 30, 2026, tied to higher inventory and receivables.",
+    "citations": [
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Growth has been funded through borrowing facilities, receivable factoring, common stock, Mandatory Convertible Preferred Stock and convertible notes, and management believes it has adequate liquidity for the next 12 months.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020",
+     "P:SMCI_10Q_FY2027Q1_MDA_025"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects AI-driven data center demand to continue, while noting macroeconomic pressures and fiscal 2026 supply constraints for memory, storage, GPU and CPU components.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_004",
+     "P:SMCI_10K_FY2026_MDA_004"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Cash generation is the main issue: free-cash-flow margin and gross margin sit in the bottom quartile of the cluster while operating cash outflows continued into Q1 FY2027.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The main-risks search gave only a weak match and needs analyst review of the full risk factors, including legal and investigation exposure.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and says nothing about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the working-capital build in inventory and receivables is tied to confirmed orders, and when is it expected to convert to cash?",
+    "citations": []
+   },
+   {
+    "text": "What specific legal proceedings, government inquiries or investigations are currently pending, and what are their potential financial impacts?",
+    "citations": []
+   },
+   {
+    "text": "What drives the continued gross margin decline, and how much reflects component pricing versus customer mix?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Super Micro Computer (SMCI) is in the Technology Hardware, Storage & Peripherals sub-industry and is grouped in the 16-company \"Low-margin, high-volume\" peer cluster.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Avnet (AVT), Jabil (JBL), Amphenol (APH), EPAM Systems (EPAM) and Ciena (CIEN).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $39.1B), with filing text from the FY2026 10-K filed August 31, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Revenue growth of 77.8% is far above the cluster median of 10.5%, following 110.4% in 2024 and 46.6% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 10.8% is well below the cluster median of 21.8% and has declined each year from 13.8% in 2024 and 11.1% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of -17.8% compares with a cluster median of 5.3%, ranking at the bottom of the cluster after swinging from -17.4% in 2024 to 7.0% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity and efficiency screen better than peers, with a current ratio of 3.87x versus a 1.36x median and asset turnover of 1.30x versus 1.11x.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is in line, with debt/equity of 0.32x versus a 0.48x median, down from 0.74x in 2025, while interest coverage fell from 62.6x in 2024 to 14.2x in 2026.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder with fake development data.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The checklist found only a weak match for main risks; the retrieved 10-K text flags exposure to lawsuits, government inquiries and investigations that could have a material adverse effect.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ]
+   },
+   {
+    "text": "Cash and cash equivalents were $6,897.5 million as of September 30, 2026, down from $7,521.5 million as of June 30, 2026.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Operating cash flow was negative, with net cash used in operating activities of $(6,809.9) million in fiscal 2026 and $(434.0) million in the quarter ended September 30, 2026, tied to higher inventory and receivables.",
+    "citations": [
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Growth has been funded through borrowing facilities, receivable factoring, common stock, Mandatory Convertible Preferred Stock and convertible notes, and management believes it has adequate liquidity for the next 12 months.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020",
+     "P:SMCI_10Q_FY2027Q1_MDA_025"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "Management expects AI-driven data center demand to continue, while noting macroeconomic pressures and fiscal 2026 supply constraints for memory, storage, GPU and CPU components.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_004",
+     "P:SMCI_10K_FY2026_MDA_004"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Cash generation is the main issue: free-cash-flow margin and gross margin sit in the bottom quartile of the cluster while operating cash outflows continued into Q1 FY2027.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ]
+   },
+   {
+    "text": "Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "The main-risks search gave only a weak match and needs analyst review of the full risk factors, including legal and investigation exposure.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ]
+   },
+   {
+    "text": "The risk score is a development placeholder and says nothing about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How much of the working-capital build in inventory and receivables is tied to confirmed orders, and when is it expected to convert to cash?",
+    "citations": []
+   },
+   {
+    "text": "What specific legal proceedings, government inquiries or investigations are currently pending, and what are their potential financial impacts?",
+    "citations": []
+   },
+   {
+    "text": "What drives the continued gross margin decline, and how much reflects component pricing versus customer mix?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 22,
+  "kept": 22,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Super Micro Computer (SMCI)\n\n*Ratios: fiscal year ending 2026-06-30. Filings: 10-Q Q1 2027 (period ending 2026-09-30, filed 2026-11-06); 10-K FY 2026 (period ending 2026-06-30, filed 2026-08-31).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Super Micro Computer (SMCI) is in the Technology Hardware, Storage & Peripherals sub-industry and is grouped in the 16-company \"Low-margin, high-volume\" peer cluster. [T:peers]\n- Its nearest peers are Avnet (AVT), Jabil (JBL), Amphenol (APH), EPAM Systems (EPAM) and Ciena (CIEN). [T:peers]\n- Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $39.1B), with filing text from the FY2026 10-K filed August 31, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026. [T:ratios] [P:SMCI_10K_FY2026_MDA_035] [P:SMCI_10Q_FY2027Q1_MDA_020]\n\n## Position vs. peers\n- Revenue growth of 77.8% is far above the cluster median of 10.5%, following 110.4% in 2024 and 46.6% in 2025. [T:ratios]\n- Gross margin of 10.8% is well below the cluster median of 21.8% and has declined each year from 13.8% in 2024 and 11.1% in 2025. [T:ratios]\n- Free-cash-flow margin of -17.8% compares with a cluster median of 5.3%, ranking at the bottom of the cluster after swinging from -17.4% in 2024 to 7.0% in 2025. [T:ratios]\n- Liquidity and efficiency screen better than peers, with a current ratio of 3.87x versus a 1.36x median and asset turnover of 1.30x versus 1.11x. [T:ratios]\n- Leverage is in line, with debt/equity of 0.32x versus a 0.48x median, down from 0.74x in 2025, while interest coverage fell from 62.6x in 2024 to 14.2x in 2026. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder with fake development data. [T:distress]\n\n## Filing highlights\n- The checklist found only a weak match for main risks; the retrieved 10-K text flags exposure to lawsuits, government inquiries and investigations that could have a material adverse effect. [T:checklist] [P:SMCI_10K_FY2026_1A_045]\n- Cash and cash equivalents were $6,897.5 million as of September 30, 2026, down from $7,521.5 million as of June 30, 2026. [P:SMCI_10Q_FY2027Q1_MDA_020]\n- Operating cash flow was negative, with net cash used in operating activities of $(6,809.9) million in fiscal 2026 and $(434.0) million in the quarter ended September 30, 2026, tied to higher inventory and receivables. [P:SMCI_10K_FY2026_MDA_035] [P:SMCI_10Q_FY2027Q1_MDA_020]\n- Growth has been funded through borrowing facilities, receivable factoring, common stock, Mandatory Convertible Preferred Stock and convertible notes, and management believes it has adequate liquidity for the next 12 months. [P:SMCI_10Q_FY2027Q1_MDA_020] [P:SMCI_10Q_FY2027Q1_MDA_025]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- Management expects AI-driven data center demand to continue, while noting macroeconomic pressures and fiscal 2026 supply constraints for memory, storage, GPU and CPU components. [P:SMCI_10Q_FY2027Q1_MDA_004] [P:SMCI_10K_FY2026_MDA_004]\n\n## What to watch\n- Cash generation is the main issue: free-cash-flow margin and gross margin sit in the bottom quartile of the cluster while operating cash outflows continued into Q1 FY2027. [T:ratios] [P:SMCI_10Q_FY2027Q1_MDA_020]\n- Cluster fit is weak, with low reliability and an outlier flag, so comparisons should rely on the nearest peers rather than the cluster label. [T:peers]\n- The main-risks search gave only a weak match and needs analyst review of the full risk factors, including legal and investigation exposure. [T:checklist] [P:SMCI_10K_FY2026_1A_045]\n- The risk score is a development placeholder and says nothing about the company. [T:distress]\n\n## Open questions\n- How much of the working-capital build in inventory and receivables is tied to confirmed orders, and when is it expected to convert to cash?\n- What specific legal proceedings, government inquiries or investigations are currently pending, and what are their potential financial impacts?\n- What drives the continued gross margin decline, and how much reflects component pricing versus customer mix?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

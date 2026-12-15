@@ -1,0 +1,282 @@
+[
+ {
+  "item": 1,
+  "condition": "parent",
+  "ticker": "CRWD",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 2,
+  "condition": "parent",
+  "ticker": "MSFT",
+  "sid": "what_to_watch:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 3,
+  "condition": "parent",
+  "ticker": "MSFT",
+  "sid": "filing_highlights:6",
+  "judge_label": "supported"
+ },
+ {
+  "item": 4,
+  "condition": "chunk",
+  "ticker": "AAPL",
+  "sid": "filing_highlights:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 5,
+  "condition": "parent",
+  "ticker": "NVDA",
+  "sid": "filing_highlights:2",
+  "judge_label": "supported"
+ },
+ {
+  "item": 6,
+  "condition": "chunk",
+  "ticker": "ORCL",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 7,
+  "condition": "chunk",
+  "ticker": "NVDA",
+  "sid": "filing_highlights:1",
+  "judge_label": "supported"
+ },
+ {
+  "item": 8,
+  "condition": "chunk",
+  "ticker": "NFLX",
+  "sid": "filing_highlights:5",
+  "judge_label": "supported"
+ },
+ {
+  "item": 9,
+  "condition": "chunk",
+  "ticker": "AAPL",
+  "sid": "filing_highlights:4",
+  "judge_label": "supported"
+ },
+ {
+  "item": 10,
+  "condition": "parent",
+  "ticker": "AAPL",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 11,
+  "condition": "parent",
+  "ticker": "MSFT",
+  "sid": "what_to_watch:1",
+  "judge_label": "supported"
+ },
+ {
+  "item": 12,
+  "condition": "chunk",
+  "ticker": "WOLF",
+  "sid": "filing_highlights:6",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 13,
+  "condition": "chunk",
+  "ticker": "IBM",
+  "sid": "filing_highlights:6",
+  "judge_label": "supported"
+ },
+ {
+  "item": 14,
+  "condition": "parent",
+  "ticker": "LAZR",
+  "sid": "filing_highlights:5",
+  "judge_label": "supported"
+ },
+ {
+  "item": 15,
+  "condition": "chunk",
+  "ticker": "INTC",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 16,
+  "condition": "parent",
+  "ticker": "NVDA",
+  "sid": "filing_highlights:1",
+  "judge_label": "supported"
+ },
+ {
+  "item": 17,
+  "condition": "chunk",
+  "ticker": "IBM",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 18,
+  "condition": "chunk",
+  "ticker": "NVDA",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 19,
+  "condition": "chunk",
+  "ticker": "NFLX",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 20,
+  "condition": "chunk",
+  "ticker": "SMCI",
+  "sid": "filing_highlights:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 21,
+  "condition": "parent",
+  "ticker": "WOLF",
+  "sid": "what_to_watch:1",
+  "judge_label": "supported"
+ },
+ {
+  "item": 22,
+  "condition": "parent",
+  "ticker": "INTC",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 23,
+  "condition": "parent",
+  "ticker": "TXN",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 24,
+  "condition": "parent",
+  "ticker": "IBM",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 25,
+  "condition": "parent",
+  "ticker": "ORCL",
+  "sid": "filing_highlights:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 26,
+  "condition": "chunk",
+  "ticker": "MU",
+  "sid": "filing_highlights:6",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 27,
+  "condition": "parent",
+  "ticker": "HPE",
+  "sid": "what_to_watch:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 28,
+  "condition": "parent",
+  "ticker": "NVDA",
+  "sid": "snapshot:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 29,
+  "condition": "parent",
+  "ticker": "CRWD",
+  "sid": "filing_highlights:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 30,
+  "condition": "chunk",
+  "ticker": "META",
+  "sid": "snapshot:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 31,
+  "condition": "parent",
+  "ticker": "ORCL",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 32,
+  "condition": "chunk",
+  "ticker": "AAPL",
+  "sid": "what_to_watch:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 33,
+  "condition": "chunk",
+  "ticker": "IBM",
+  "sid": "filing_highlights:2",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 34,
+  "condition": "chunk",
+  "ticker": "INTC",
+  "sid": "filing_highlights:2",
+  "judge_label": "supported"
+ },
+ {
+  "item": 35,
+  "condition": "parent",
+  "ticker": "HPE",
+  "sid": "snapshot:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 36,
+  "condition": "parent",
+  "ticker": "NVDA",
+  "sid": "what_to_watch:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 37,
+  "condition": "chunk",
+  "ticker": "AAPL",
+  "sid": "filing_highlights:1",
+  "judge_label": "supported"
+ },
+ {
+  "item": 38,
+  "condition": "chunk",
+  "ticker": "NVDA",
+  "sid": "filing_highlights:3",
+  "judge_label": "supported"
+ },
+ {
+  "item": 39,
+  "condition": "chunk",
+  "ticker": "META",
+  "sid": "what_to_watch:3",
+  "judge_label": "partially_supported"
+ },
+ {
+  "item": 40,
+  "condition": "parent",
+  "ticker": "ORCL",
+  "sid": "snapshot:3",
+  "judge_label": "partially_supported"
+ }
+]

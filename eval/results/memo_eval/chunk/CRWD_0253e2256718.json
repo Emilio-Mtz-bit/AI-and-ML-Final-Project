@@ -1,0 +1,346 @@
+{
+ "ticker": "CRWD",
+ "cache_key": "CRWD_0253e2256718",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2026-01-31",
+  "clusters": "2026-01-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2027,
+    "fiscal_period": "Q3",
+    "period_end": "2026-10-31",
+    "filed_date": "2026-11-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2026,
+    "fiscal_period": "FY",
+    "period_end": "2026-01-31",
+    "filed_date": "2026-03-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10677,
+  "output_tokens": 2681,
+  "cost_usd_estimate": 0.0963,
+  "seconds": 23.1,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:20:05+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "CrowdStrike (CRWD) is a Systems Software company placed in the 20-member \"High-investment growth software\" cluster, whose profile features high stock comp and R&D intensity and low operating margin.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are GitLab (GTLB), UiPath (PATH), Okta (OKTA), Workday (WDAY) and Tenable (TENB).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (revenue of $4.8B), and filing passages come from the 10-K for fiscal 2026 and the 10-Q for the quarter ended October 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:CRWD_10K_FY2026_MDA_024",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Revenue growth of 21.7% is better than the cluster median of 13.1%, though it slowed from 36.3% in 2024 and 29.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage of -10.5x is worse than the cluster median of 37.2x and sits at the 11th percentile, deteriorating from -0.74x in 2024 and -4.42x in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Operating margin of -6.1% trails the 3.1% cluster median and has declined from -0.6% in 2024 and -2.9% in 2025, although the screen rates it in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 27.2% is above the 23.2% cluster median but has eased from 32.4% in 2024, while stock comp at 22.8% of revenue ranks at the 84th percentile versus a 19.3% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / equity of 0.17x exceeds the 0.00x cluster median but has fallen from 0.32x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K's risk summary says the July 19 Incident has had, and is expected to continue to have, an adverse effect on business, customer relations, reputation and results, alongside a history of losses and intense competition.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_002"
+    ]
+   },
+   {
+    "text": "The company also flags litigation, including matters connected with the July 19 Incident, and the 10-Q highlights acquisition integration risk and possible losses on Falcon Fund private investments.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_072",
+     "P:CRWD_10Q_FY2027Q3_1A_006"
+    ]
+   },
+   {
+    "text": "As of October 31, 2026, cash and cash equivalents were $5.4 billion, compared with $5.2 billion as of January 31, 2026, and management expects these plus operating cash flows to cover needs for at least 12 months.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034",
+     "P:CRWD_10K_FY2026_MDA_024"
+    ]
+   },
+   {
+    "text": "Management states it is not currently possible to reasonably estimate the loss or range of loss from proceedings related to the July 19 Incident.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "There were no significant changes to Senior Notes obligations during the nine months ended October 31, 2026, while non-cancelable purchase commitments totaled $7.1 billion as of that date.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management expects gross margin \"to increase modestly over the long term,\" though it could fluctuate period to period.",
+    "citations": [
+     "T:checklist",
+     "P:CRWD_10Q_FY2027Q3_MDA_011"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main quantitative flag is interest coverage in the bottom quartile of the cluster at -10.5x, linked to operating losses that widened to -6.1% in fiscal 2026.",
+    "citations": [
+     "T:checklist",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Unquantified exposure from July 19 Incident proceedings remains a key qualitative risk against the $5.4 billion cash position as of October 31, 2026.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "The risk score warning reflects only that the model is a placeholder and is not a signal about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "Has operating margin improved in the first three quarters of fiscal 2027 relative to the -6.1% recorded in fiscal 2026?",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "What is the potential size and timing of liabilities from July 19 Incident litigation and investigations, and are any settlements disclosed?",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "How do the $7.1 billion purchase commitments and Senior Notes maturities compare with expected free cash flow?",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "CrowdStrike (CRWD) is a Systems Software company placed in the 20-member \"High-investment growth software\" cluster, whose profile features high stock comp and R&D intensity and low operating margin.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are GitLab (GTLB), UiPath (PATH), Okta (OKTA), Workday (WDAY) and Tenable (TENB).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2026 (revenue of $4.8B), and filing passages come from the 10-K for fiscal 2026 and the 10-Q for the quarter ended October 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:CRWD_10K_FY2026_MDA_024",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Revenue growth of 21.7% is better than the cluster median of 13.1%, though it slowed from 36.3% in 2024 and 29.4% in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Interest coverage of -10.5x is worse than the cluster median of 37.2x and sits at the 11th percentile, deteriorating from -0.74x in 2024 and -4.42x in 2025.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Operating margin of -6.1% trails the 3.1% cluster median and has declined from -0.6% in 2024 and -2.9% in 2025, although the screen rates it in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 27.2% is above the 23.2% cluster median but has eased from 32.4% in 2024, while stock comp at 22.8% of revenue ranks at the 84th percentile versus a 19.3% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt / equity of 0.17x exceeds the 0.00x cluster median but has fallen from 0.32x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K's risk summary says the July 19 Incident has had, and is expected to continue to have, an adverse effect on business, customer relations, reputation and results, alongside a history of losses and intense competition.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_002"
+    ]
+   },
+   {
+    "text": "The company also flags litigation, including matters connected with the July 19 Incident, and the 10-Q highlights acquisition integration risk and possible losses on Falcon Fund private investments.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_072",
+     "P:CRWD_10Q_FY2027Q3_1A_006"
+    ]
+   },
+   {
+    "text": "As of October 31, 2026, cash and cash equivalents were $5.4 billion, compared with $5.2 billion as of January 31, 2026, and management expects these plus operating cash flows to cover needs for at least 12 months.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034",
+     "P:CRWD_10K_FY2026_MDA_024"
+    ]
+   },
+   {
+    "text": "Management states it is not currently possible to reasonably estimate the loss or range of loss from proceedings related to the July 19 Incident.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "There were no significant changes to Senior Notes obligations during the nine months ended October 31, 2026, while non-cancelable purchase commitments totaled $7.1 billion as of that date.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ]
+   },
+   {
+    "text": "No going-concern language was found, and management expects gross margin \"to increase modestly over the long term,\" though it could fluctuate period to period.",
+    "citations": [
+     "T:checklist",
+     "P:CRWD_10Q_FY2027Q3_MDA_011"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The main quantitative flag is interest coverage in the bottom quartile of the cluster at -10.5x, linked to operating losses that widened to -6.1% in fiscal 2026.",
+    "citations": [
+     "T:checklist",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Unquantified exposure from July 19 Incident proceedings remains a key qualitative risk against the $5.4 billion cash position as of October 31, 2026.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "The risk score warning reflects only that the model is a placeholder and is not a signal about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "Has operating margin improved in the first three quarters of fiscal 2027 relative to the -6.1% recorded in fiscal 2026?",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "What is the potential size and timing of liabilities from July 19 Incident litigation and investigations, and are any settlements disclosed?",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "How do the $7.1 billion purchase commitments and Senior Notes maturities compare with expected free cash flow?",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: CrowdStrike (CRWD)\n\n*Ratios: fiscal year ending 2026-01-31. Filings: 10-Q Q3 2027 (period ending 2026-10-31, filed 2026-11-23); 10-K FY 2026 (period ending 2026-01-31, filed 2026-03-05).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- CrowdStrike (CRWD) is a Systems Software company placed in the 20-member \"High-investment growth software\" cluster, whose profile features high stock comp and R&D intensity and low operating margin. [T:peers]\n- Its nearest peers are GitLab (GTLB), UiPath (PATH), Okta (OKTA), Workday (WDAY) and Tenable (TENB). [T:peers]\n- Ratios cover fiscal 2026 (revenue of $4.8B), and filing passages come from the 10-K for fiscal 2026 and the 10-Q for the quarter ended October 31, 2026. [T:ratios] [P:CRWD_10K_FY2026_MDA_024] [P:CRWD_10Q_FY2027Q3_MDA_034]\n\n## Position vs. peers\n- Revenue growth of 21.7% is better than the cluster median of 13.1%, though it slowed from 36.3% in 2024 and 29.4% in 2025. [T:ratios]\n- Interest coverage of -10.5x is worse than the cluster median of 37.2x and sits at the 11th percentile, deteriorating from -0.74x in 2024 and -4.42x in 2025. [T:ratios]\n- Operating margin of -6.1% trails the 3.1% cluster median and has declined from -0.6% in 2024 and -2.9% in 2025, although the screen rates it in line with peers. [T:ratios]\n- Free-cash-flow margin of 27.2% is above the 23.2% cluster median but has eased from 32.4% in 2024, while stock comp at 22.8% of revenue ranks at the 84th percentile versus a 19.3% median. [T:ratios]\n- Debt / equity of 0.17x exceeds the 0.00x cluster median but has fallen from 0.32x in 2024. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K's risk summary says the July 19 Incident has had, and is expected to continue to have, an adverse effect on business, customer relations, reputation and results, alongside a history of losses and intense competition. [P:CRWD_10K_FY2026_1A_002]\n- The company also flags litigation, including matters connected with the July 19 Incident, and the 10-Q highlights acquisition integration risk and possible losses on Falcon Fund private investments. [P:CRWD_10K_FY2026_1A_072] [P:CRWD_10Q_FY2027Q3_1A_006]\n- As of October 31, 2026, cash and cash equivalents were $5.4 billion, compared with $5.2 billion as of January 31, 2026, and management expects these plus operating cash flows to cover needs for at least 12 months. [P:CRWD_10Q_FY2027Q3_MDA_034] [P:CRWD_10K_FY2026_MDA_024]\n- Management states it is not currently possible to reasonably estimate the loss or range of loss from proceedings related to the July 19 Incident. [P:CRWD_10Q_FY2027Q3_MDA_034]\n- There were no significant changes to Senior Notes obligations during the nine months ended October 31, 2026, while non-cancelable purchase commitments totaled $7.1 billion as of that date. [P:CRWD_10Q_FY2027Q3_MDA_042]\n- No going-concern language was found, and management expects gross margin \"to increase modestly over the long term,\" though it could fluctuate period to period. [T:checklist] [P:CRWD_10Q_FY2027Q3_MDA_011]\n\n## What to watch\n- The main quantitative flag is interest coverage in the bottom quartile of the cluster at -10.5x, linked to operating losses that widened to -6.1% in fiscal 2026. [T:checklist] [T:ratios]\n- Unquantified exposure from July 19 Incident proceedings remains a key qualitative risk against the $5.4 billion cash position as of October 31, 2026. [P:CRWD_10Q_FY2027Q3_MDA_034]\n- The risk score warning reflects only that the model is a placeholder and is not a signal about the company. [T:distress]\n\n## Open questions\n- Has operating margin improved in the first three quarters of fiscal 2027 relative to the -6.1% recorded in fiscal 2026? [T:ratios]\n- What is the potential size and timing of liabilities from July 19 Incident litigation and investigations, and are any settlements disclosed? [P:CRWD_10Q_FY2027Q3_MDA_034]\n- How do the $7.1 billion purchase commitments and Senior Notes maturities compare with expected free cash flow? [P:CRWD_10Q_FY2027Q3_MDA_042]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

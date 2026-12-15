@@ -1,0 +1,360 @@
+{
+ "ticker": "IBM",
+ "cache_key": "IBM_35dcafc4ab14",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-31",
+  "clusters": "2025-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-31",
+    "filed_date": "2026-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 11313,
+  "output_tokens": 2801,
+  "cost_usd_estimate": 0.1013,
+  "seconds": 23.2,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:18:44+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "IBM is classified in IT Consulting & Other Services and sits in the 28-company \"Leveraged, lower-return\" peer cluster, profiled by high debt/assets, low free-cash-flow margin and low return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are NXP Semiconductors (NXPI), Zebra Technologies (ZBRA), Gartner (IT), MKS Instruments (MKSI) and Microchip Technology (MCHP).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 on revenue of $67.5B, and the filings reviewed are the FY2025 10-K filed February 24, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:IBM_10K_FY2025_MDA_069",
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is stronger than the cluster, with a net margin of 15.7% against a cluster median of 6.9%, recovering from 9.6% in 2024 after 12.1% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Return on equity of 32.5% (cluster median 7.3%) and return on assets of 7.0% (cluster median 2.9%) are also better than peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is worse than peers, with debt/equity of 2.07x versus a cluster median of 0.92x, although it declined from 2.79x in 2023 and 2.20x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 0.96x sits at the 7th percentile of the cluster, well below the 2.02x median, and was 1.04x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 17.9% is in line with peers but has eased from 20.5% in 2023 and 19.8% in 2024; operating income was estimated from pre-tax income.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight tax exposure including OECD global minimum tax rules, pension funding and liquidity risk, currency and financing-business risks, and reliance on limited suppliers for some semiconductors.",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_016",
+     "P:IBM_10K_FY2025_1A_018",
+     "P:IBM_10K_FY2025_1A_008"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, IBM reported $11.1 billion of cash, restricted cash and short-term marketable securities, versus $14.5 billion at year-end 2025, plus $10.0 billion in undrawn global credit facilities.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063",
+     "P:IBM_10K_FY2025_MDA_069"
+    ]
+   },
+   {
+    "text": "Debt levels increased $2.6 billion from December 31, 2025, after $9.4 billion of 2026 issuance, while ratings remained A-, A3 and A- for senior long-term debt.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   },
+   {
+    "text": "Management states debt covenants are \"well within the required levels\" and there are no ratings-trigger provisions, though derivative agreements could terminate below investment grade, with $728 million in liability positions at September 30, 2026.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "For the first nine months of 2026, total revenue grew 4.9 percent as reported, and management describes hybrid cloud and AI as \"the two most consequential technologies for enterprise performance.\"",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012",
+     "P:IBM_10K_FY2025_MDA_065"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Balance-sheet metrics are the main relative weakness, with IBM in the bottom quartile of its cluster on debt/equity and current ratio.",
+    "citations": [
+     "T:checklist",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The 2026 increase in debt and lower cash balance as of September 30, 2026 merit monitoring against the stated aim of operating at a single A credit rating.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   },
+   {
+    "text": "The risk score cannot be used yet because the model is a placeholder, which reflects tool status rather than company condition.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $9.4 billion of 2026 debt issuance be deployed, and how will it affect debt/equity relative to the 2.07x fiscal 2025 level?",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "What explains the decline in free-cash-flow margin since 2023, and how much does the Financing receivables adjustment influence reported free cash flow?",
+    "citations": [
+     "T:ratios",
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ]
+   },
+   {
+    "text": "What pension funding requirements could arise under adverse market conditions, and how would they interact with the sub-1.0x current ratio?",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_018",
+     "T:ratios"
+    ]
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "IBM is classified in IT Consulting & Other Services and sits in the 28-company \"Leveraged, lower-return\" peer cluster, profiled by high debt/assets, low free-cash-flow margin and low return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are NXP Semiconductors (NXPI), Zebra Technologies (ZBRA), Gartner (IT), MKS Instruments (MKSI) and Microchip Technology (MCHP).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 on revenue of $67.5B, and the filings reviewed are the FY2025 10-K filed February 24, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:IBM_10K_FY2025_MDA_069",
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Profitability is stronger than the cluster, with a net margin of 15.7% against a cluster median of 6.9%, recovering from 9.6% in 2024 after 12.1% in 2023.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Return on equity of 32.5% (cluster median 7.3%) and return on assets of 7.0% (cluster median 2.9%) are also better than peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Leverage is worse than peers, with debt/equity of 2.07x versus a cluster median of 0.92x, although it declined from 2.79x in 2023 and 2.20x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The current ratio of 0.96x sits at the 7th percentile of the cluster, well below the 2.02x median, and was 1.04x in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin of 17.9% is in line with peers but has eased from 20.5% in 2023 and 19.8% in 2024; operating income was estimated from pre-tax income.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-K risk factors highlight tax exposure including OECD global minimum tax rules, pension funding and liquidity risk, currency and financing-business risks, and reliance on limited suppliers for some semiconductors.",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_016",
+     "P:IBM_10K_FY2025_1A_018",
+     "P:IBM_10K_FY2025_1A_008"
+    ]
+   },
+   {
+    "text": "As of September 30, 2026, IBM reported $11.1 billion of cash, restricted cash and short-term marketable securities, versus $14.5 billion at year-end 2025, plus $10.0 billion in undrawn global credit facilities.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063",
+     "P:IBM_10K_FY2025_MDA_069"
+    ]
+   },
+   {
+    "text": "Debt levels increased $2.6 billion from December 31, 2025, after $9.4 billion of 2026 issuance, while ratings remained A-, A3 and A- for senior long-term debt.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   },
+   {
+    "text": "Management states debt covenants are \"well within the required levels\" and there are no ratings-trigger provisions, though derivative agreements could terminate below investment grade, with $728 million in liability positions at September 30, 2026.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   },
+   {
+    "text": "For the first nine months of 2026, total revenue grew 4.9 percent as reported, and management describes hybrid cloud and AI as \"the two most consequential technologies for enterprise performance.\"",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012",
+     "P:IBM_10K_FY2025_MDA_065"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "Balance-sheet metrics are the main relative weakness, with IBM in the bottom quartile of its cluster on debt/equity and current ratio.",
+    "citations": [
+     "T:checklist",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "The 2026 increase in debt and lower cash balance as of September 30, 2026 merit monitoring against the stated aim of operating at a single A credit rating.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ]
+   },
+   {
+    "text": "The risk score cannot be used yet because the model is a placeholder, which reflects tool status rather than company condition.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $9.4 billion of 2026 debt issuance be deployed, and how will it affect debt/equity relative to the 2.07x fiscal 2025 level?",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063",
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "What explains the decline in free-cash-flow margin since 2023, and how much does the Financing receivables adjustment influence reported free cash flow?",
+    "citations": [
+     "T:ratios",
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ]
+   },
+   {
+    "text": "What pension funding requirements could arise under adverse market conditions, and how would they interact with the sub-1.0x current ratio?",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_018",
+     "T:ratios"
+    ]
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [
+  {
+   "section": "open_questions",
+   "number": "-1.0",
+   "text": "What pension funding requirements could arise under adverse market conditions, and how would they interact with the sub-1.0x current ratio?"
+  }
+ ],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 1
+ },
+ "markdown": "# Company health memo: IBM (IBM)\n\n*Ratios: fiscal year ending 2025-12-31. Filings: 10-Q Q3 2026 (period ending 2026-09-30, filed 2026-10-22); 10-K FY 2025 (period ending 2025-12-31, filed 2026-02-24).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- IBM is classified in IT Consulting & Other Services and sits in the 28-company \"Leveraged, lower-return\" peer cluster, profiled by high debt/assets, low free-cash-flow margin and low return on assets. [T:peers]\n- Its nearest peers are NXP Semiconductors (NXPI), Zebra Technologies (ZBRA), Gartner (IT), MKS Instruments (MKSI) and Microchip Technology (MCHP). [T:peers]\n- Ratios cover fiscal 2025 on revenue of $67.5B, and the filings reviewed are the FY2025 10-K filed February 24, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026. [T:ratios] [P:IBM_10K_FY2025_MDA_069] [P:IBM_10Q_FY2026Q3_MDA_063]\n\n## Position vs. peers\n- Profitability is stronger than the cluster, with a net margin of 15.7% against a cluster median of 6.9%, recovering from 9.6% in 2024 after 12.1% in 2023. [T:ratios]\n- Return on equity of 32.5% (cluster median 7.3%) and return on assets of 7.0% (cluster median 2.9%) are also better than peers. [T:ratios]\n- Leverage is worse than peers, with debt/equity of 2.07x versus a cluster median of 0.92x, although it declined from 2.79x in 2023 and 2.20x in 2024. [T:ratios]\n- The current ratio of 0.96x sits at the 7th percentile of the cluster, well below the 2.02x median, and was 1.04x in 2024. [T:ratios]\n- Free-cash-flow margin of 17.9% is in line with peers but has eased from 20.5% in 2023 and 19.8% in 2024; operating income was estimated from pre-tax income. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-K risk factors highlight tax exposure including OECD global minimum tax rules, pension funding and liquidity risk, currency and financing-business risks, and reliance on limited suppliers for some semiconductors. [P:IBM_10K_FY2025_1A_016] [P:IBM_10K_FY2025_1A_018] [P:IBM_10K_FY2025_1A_008]\n- As of September 30, 2026, IBM reported $11.1 billion of cash, restricted cash and short-term marketable securities, versus $14.5 billion at year-end 2025, plus $10.0 billion in undrawn global credit facilities. [P:IBM_10Q_FY2026Q3_MDA_063] [P:IBM_10K_FY2025_MDA_069]\n- Debt levels increased $2.6 billion from December 31, 2025, after $9.4 billion of 2026 issuance, while ratings remained A-, A3 and A- for senior long-term debt. [P:IBM_10Q_FY2026Q3_MDA_063]\n- Management states debt covenants are \"well within the required levels\" and there are no ratings-trigger provisions, though derivative agreements could terminate below investment grade, with $728 million in liability positions at September 30, 2026. [P:IBM_10Q_FY2026Q3_MDA_064]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n- For the first nine months of 2026, total revenue grew 4.9 percent as reported, and management describes hybrid cloud and AI as \"the two most consequential technologies for enterprise performance.\" [P:IBM_10Q_FY2026Q3_MDA_012] [P:IBM_10K_FY2025_MDA_065]\n\n## What to watch\n- Balance-sheet metrics are the main relative weakness, with IBM in the bottom quartile of its cluster on debt/equity and current ratio. [T:checklist] [T:ratios]\n- The 2026 increase in debt and lower cash balance as of September 30, 2026 merit monitoring against the stated aim of operating at a single A credit rating. [P:IBM_10Q_FY2026Q3_MDA_063]\n- The risk score cannot be used yet because the model is a placeholder, which reflects tool status rather than company condition. [T:distress]\n\n## Open questions\n- How will the $9.4 billion of 2026 debt issuance be deployed, and how will it affect debt/equity relative to the 2.07x fiscal 2025 level? [P:IBM_10Q_FY2026Q3_MDA_063] [T:ratios]\n- What explains the decline in free-cash-flow margin since 2023, and how much does the Financing receivables adjustment influence reported free cash flow? [T:ratios] [P:IBM_10Q_FY2026Q3_MDA_064]\n- What pension funding requirements could arise under adverse market conditions, and how would they interact with the sub-1.0x current ratio? [P:IBM_10K_FY2025_1A_018] [T:ratios]\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

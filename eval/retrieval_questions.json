@@ -1,0 +1,416 @@
+{
+ "about": "Phase 6 retrieval test set (DRAFT, 2026-12-13). One company per question, as in the app. 'evidence' = short verbatim phrases from the filing: a retrieved chunk is a hit if its text contains any of them (after normalising quotes, spaces and case). Matching on text instead of chunk IDs lets the same set score the 250-token index, the 450-token index and Voyage, whose chunk IDs differ. 'gold_chunk_ids' = the 450-token chunks that contain the evidence; filled and checked by eval/retrieval_eval.py --fill. Questions are paraphrased on purpose so keyword search (BM25) gets no free ride from copied wording. Unanswerable questions are on-topic but the filings do not disclose the answer (checked by text search on 2026-12-13): the right result is a low top score, not a hit. form_needed = which filing holds the answer; '10-Q' questions have a 10-K distractor where noted.",
+ "index": "chunks_c450",
+ "questions": [
+  {
+   "id": "R01",
+   "ticker": "NVDA",
+   "question": "How much did Nvidia have to write off after the US required a license to sell H20 chips in China?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "$4.5 billion charge"
+   ],
+   "gold_chunk_ids": [
+    "NVDA_10K_FY2026_1A_046",
+    "NVDA_10K_FY2026_MDA_002",
+    "NVDA_10K_FY2026_MDA_005",
+    "NVDA_10K_FY2026_MDA_012",
+    "NVDA_10K_FY2026_MDA_014",
+    "NVDA_10Q_FY2027Q2_MDA_015",
+    "NVDA_10Q_FY2027Q2_MDA_017"
+   ]
+  },
+  {
+   "id": "R02",
+   "ticker": "NVDA",
+   "question": "Has Nvidia made any money yet from the licenses to ship H200 chips to Chinese customers?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "not generated any revenue under the H200 licensing program"
+   ],
+   "gold_chunk_ids": [
+    "NVDA_10K_FY2026_1A_047",
+    "NVDA_10K_FY2026_MDA_003"
+   ]
+  },
+  {
+   "id": "R03",
+   "ticker": "INTC",
+   "question": "Why did Intel Foundry's revenue jump in the third quarter of 2026?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "non-recurring foundry contract"
+   ],
+   "gold_chunk_ids": [
+    "INTC_10Q_FY2026Q3_MDA_016",
+    "INTC_10Q_FY2026Q3_MDA_023"
+   ]
+  },
+  {
+   "id": "R04",
+   "ticker": "MSFT",
+   "question": "How fast did Azure grow in Microsoft's most recent quarter?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "Azure revenue increased 48%"
+   ],
+   "gold_chunk_ids": [
+    "MSFT_10Q_FY2027Q1_MDA_002"
+   ],
+   "distractor": "10-K says Azure grew 41% for the full fiscal year 2026 (MSFT_10K_FY2026_MDA_012)"
+  },
+  {
+   "id": "R05",
+   "ticker": "WOLF",
+   "question": "What minimum cash requirement does Wolfspeed have to meet under its 2030 notes?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "liquidity maintenance financial covenant"
+   ],
+   "gold_chunk_ids": [
+    "WOLF_10K_FY2024_1A_044"
+   ]
+  },
+  {
+   "id": "R06",
+   "ticker": "WOLF",
+   "question": "Has Wolfspeed's management questioned whether the company can survive the next twelve months?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "substantial doubt about our ability to continue"
+   ],
+   "gold_chunk_ids": [
+    "WOLF_10Q_FY2025Q3_MDA_023",
+    "WOLF_10Q_FY2025Q3_1A_001",
+    "WOLF_10Q_FY2025Q3_1A_008",
+    "WOLF_10Q_FY2025Q3_1A_010"
+   ]
+  },
+  {
+   "id": "R07",
+   "ticker": "LAZR",
+   "question": "Does Luminar have enough money to pay its obligations over the coming year?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "insufficient funding to meet its obligations",
+    "ability to continue as a going concern"
+   ],
+   "gold_chunk_ids": [
+    "LAZR_10Q_FY2025Q3_MDA_037",
+    "LAZR_10Q_FY2025Q3_1A_002",
+    "LAZR_10Q_FY2025Q3_1A_004",
+    "LAZR_10Q_FY2025Q3_1A_005"
+   ]
+  },
+  {
+   "id": "R08",
+   "ticker": "SMCI",
+   "question": "Were Super Micro's controls over financial reporting working at the end of fiscal 2026?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "was not effective as of June 30, 2026"
+   ],
+   "gold_chunk_ids": [
+    "SMCI_10K_FY2026_1A_043"
+   ]
+  },
+  {
+   "id": "R09",
+   "ticker": "CRWD",
+   "question": "Is CrowdStrike being sued over its July 2024 software outage?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "1A",
+   "form_needed": "either",
+   "evidence": [
+    "legal proceedings relating to the July 19 Incident",
+    "we are subject to lawsuits, claims and inquiries"
+   ],
+   "gold_chunk_ids": [
+    "CRWD_10K_FY2026_1A_006",
+    "CRWD_10K_FY2026_MDA_006",
+    "CRWD_10Q_FY2027Q3_MDA_006"
+   ],
+   "note": "Added the 10-Q phrase after the first run: the 10-Q answers in different words (missed gold, not a retrieval error)"
+  },
+  {
+   "id": "R10",
+   "ticker": "META",
+   "question": "How much did the metaverse and AR/VR hardware unit cut Meta's 2025 operating profit?",
+   "answerable": true,
+   "kind": "number",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "reduced our 2025 overall operating profit by approximately $19.19 billion"
+   ],
+   "gold_chunk_ids": [
+    "META_10K_FY2025_1A_043"
+   ]
+  },
+  {
+   "id": "R11",
+   "ticker": "IBM",
+   "question": "How did IBM's consulting business perform in 2025?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "Consulting revenue increased 1.8 percent",
+    "Consulting revenue $21,055"
+   ],
+   "gold_chunk_ids": [
+    "IBM_10K_FY2025_MDA_007",
+    "IBM_10K_FY2025_MDA_030"
+   ],
+   "note": "IBM's MD&A comes from Exhibit 13 (process log problem #9): tests that fix"
+  },
+  {
+   "id": "R12",
+   "ticker": "AAPL",
+   "question": "Which countries are hit by the new US import duties that Apple describes?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "additional tariffs on imports from China mainland, India"
+   ],
+   "gold_chunk_ids": [
+    "AAPL_10K_FY2026_1A_005",
+    "AAPL_10K_FY2026_MDA_003"
+   ]
+  },
+  {
+   "id": "R13",
+   "ticker": "AAPL",
+   "question": "What drove the change in iPhone sales in fiscal 2026?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "higher net sales of Pro models"
+   ],
+   "gold_chunk_ids": [
+    "AAPL_10K_FY2026_MDA_007"
+   ]
+  },
+  {
+   "id": "R14",
+   "ticker": "MU",
+   "question": "What manufacturing difficulties does Micron face with its high-bandwidth memory for AI?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "acceptable yields and quality for HBM"
+   ],
+   "gold_chunk_ids": [
+    "MU_10K_FY2026_1A_016"
+   ]
+  },
+  {
+   "id": "R15",
+   "ticker": "ORCL",
+   "question": "What is the size of Oracle's contracted backlog as of the latest quarter?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "Remaining performance obligations were $664 billion"
+   ],
+   "gold_chunk_ids": [
+    "ORCL_10Q_FY2026Q1_MDA_035"
+   ],
+   "distractor": "10-K gives $638 billion as of May 31, 2026 (ORCL_10K_FY2026_MDA_039)"
+  },
+  {
+   "id": "R16",
+   "ticker": "HPE",
+   "question": "When did HPE close its purchase of Juniper?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "Juniper Networks on July 2, 2025"
+   ],
+   "gold_chunk_ids": [
+    "HPE_10K_FY2025_1A_007",
+    "HPE_10K_FY2025_MDA_009",
+    "HPE_10Q_FY2026Q3_MDA_011"
+   ]
+  },
+  {
+   "id": "R17",
+   "ticker": "AVGO",
+   "question": "Did the VMware deal make Broadcom more dependent on distributors and resellers?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "dependence on channel partners has increased following the acquisition of VMware"
+   ],
+   "gold_chunk_ids": [
+    "AVGO_10K_FY2025_1A_027"
+   ]
+  },
+  {
+   "id": "R18",
+   "ticker": "TXN",
+   "question": "How much did Texas Instruments spend on new plants and equipment in 2025?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "invested $4.55 billion in capital expenditures",
+    "Capital expenditures were $4.55 billion"
+   ],
+   "gold_chunk_ids": [
+    "TXN_10K_FY2025_MDA_003",
+    "TXN_10K_FY2025_MDA_009"
+   ],
+   "note": "Added the liquidity-section phrase after the 250-token run: same figure in other words (missed gold)"
+  },
+  {
+   "id": "R19",
+   "ticker": "NFLX",
+   "question": "What risks does Netflix see in selling ads on its service?",
+   "answerable": true,
+   "kind": "risk",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "Our advertising offering is subject to various risks"
+   ],
+   "gold_chunk_ids": [
+    "NFLX_10K_FY2025_1A_016"
+   ]
+  },
+  {
+   "id": "R20",
+   "ticker": "AMD",
+   "question": "Which business did AMD prioritise growing in 2025?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "MDA",
+   "form_needed": "10-K",
+   "evidence": [
+    "accelerating growth in the Data Center segment"
+   ],
+   "gold_chunk_ids": [
+    "AMD_10K_FY2025_MDA_003"
+   ]
+  },
+  {
+   "id": "R21",
+   "ticker": "GOOGL",
+   "question": "How much did Alphabet spend on capex in the last reported quarter?",
+   "answerable": true,
+   "kind": "number",
+   "section": "MDA",
+   "form_needed": "10-Q",
+   "evidence": [
+    "were $51.4 billion for the three months ended September 30, 2026"
+   ],
+   "gold_chunk_ids": [
+    "GOOGL_10Q_FY2026Q3_MDA_012"
+   ]
+  },
+  {
+   "id": "R22",
+   "ticker": "META",
+   "question": "What is Meta expecting for Reality Labs losses in 2026?",
+   "answerable": true,
+   "kind": "fact",
+   "section": "1A",
+   "form_needed": "10-K",
+   "evidence": [
+    "2026 Reality Labs operating losses to remain similar to 2025"
+   ],
+   "gold_chunk_ids": [
+    "META_10K_FY2025_1A_043"
+   ]
+  },
+  {
+   "id": "U01",
+   "ticker": "AAPL",
+   "question": "How many iPhone units did Apple sell in fiscal 2026?",
+   "answerable": false,
+   "kind": "unanswerable",
+   "evidence": [],
+   "gold_chunk_ids": [],
+   "why": "Apple reports iPhone net sales, not units; near-miss passage: AAPL_10K_FY2026_MDA_007"
+  },
+  {
+   "id": "U02",
+   "ticker": "MSFT",
+   "question": "How many paid Microsoft 365 Copilot seats does Microsoft have?",
+   "answerable": false,
+   "kind": "unanswerable",
+   "evidence": [],
+   "gold_chunk_ids": [],
+   "why": "Only total Microsoft 365 commercial seat growth is given (6% / 5%); near-miss: MSFT_10K_FY2026_MDA_011"
+  },
+  {
+   "id": "U03",
+   "ticker": "NFLX",
+   "question": "How many members are on Netflix's ad-supported plan?",
+   "answerable": false,
+   "kind": "unanswerable",
+   "evidence": [],
+   "gold_chunk_ids": [],
+   "why": "The ad plan is mentioned in risk factors, no member count"
+  },
+  {
+   "id": "U04",
+   "ticker": "META",
+   "question": "How much revenue does WhatsApp generate on its own?",
+   "answerable": false,
+   "kind": "unanswerable",
+   "evidence": [],
+   "gold_chunk_ids": [],
+   "why": "WhatsApp paid messaging is folded into Family of Apps 'Other revenue'; no standalone figure"
+  },
+  {
+   "id": "U05",
+   "ticker": "NVDA",
+   "question": "What price does Nvidia charge for a single Blackwell GPU?",
+   "answerable": false,
+   "kind": "unanswerable",
+   "evidence": [],
+   "gold_chunk_ids": [],
+   "why": "No unit prices disclosed; only general mentions of average selling prices"
+  }
+ ]
+}

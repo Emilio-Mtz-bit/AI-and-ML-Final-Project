@@ -1,0 +1,340 @@
+{
+ "ticker": "META",
+ "cache_key": "META_48b399d282ed",
+ "prompt_version": "memo_v2",
+ "versions": {
+  "kmeans": "kmeans_v2",
+  "distress": "fake_v0",
+  "index": "index_2026Q4",
+  "embedding_model": "BAAI/bge-small-en-v1.5"
+ },
+ "as_of": {
+  "ratios": "2025-12-31",
+  "clusters": "2025-12-31",
+  "distress": "unknown",
+  "filings": [
+   {
+    "form_type": "10-Q",
+    "fiscal_year": 2026,
+    "fiscal_period": "Q3",
+    "period_end": "2026-09-30",
+    "filed_date": "2026-10-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+   },
+   {
+    "form_type": "10-K",
+    "fiscal_year": 2025,
+    "fiscal_period": "FY",
+    "period_end": "2025-12-31",
+    "filed_date": "2026-01-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+   }
+  ]
+ },
+ "llm": {
+  "model": "claude-opus-5-5",
+  "request_id": null,
+  "input_tokens": 10592,
+  "output_tokens": 2686,
+  "cost_usd_estimate": 0.0961,
+  "seconds": 21.4,
+  "fell_back": false,
+  "generated_at": "2026-12-14T02:19:06+00:00"
+ },
+ "raw": {
+  "snapshot": [
+   {
+    "text": "Meta Platforms (META), in the Interactive Media & Services sub-industry, is screened against the 33-company \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Cadence Design Systems (CDNS), Intuit (INTU), Broadcom (AVGO), Nutanix (NTNX) and Autodesk (ADSK).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 41.4% is well above the 27.4% cluster median (94th percentile), up from 34.7% in 2023 though slightly below 42.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 82.0% beats the 64.3% cluster median and has edged up from 80.8% in 2023, while revenue growth of 22.2% exceeds the 14.0% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median, although the screen still rates it in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, still near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity screens strong, with a current ratio of 2.60x against a 1.72x cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-Q flags reliance on third-party technical infrastructure and supply-chain challenges, with $454.52 billion of non-cancelable contractual commitments as of September 30, 2026, mostly for cloud capacity and infrastructure.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "The 10-K warns that investments in AI initiatives and Reality Labs reduce operating margin and that unsuccessful investments would harm financial performance.",
+    "citations": [
+     "P:META_10K_FY2025_1A_041"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, versus $81.59 billion as of December 31, 2025, supported by $24.91 billion of May 2026 note proceeds.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ]
+   },
+   {
+    "text": "During the nine months to September 30, 2026, $85.82 billion of capital expenditures were made and $10.80 billion of money market funds were reclassified as restricted cash for infrastructure escrow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   },
+   {
+    "text": "Management expects available funds to cover needs for the next 12 months and beyond, but also expects to seek additional capital through debt, equity or other financing from time to time.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The only screen flag is the placeholder risk score, which reflects an undefined model rather than any finding about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   },
+   {
+    "text": "Priority items are the rising debt/equity ratio, the 2025 drop in free-cash-flow margin and the scale of infrastructure commitments, including roughly $355.73 billion of uncommenced leases as of September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Management states it expects infrastructure investments tied to AI initiatives to continue to increase, which bears on future margins and cash flow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $121.41 billion of commitments due in 2027 be funded relative to operating cash flow and planned debt issuance?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "What are the terms and status of the Recapitalization referenced in the 10-Q, and has any stockholder litigation arisen?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "Does the free-cash-flow margin decline continue through 2026 as capital expenditures rise?",
+    "citations": []
+   }
+  ]
+ },
+ "sections": {
+  "snapshot": [
+   {
+    "text": "Meta Platforms (META), in the Interactive Media & Services sub-industry, is screened against the 33-company \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets.",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Its nearest peers are Cadence Design Systems (CDNS), Intuit (INTU), Broadcom (AVGO), Nutanix (NTNX) and Autodesk (ADSK).",
+    "citations": [
+     "T:peers"
+    ]
+   },
+   {
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   }
+  ],
+  "position_vs_peers": [
+   {
+    "text": "Operating margin of 41.4% is well above the 27.4% cluster median (94th percentile), up from 34.7% in 2023 though slightly below 42.2% in 2024.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Gross margin of 82.0% beats the 64.3% cluster median and has edged up from 80.8% in 2023, while revenue growth of 22.2% exceeds the 14.0% median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median, although the screen still rates it in line with peers.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, still near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median.",
+    "citations": [
+     "T:ratios"
+    ]
+   },
+   {
+    "text": "Liquidity screens strong, with a current ratio of 2.60x against a 1.72x cluster median.",
+    "citations": [
+     "T:ratios"
+    ]
+   }
+  ],
+  "risk_signal": [
+   {
+    "text": "No real risk score is available yet because the distress model is a placeholder.",
+    "citations": [
+     "T:distress"
+    ]
+   }
+  ],
+  "filing_highlights": [
+   {
+    "text": "The 10-Q flags reliance on third-party technical infrastructure and supply-chain challenges, with $454.52 billion of non-cancelable contractual commitments as of September 30, 2026, mostly for cloud capacity and infrastructure.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "The 10-K warns that investments in AI initiatives and Reality Labs reduce operating margin and that unsuccessful investments would harm financial performance.",
+    "citations": [
+     "P:META_10K_FY2025_1A_041"
+    ]
+   },
+   {
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, versus $81.59 billion as of December 31, 2025, supported by $24.91 billion of May 2026 note proceeds.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ]
+   },
+   {
+    "text": "During the nine months to September 30, 2026, $85.82 billion of capital expenditures were made and $10.80 billion of money market funds were reclassified as restricted cash for infrastructure escrow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ]
+   },
+   {
+    "text": "Management expects available funds to cover needs for the next 12 months and beyond, but also expects to seek additional capital through debt, equity or other financing from time to time.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "No going-concern language was found in the filings reviewed.",
+    "citations": [
+     "T:checklist"
+    ]
+   }
+  ],
+  "what_to_watch": [
+   {
+    "text": "The only screen flag is the placeholder risk score, which reflects an undefined model rather than any finding about the company.",
+    "citations": [
+     "T:distress"
+    ]
+   },
+   {
+    "text": "Priority items are the rising debt/equity ratio, the 2025 drop in free-cash-flow margin and the scale of infrastructure commitments, including roughly $355.73 billion of uncommenced leases as of September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "Management states it expects infrastructure investments tied to AI initiatives to continue to increase, which bears on future margins and cash flow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009"
+    ]
+   }
+  ],
+  "open_questions": [
+   {
+    "text": "How will the $121.41 billion of commitments due in 2027 be funded relative to operating cash flow and planned debt issuance?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ]
+   },
+   {
+    "text": "What are the terms and status of the Recapitalization referenced in the 10-Q, and has any stockholder litigation arisen?",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005"
+    ]
+   },
+   {
+    "text": "Does the free-cash-flow margin decline continue through 2026 as capital expenditures rise?",
+    "citations": []
+   }
+  ]
+ },
+ "dropped": [],
+ "unverified_numbers": [],
+ "coverage_issues": [],
+ "stats": {
+  "sentences": 21,
+  "kept": 21,
+  "dropped": 0,
+  "unverified_numbers": 0
+ },
+ "markdown": "# Company health memo: Meta Platforms (META)\n\n*Ratios: fiscal year ending 2025-12-31. Filings: 10-Q Q3 2026 (period ending 2026-09-30, filed 2026-10-22); 10-K FY 2025 (period ending 2025-12-31, filed 2026-01-29).*  \n*Peer model kmeans_v2 · risk model fake_v0 · index index_2026Q4 · written by claude-opus-5-5 on 2026-12-14.*\n\n## Snapshot\n- Meta Platforms (META), in the Interactive Media & Services sub-industry, is screened against the 33-company \"Profitable tech leaders\" cluster, whose profile is high operating margin, free-cash-flow margin and return on assets. [T:peers]\n- Its nearest peers are Cadence Design Systems (CDNS), Intuit (INTU), Broadcom (AVGO), Nutanix (NTNX) and Autodesk (ADSK). [T:peers]\n- Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026. [T:ratios] [P:META_10K_FY2025_MDA_003] [P:META_10Q_FY2026Q3_MDA_031]\n\n## Position vs. peers\n- Operating margin of 41.4% is well above the 27.4% cluster median (94th percentile), up from 34.7% in 2023 though slightly below 42.2% in 2024. [T:ratios]\n- Gross margin of 82.0% beats the 64.3% cluster median and has edged up from 80.8% in 2023, while revenue growth of 22.2% exceeds the 14.0% median. [T:ratios]\n- Free-cash-flow margin fell to 22.9% in 2025 from 32.9% in 2024, below the 28.9% cluster median, although the screen still rates it in line with peers. [T:ratios]\n- Debt/equity rose from 0.12x in 2023 to 0.27x in 2025, still near the 0.30x cluster median, while interest coverage declined from 100.0x to 71.5x versus a 36.8x median. [T:ratios]\n- Liquidity screens strong, with a current ratio of 2.60x against a 1.72x cluster median. [T:ratios]\n\n## Risk signal\n- No real risk score is available yet because the distress model is a placeholder. [T:distress]\n\n## Filing highlights\n- The 10-Q flags reliance on third-party technical infrastructure and supply-chain challenges, with $454.52 billion of non-cancelable contractual commitments as of September 30, 2026, mostly for cloud capacity and infrastructure. [P:META_10Q_FY2026Q3_1A_005] [P:META_10Q_FY2026Q3_MDA_034]\n- The 10-K warns that investments in AI initiatives and Reality Labs reduce operating margin and that unsuccessful investments would harm financial performance. [P:META_10K_FY2025_1A_041]\n- Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, versus $81.59 billion as of December 31, 2025, supported by $24.91 billion of May 2026 note proceeds. [P:META_10Q_FY2026Q3_MDA_031] [P:META_10K_FY2025_MDA_035]\n- During the nine months to September 30, 2026, $85.82 billion of capital expenditures were made and $10.80 billion of money market funds were reclassified as restricted cash for infrastructure escrow. [P:META_10Q_FY2026Q3_MDA_031]\n- Management expects available funds to cover needs for the next 12 months and beyond, but also expects to seek additional capital through debt, equity or other financing from time to time. [P:META_10Q_FY2026Q3_MDA_034]\n- No going-concern language was found in the filings reviewed. [T:checklist]\n\n## What to watch\n- The only screen flag is the placeholder risk score, which reflects an undefined model rather than any finding about the company. [T:distress]\n- Priority items are the rising debt/equity ratio, the 2025 drop in free-cash-flow margin and the scale of infrastructure commitments, including roughly $355.73 billion of uncommenced leases as of September 30, 2026. [T:ratios] [P:META_10Q_FY2026Q3_MDA_034]\n- Management states it expects infrastructure investments tied to AI initiatives to continue to increase, which bears on future margins and cash flow. [P:META_10Q_FY2026Q3_MDA_009]\n\n## Open questions\n- How will the $121.41 billion of commitments due in 2027 be funded relative to operating cash flow and planned debt issuance? [P:META_10Q_FY2026Q3_MDA_034]\n- What are the terms and status of the Recapitalization referenced in the 10-Q, and has any stockholder litigation arisen? [P:META_10Q_FY2026Q3_1A_005]\n- Does the free-cash-flow margin decline continue through 2026 as capital expenditures rise?\n\n---\n*This memo is generated automatically from public SEC filings and financial ratios for analysis only. It is not investment advice and does not recommend buying, selling or holding any security. Verify cited passages before relying on them.*"
+}

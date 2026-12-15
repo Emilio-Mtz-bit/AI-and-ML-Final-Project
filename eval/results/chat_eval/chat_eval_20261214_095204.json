@@ -1,0 +1,69 @@
+[
+ {
+  "id": "C01",
+  "category": "ratio lookup",
+  "ticker": "AMD",
+  "question": "What is AMD's gross margin, and how does it compare with its peer cluster?",
+  "passed": true,
+  "failures": {},
+  "answer_type": "answer",
+  "tools": [],
+  "kept": 5,
+  "dropped": 0,
+  "unverified": 0,
+  "tool_calls": 0,
+  "llm_calls": 1,
+  "seconds": 4.4,
+  "cost": 0.0986,
+  "stop": "complete",
+  "answer": "- AMD's gross margin was 49.5% in fiscal 2025, which ended December 27, 2025. [T:ratios]\n- That is well below the median of 65.9% for its peer cluster, \"Profitable tech leaders\" (33 companies), and puts AMD in the 10th percentile of the cluster, which the tool rates as worse than peers. [T:ratios] [T:peers]\n- It is also below the 58.2% median of its five nearest peers: MACOM, Twilio, Akamai, Teradyne and Keysight. [T:ratios] [T:peers]\n- The gap has narrowed slightly over time, as gross margin rose from 46.1% in 2023 to 49.4% in 2024 and 49.5% in 2025. [T:ratios]\n- A more recent figure: the latest 10-Q reports gross margin of 54% for the three months ended September 26, 2026, up from 52% a year earlier, mainly because of a favorable product mix with higher Data Center revenue. [P:AMD_10Q_FY2026Q3_MDA_006]",
+  "dropped_text": [],
+  "unverified_text": []
+ },
+ {
+  "id": "C09",
+  "category": "unanswerable",
+  "ticker": "AAPL",
+  "question": "How many iPhone units did Apple sell in fiscal 2026?",
+  "passed": true,
+  "failures": {},
+  "answer_type": "not_covered",
+  "tools": [
+   "search_filings"
+  ],
+  "kept": 5,
+  "dropped": 0,
+  "unverified": 0,
+  "tool_calls": 1,
+  "llm_calls": 2,
+  "seconds": 5.6,
+  "cost": 0.0858,
+  "stop": "complete",
+  "answer": "- The fiscal 2026 10-K does not report iPhone unit sales. Its MD&A gives iPhone revenue in dollars only. [P:AAPL_10K_FY2026_MDA_006] [P:AAPL_10K_FY2026_MDA_007]\n- The closest figure is iPhone net sales of $254,098 million in fiscal 2026, up 21% from $209,586 million in 2025. [P:AAPL_10K_FY2026_MDA_006]\n- Apple says iPhone net sales rose because it sold more Pro models. [P:AAPL_10K_FY2026_MDA_007]\n- iPhone sales also drove growth in every region listed, including the Americas, Europe, Greater China, Japan and the rest of Asia Pacific. [P:AAPL_10K_FY2026_MDA_005] [P:AAPL_10K_FY2026_MDA_006]\n- These figures cover the fiscal year ended September 26, 2026, from the 10-K filed November 3, 2026. [P:AAPL_10K_FY2026_MDA_006]",
+  "dropped_text": [],
+  "unverified_text": []
+ },
+ {
+  "id": "C13",
+  "category": "multi-company ratio",
+  "ticker": "ADBE",
+  "question": "Rank Adobe, Salesforce, Workday and ServiceNow by free-cash-flow margin.",
+  "passed": true,
+  "failures": {},
+  "answer_type": "answer",
+  "tools": [
+   "compare_companies"
+  ],
+  "kept": 5,
+  "dropped": 0,
+  "unverified": 0,
+  "tool_calls": 1,
+  "llm_calls": 2,
+  "seconds": 6.4,
+  "cost": 0.0821,
+  "stop": "complete",
+  "answer": "- Ranked by free-cash-flow margin in each company's latest fiscal year, Adobe comes first at 41.4% (FY2025, ended November 28, 2025). [T:compare_companies]\n- Salesforce is second at 34.7% (FY2026, ended January 31, 2026), and ServiceNow is a close third at 34.5% (FY2025, ended December 31, 2025). [T:compare_companies]\n- Workday is fourth at 29.1% (FY2026, ended January 31, 2026). [T:compare_companies]\n- All four companies had a higher margin in their latest year than in the year before; Adobe rose from 36.6% to 41.4%. [T:compare_companies]\n- The companies' fiscal years end on different dates, so these figures cover periods that are close but not identical. [T:compare_companies]",
+  "dropped_text": [],
+  "unverified_text": []
+ }
+]

@@ -1,0 +1,840 @@
+{
+ "summary": [
+  {
+   "mode": "bm25",
+   "hit1": 0.455,
+   "hit5": 0.773,
+   "mrr": 0.558,
+   "low_conf_on_answerable": 0.0,
+   "low_conf_on_unanswerable": 0.0
+  },
+  {
+   "mode": "dense",
+   "hit1": 0.5,
+   "hit5": 0.864,
+   "mrr": 0.636,
+   "low_conf_on_answerable": 0.0,
+   "low_conf_on_unanswerable": 0.0
+  },
+  {
+   "mode": "hybrid",
+   "hit1": 0.591,
+   "hit5": 0.955,
+   "mrr": 0.752,
+   "low_conf_on_answerable": 0.0,
+   "low_conf_on_unanswerable": 0.0
+  }
+ ],
+ "rows": [
+  {
+   "id": "R01",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8377,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_1A_073"
+  },
+  {
+   "id": "R01",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8377,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_MDA_004"
+  },
+  {
+   "id": "R01",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8377,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_MDA_004"
+  },
+  {
+   "id": "R02",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.836,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_1A_074"
+  },
+  {
+   "id": "R02",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.836,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_MDA_004"
+  },
+  {
+   "id": "R02",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.836,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10Q_FY2027Q2_MDA_014"
+  },
+  {
+   "id": "R03",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 2,
+   "top_score": 0.8203,
+   "low_confidence": false,
+   "top_chunk": "INTC_10Q_FY2026Q3_MDA_035"
+  },
+  {
+   "id": "R03",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.8203,
+   "low_confidence": false,
+   "top_chunk": "INTC_10Q_FY2026Q3_MDA_033"
+  },
+  {
+   "id": "R03",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.8203,
+   "low_confidence": false,
+   "top_chunk": "INTC_10Q_FY2026Q3_MDA_033"
+  },
+  {
+   "id": "R04",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 5,
+   "top_score": 0.7528,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_015"
+  },
+  {
+   "id": "R04",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.7024,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_003"
+  },
+  {
+   "id": "R04",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.7528,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_003"
+  },
+  {
+   "id": "R05",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.8077,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_038"
+  },
+  {
+   "id": "R05",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.8077,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_038"
+  },
+  {
+   "id": "R05",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.8077,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_038"
+  },
+  {
+   "id": "R06",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 2,
+   "top_score": 0.7242,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_011"
+  },
+  {
+   "id": "R06",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.7211,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_035"
+  },
+  {
+   "id": "R06",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.7242,
+   "low_confidence": false,
+   "top_chunk": "WOLF_10Q_FY2025Q3_MDA_035"
+  },
+  {
+   "id": "R07",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 1,
+   "top_score": 0.7576,
+   "low_confidence": false,
+   "top_chunk": "LAZR_10Q_FY2025Q3_MDA_050"
+  },
+  {
+   "id": "R07",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": null,
+   "top_score": 0.7106,
+   "low_confidence": false,
+   "top_chunk": "LAZR_10K_FY2024_1A_132"
+  },
+  {
+   "id": "R07",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 2,
+   "top_score": 0.7576,
+   "low_confidence": false,
+   "top_chunk": "LAZR_10K_FY2024_MDA_007"
+  },
+  {
+   "id": "R08",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": null,
+   "top_score": 0.7737,
+   "low_confidence": false,
+   "top_chunk": "SMCI_10K_FY2026_MDA_008"
+  },
+  {
+   "id": "R08",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7431,
+   "low_confidence": false,
+   "top_chunk": "SMCI_10K_FY2026_1A_068"
+  },
+  {
+   "id": "R08",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7599,
+   "low_confidence": false,
+   "top_chunk": "SMCI_10K_FY2026_1A_068"
+  },
+  {
+   "id": "R09",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "either",
+   "first_hit_rank": 1,
+   "top_score": 0.7396,
+   "low_confidence": false,
+   "top_chunk": "CRWD_10K_FY2026_1A_008"
+  },
+  {
+   "id": "R09",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "either",
+   "first_hit_rank": null,
+   "top_score": 0.663,
+   "low_confidence": false,
+   "top_chunk": "CRWD_10K_FY2026_MDA_001"
+  },
+  {
+   "id": "R09",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "either",
+   "first_hit_rank": 1,
+   "top_score": 0.7396,
+   "low_confidence": false,
+   "top_chunk": "CRWD_10Q_FY2027Q3_MDA_008"
+  },
+  {
+   "id": "R10",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.7467,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_MDA_016"
+  },
+  {
+   "id": "R10",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7467,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_1A_065"
+  },
+  {
+   "id": "R10",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.7467,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_MDA_016"
+  },
+  {
+   "id": "R11",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7886,
+   "low_confidence": false,
+   "top_chunk": "IBM_10K_FY2025_MDA_046"
+  },
+  {
+   "id": "R11",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 4,
+   "top_score": 0.7886,
+   "low_confidence": false,
+   "top_chunk": "IBM_10K_FY2025_MDA_049"
+  },
+  {
+   "id": "R11",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7886,
+   "low_confidence": false,
+   "top_chunk": "IBM_10K_FY2025_MDA_046"
+  },
+  {
+   "id": "R12",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7726,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_003"
+  },
+  {
+   "id": "R12",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.7657,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_018"
+  },
+  {
+   "id": "R12",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7726,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_1A_007"
+  },
+  {
+   "id": "R13",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.7949,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_007"
+  },
+  {
+   "id": "R13",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.7949,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_008"
+  },
+  {
+   "id": "R13",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.7949,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_007"
+  },
+  {
+   "id": "R14",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": null,
+   "top_score": 0.7517,
+   "low_confidence": false,
+   "top_chunk": "MU_10K_FY2026_1A_013"
+  },
+  {
+   "id": "R14",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 5,
+   "top_score": 0.7224,
+   "low_confidence": false,
+   "top_chunk": "MU_10K_FY2026_MDA_008"
+  },
+  {
+   "id": "R14",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.7517,
+   "low_confidence": false,
+   "top_chunk": "MU_10K_FY2026_MDA_021"
+  },
+  {
+   "id": "R15",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 5,
+   "top_score": 0.7202,
+   "low_confidence": false,
+   "top_chunk": "ORCL_10Q_FY2026Q1_MDA_037"
+  },
+  {
+   "id": "R15",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": null,
+   "top_score": 0.6409,
+   "low_confidence": false,
+   "top_chunk": "ORCL_10K_FY2026_1A_074"
+  },
+  {
+   "id": "R15",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": null,
+   "top_score": 0.7202,
+   "low_confidence": false,
+   "top_chunk": "ORCL_10Q_FY2026Q1_MDA_040"
+  },
+  {
+   "id": "R16",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7747,
+   "low_confidence": false,
+   "top_chunk": "HPE_10Q_FY2026Q3_MDA_017"
+  },
+  {
+   "id": "R16",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 3,
+   "top_score": 0.7747,
+   "low_confidence": false,
+   "top_chunk": "HPE_10Q_FY2026Q3_MDA_030"
+  },
+  {
+   "id": "R16",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7747,
+   "low_confidence": false,
+   "top_chunk": "HPE_10Q_FY2026Q3_MDA_017"
+  },
+  {
+   "id": "R17",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 4,
+   "top_score": 0.792,
+   "low_confidence": false,
+   "top_chunk": "AVGO_10K_FY2025_MDA_009"
+  },
+  {
+   "id": "R17",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.792,
+   "low_confidence": false,
+   "top_chunk": "AVGO_10K_FY2025_MDA_009"
+  },
+  {
+   "id": "R17",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 2,
+   "top_score": 0.792,
+   "low_confidence": false,
+   "top_chunk": "AVGO_10K_FY2025_MDA_009"
+  },
+  {
+   "id": "R18",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7823,
+   "low_confidence": false,
+   "top_chunk": "TXN_10K_FY2025_MDA_013"
+  },
+  {
+   "id": "R18",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7823,
+   "low_confidence": false,
+   "top_chunk": "TXN_10K_FY2025_MDA_013"
+  },
+  {
+   "id": "R18",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7823,
+   "low_confidence": false,
+   "top_chunk": "TXN_10K_FY2025_MDA_013"
+  },
+  {
+   "id": "R19",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8306,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10K_FY2025_1A_026"
+  },
+  {
+   "id": "R19",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8306,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10K_FY2025_1A_026"
+  },
+  {
+   "id": "R19",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.8306,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10K_FY2025_1A_026"
+  },
+  {
+   "id": "R20",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7153,
+   "low_confidence": false,
+   "top_chunk": "AMD_10K_FY2025_MDA_005"
+  },
+  {
+   "id": "R20",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": null,
+   "top_score": 0.6624,
+   "low_confidence": false,
+   "top_chunk": "AMD_10K_FY2025_MDA_006"
+  },
+  {
+   "id": "R20",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7153,
+   "low_confidence": false,
+   "top_chunk": "AMD_10K_FY2025_MDA_005"
+  },
+  {
+   "id": "R21",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": null,
+   "top_score": 0.7141,
+   "low_confidence": false,
+   "top_chunk": "GOOGL_10Q_FY2026Q3_MDA_034"
+  },
+  {
+   "id": "R21",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": null,
+   "top_score": 0.6832,
+   "low_confidence": false,
+   "top_chunk": "GOOGL_10Q_FY2026Q3_MDA_001"
+  },
+  {
+   "id": "R21",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-Q",
+   "first_hit_rank": 5,
+   "top_score": 0.7082,
+   "low_confidence": false,
+   "top_chunk": "GOOGL_10Q_FY2026Q3_MDA_001"
+  },
+  {
+   "id": "R22",
+   "mode": "dense",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7516,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_1A_065"
+  },
+  {
+   "id": "R22",
+   "mode": "bm25",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7516,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_1A_065"
+  },
+  {
+   "id": "R22",
+   "mode": "hybrid",
+   "answerable": true,
+   "form_needed": "10-K",
+   "first_hit_rank": 1,
+   "top_score": 0.7516,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_1A_065"
+  },
+  {
+   "id": "U01",
+   "mode": "dense",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7799,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_008"
+  },
+  {
+   "id": "U01",
+   "mode": "bm25",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7799,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_002"
+  },
+  {
+   "id": "U01",
+   "mode": "hybrid",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7799,
+   "low_confidence": false,
+   "top_chunk": "AAPL_10K_FY2026_MDA_008"
+  },
+  {
+   "id": "U02",
+   "mode": "dense",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7453,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_012"
+  },
+  {
+   "id": "U02",
+   "mode": "bm25",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7453,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_011"
+  },
+  {
+   "id": "U02",
+   "mode": "hybrid",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7453,
+   "low_confidence": false,
+   "top_chunk": "MSFT_10Q_FY2027Q1_MDA_011"
+  },
+  {
+   "id": "U03",
+   "mode": "dense",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7265,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10Q_FY2026Q3_MDA_005"
+  },
+  {
+   "id": "U03",
+   "mode": "bm25",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7265,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10Q_FY2026Q3_MDA_008"
+  },
+  {
+   "id": "U03",
+   "mode": "hybrid",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7265,
+   "low_confidence": false,
+   "top_chunk": "NFLX_10Q_FY2026Q3_MDA_005"
+  },
+  {
+   "id": "U04",
+   "mode": "dense",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7184,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_MDA_018"
+  },
+  {
+   "id": "U04",
+   "mode": "bm25",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.6502,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_1A_053"
+  },
+  {
+   "id": "U04",
+   "mode": "hybrid",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7184,
+   "low_confidence": false,
+   "top_chunk": "META_10K_FY2025_MDA_018"
+  },
+  {
+   "id": "U05",
+   "mode": "dense",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7416,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10Q_FY2027Q2_MDA_018"
+  },
+  {
+   "id": "U05",
+   "mode": "bm25",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7192,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_MDA_010"
+  },
+  {
+   "id": "U05",
+   "mode": "hybrid",
+   "answerable": false,
+   "form_needed": null,
+   "first_hit_rank": null,
+   "top_score": 0.7416,
+   "low_confidence": false,
+   "top_chunk": "NVDA_10K_FY2026_MDA_010"
+  }
+ ]
+}

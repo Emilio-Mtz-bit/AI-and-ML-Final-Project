@@ -1,0 +1,3486 @@
+{
+ "chunk|MSFT|MSFT_e7762cd2d294|judge_v1": {
+  "condition": "chunk",
+  "ticker": "MSFT",
+  "memo": "MSFT_e7762cd2d294",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 9126,
+   "output_tokens": 913,
+   "cost_usd_estimate": 0.0548,
+   "seconds": 11.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $331.8B), and filings include the FY2026 10-K filed July 29, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The period dates are supported, but the $331.8B revenue and the July 29, 2026 filing date are not in the cited passages."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Key risks cited include reputational and brand damage, adverse economic conditions that could reduce IT spending, litigation including AI-related claims, and uncertainties in government contracts.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005",
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Reputation, economic conditions lowering IT spending, AI-related claims and lawsuits, and government contract uncertainties are all described in the cited risk factors."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K warns that significant investments, including in AI, may not achieve expected returns and new products may not reach historical operating margins.",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K states that investments, including AI, may not achieve expected returns or historical operating margins."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The figures $64.5B and $76.8B match the stated dates."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This accurately paraphrases the liquidity sufficiency statement for at least the next 12 months."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management states that cloud and datacenter infrastructure investments \"will continue to increase our operating costs and may decrease our operating margins,\" with capital spending continuing to support cloud and AI growth.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The quote matches MDA_004, and MDA_026 states that capital expenditures will continue to support cloud and AI."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Continued capital spending on cloud and AI infrastructure, which management says may decrease operating margins, is relevant context for those trends.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cited MD&A sections support continued cloud/AI capital spending and the possible decrease in operating margins."
+   },
+   {
+    "sid": "open_questions:2",
+    "section": "open_questions",
+    "text": "What drove the drop in cash, cash equivalents, and short-term investments to $64.5 billion as of September 30, 2026, and the rise in equity and other investments?",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The question's premises match the passage: cash fell to $64.5B and equity investments rose from $36.3B to $37.8B."
+   }
+  ]
+ },
+ "chunk|WOLF|WOLF_85a72fdc9bf0|judge_v1": {
+  "condition": "chunk",
+  "ticker": "WOLF",
+  "memo": "WOLF_85a72fdc9bf0",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11773,
+   "output_tokens": 1857,
+   "cost_usd_estimate": 0.0842,
+   "seconds": 15.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:2",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2024, ending June 30, 2024; filings are the FY2024 10-K filed August 22, 2024 and the Q3 FY2025 10-Q for the period ended March 30, 2025.",
+    "citations": [
+     "P:WOLF_10K_FY2024_MDA_023",
+     "P:WOLF_10Q_FY2025Q3_MDA_023"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The March 30, 2025 and June 30, 2024 dates appear in the passages, but the 10-K filing date of August 22, 2024 is not stated."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Going-concern language was found: as of the Q3 FY2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_GC_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states management concluded there is substantial doubt about the company's ability to continue as a going concern."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-Q ties this doubt to the ongoing consideration of an in-court restructuring that would result in an event of default, noting lender negotiations may lead to an in-court debt restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_023",
+     "P:WOLF_10Q_FY2025Q3_GC_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The MD&A links the doubt to an in-court restructuring causing an event of default; the risk factor says lender negotiations may lead to one."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Total cash, cash equivalents and short-term investments were $1,329.6 million as of March 30, 2025, down from $2,174.6 million as of June 30, 2024.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_023"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The table shows $1,329.6M at March 30, 2025 versus $2,174.6M at June 30, 2024."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "In fiscal 2025 the company raised net proceeds of approximately $195.2 million through an at-the-market equity program and $250.0 million through additional 2030 Senior Notes, and said it may need to reduce capital expenditures to maintain debt covenant compliance.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states ATM net proceeds of about $195.2M, $250.0M of additional 2030 Notes, and possible capex reductions to maintain covenant compliance."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Key risks cited include a restructuring plan begun in the first quarter of fiscal 2025, the need to maintain counterparty confidence in its liquidity, and patent litigation such as the dispute with Purdue University.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_1A_007",
+     "P:WOLF_10K_FY2024_1A_033"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The risk factors cover the Q1 FY2025 restructuring plan, maintaining confidence in liquidity, and the Purdue patent dispute."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "On outlook, the 10-K described softening industrial and energy demand offset by increased electric vehicle demand, while the 10-Q flags uncertainty from tariffs and trade actions.",
+    "citations": [
+     "P:WOLF_10K_FY2024_MDA_001",
+     "P:WOLF_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K notes softening industrial and energy demand alongside increased EV demand; the 10-Q discusses tariff and trade uncertainty."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Top priority is the red flag: the filings disclose substantial doubt about the company's ability to continue operating, linked to a possible in-court debt restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_GC_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The going-concern conclusion is tied to ongoing consideration of an in-court restructuring."
+   },
+   {
+    "sid": "open_questions:1",
+    "section": "open_questions",
+    "text": "What is the status and likely structure of the in-court restructuring under negotiation with lenders, and how would existing debt classes be treated?",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_GC_004"
+    ],
+    "label": "context_changes_meaning",
+    "issue": "hypothetical_as_fact",
+    "reason": "The question presumes an in-court restructuring is under negotiation; the filing says negotiations only may result in one, and terms are not agreed."
+   },
+   {
+    "sid": "open_questions:2",
+    "section": "open_questions",
+    "text": "How quickly is the cash, cash equivalents and short-term investment balance declining after March 30, 2025, and how close is the company to its debt covenants?",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage shows declining cash and references debt covenants, so the question's premises are grounded."
+   }
+  ]
+ },
+ "parent|MSFT|MSFT_dabd652ab17d|judge_v1": {
+  "condition": "parent",
+  "ticker": "MSFT",
+  "memo": "MSFT_dabd652ab17d",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 8221,
+   "output_tokens": 1293,
+   "cost_usd_estimate": 0.0587,
+   "seconds": 10.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal year 2026, ended June 30, 2026, with revenue of $331.8B; passages come from the FY2026 10-K and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The period dates match the passages, but the $331.8B revenue figure does not appear in any cited passage."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The latest 10-Q highlights AI risks, including that models may behave unpredictably, and notes that datacenter siting and permitting rules are restricting and delaying infrastructure development and increasing costs.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q says AI models may behave unpredictably and that datacenter siting rules are restricting and delaying development and increasing costs."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The FY2026 10-K discloses IRS Notices of Proposed Adjustment for tax years 2004 to 2013 seeking \"an additional tax payment of $28.9 billion plus penalties and interest.\"",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K states that NOPAs for tax years 2004–2013 seek $28.9 billion plus penalties and interest."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q reports $64.5B at September 30, 2026 versus $76.8B at June 30, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This matches the liquidity sufficiency statement in the 10-Q MD&A."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management states that cloud and datacenter infrastructure investments will continue to increase operating costs and may decrease operating margins, with continued capital spending on AI training and other infrastructure.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MD&A says these investments will increase operating costs and may decrease margins, with continued capex for AI training and infrastructure."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The main financial item to monitor is the bottom-quartile free-cash-flow margin and asset turnover, both trending down while management signals continued infrastructure investment.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "unsupported",
+    "issue": "not_in_source",
+    "reason": "No free-cash-flow margin, asset turnover, quartile ranking or trend appears in the cited passage."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "The declining cash and short-term investment balance and the open IRS transfer-pricing dispute also merit monitoring.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021",
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passages show a declining cash balance and ongoing IRS NOPAs centered on intercompany transfer pricing."
+   },
+   {
+    "sid": "open_questions:1",
+    "section": "open_questions",
+    "text": "How much of the free-cash-flow margin decline from 30.2% to 20.2% reflects datacenter and AI capital expenditures, and when might that spending moderate?",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Datacenter and AI capex is supported, but the 30.2% to 20.2% free-cash-flow margin figures are not in the passage."
+   },
+   {
+    "sid": "open_questions:2",
+    "section": "open_questions",
+    "text": "What drove the drop in cash, cash equivalents, and short-term investments to $64.5 billion as of September 30, 2026?",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $64.5B balance at September 30, 2026, down from $76.8B, is stated in the passage."
+   },
+   {
+    "sid": "open_questions:3",
+    "section": "open_questions",
+    "text": "What is the current status and potential financial impact of the IRS Notices of Proposed Adjustment for tax years 2004 to 2013?",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The NOPAs for tax years 2004 to 2013 are disclosed in the 10-K passage."
+   }
+  ]
+ },
+ "parent|WOLF|WOLF_ac2fd93fa9b3|judge_v1": {
+  "condition": "parent",
+  "ticker": "WOLF",
+  "memo": "WOLF_ac2fd93fa9b3",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 9310,
+   "output_tokens": 1331,
+   "cost_usd_estimate": 0.0639,
+   "seconds": 10.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:2",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2024, which ended June 30, 2024, on revenue of $0.8B; filing passages come from the FY2024 10-K and the Q3 FY2025 10-Q for the period ended March 30, 2025.",
+    "citations": [
+     "P:WOLF_10K_FY2024_MDA_001",
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2024 ended June 30, 2024 with revenue of $807.2 million (about $0.8B); the 10-Q covers the period ended March 30, 2025."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Going-concern language was found: management concluded there is substantial doubt about the company's ability to continue as a going concern, citing its ongoing consideration of an in-court restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_GC_002",
+     "P:WOLF_10Q_FY2025Q3_GC_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both passages state substantial going-concern doubt arising from the ongoing consideration of an in-court restructuring."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of March 30, 2025, the company had approximately $6.5 billion of debt obligations and had engaged external advisors to evaluate a potential out-of-court or in-court capital restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states about $6.5 billion of debt as of March 30, 2025 and advisors engaged to evaluate out-of-court or in-court restructuring."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Unrestricted cash, cash equivalents and short-term investments were $1,329.6 million as of March 30, 2025, down from $2,174.6 million at June 30, 2024.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The liquidity table and text give $1,329.6 million at March 30, 2025 versus $2,174.6 million at June 30, 2024."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "That compares with scheduled debt repayments of $575 million and debt service costs of $322 million over the next 12 months, with roughly $600 million of AMIC cash tax refund submissions planned.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage gives $575 million of debt repayments, $322 million of debt service, and about $600 million of planned AMIC refund submissions."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "The filing warns any restructuring would likely be substantially dilutive to existing shareholders and would likely limit use of net operating loss carryforwards.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage says any restructuring would likely be substantially dilutive and would likely limit use of NOL carryforwards."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management reports softening demand and electric vehicle demand growing at a slower pace than initially expected, alongside uncertain tariff and trade-policy impacts.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage notes softening demand, EV demand growing at a slower pace than expected, and uncertain tariff impacts."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Top priority is the red flag: the filings disclose substantial doubt about the company's ability to continue as a going concern, tied to possible in-court debt restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_GC_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states that a possible in-court debt restructuring raises substantial doubt about going concern."
+   },
+   {
+    "sid": "open_questions:1",
+    "section": "open_questions",
+    "text": "Will negotiations with debt holders lead to an out-of-court agreement or an in-court restructuring, and what are the terms for existing shareholders?",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage describes out-of-court or in-court alternatives with no definitive terms agreed and likely dilution to shareholders."
+   },
+   {
+    "sid": "open_questions:2",
+    "section": "open_questions",
+    "text": "How much of the roughly $600 million in planned AMIC refunds is received on schedule, and how does it affect near-term liquidity?",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage mentions plans to submit about $600 million in AMIC refunds over the next 12 months."
+   },
+   {
+    "sid": "open_questions:3",
+    "section": "open_questions",
+    "text": "Do the restructuring plan and Mohawk Valley Fab utilization improve gross margin from the fiscal 2024 level of 9.6%?",
+    "citations": [
+     "P:WOLF_10K_FY2024_MDA_001",
+     "P:WOLF_10Q_FY2025Q3_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2024 gross margin of 9.6% reflected Mohawk Valley underutilization; the restructuring plan aims to reduce costs."
+   }
+  ]
+ },
+ "chunk|MSFT|MSFT_e7762cd2d294|judge_v2": {
+  "condition": "chunk",
+  "ticker": "MSFT",
+  "memo": "MSFT_e7762cd2d294",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12294,
+   "output_tokens": 971,
+   "cost_usd_estimate": 0.0686,
+   "seconds": 9.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $331.8B), and filings include the FY2026 10-K filed July 29, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2026 revenue $331.8B, June 30 year end, 10-K filed July 29, 2026, and 10-Q period ended September 30, 2026 all match the screen."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Key risks cited include reputational and brand damage, adverse economic conditions that could reduce IT spending, litigation including AI-related claims, and uncertainties in government contracts.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005",
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Reputation, economic conditions lowering IT spending, claims from AI products, and government contract uncertainties all appear in the cited risk factors."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K warns that significant investments, including in AI, may not achieve expected returns and new products may not reach historical operating margins.",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K says investments, including AI, may not achieve expected returns or reach historical operating margins."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Figures of $64.5B at September 30, 2026 and $76.8B at June 30, 2026 match the 10-Q."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This accurately paraphrases the 10-Q liquidity sufficiency statement."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management states that cloud and datacenter infrastructure investments \"will continue to increase our operating costs and may decrease our operating margins,\" with capital spending continuing to support cloud and AI growth.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The quote matches MDA_004, and MDA_026 states that capex continues to support cloud and AI infrastructure."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Continued capital spending on cloud and AI infrastructure, which management says may decrease operating margins, is relevant context for those trends.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Continued cloud/AI capex and the possible margin decrease are both stated in the cited 10-Q passages."
+   }
+  ]
+ },
+ "chunk|WOLF|WOLF_85a72fdc9bf0|judge_v2": {
+  "condition": "chunk",
+  "ticker": "WOLF",
+  "memo": "WOLF_85a72fdc9bf0",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 15442,
+   "output_tokens": 1613,
+   "cost_usd_estimate": 0.094,
+   "seconds": 13.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:2",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2024, ending June 30, 2024; filings are the FY2024 10-K filed August 22, 2024 and the Q3 FY2025 10-Q for the period ended March 30, 2025.",
+    "citations": [
+     "T:ratios",
+     "P:WOLF_10K_FY2024_MDA_023",
+     "P:WOLF_10Q_FY2025Q3_MDA_023"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Screen as_of and T:ratios give fiscal 2024 ending June 30, 2024, the 10-K filed 2024-08-22, and the 10-Q period ended 2025-03-30."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Going-concern language was found: as of the Q3 FY2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern.",
+    "citations": [
+     "T:checklist",
+     "P:WOLF_10Q_FY2025Q3_GC_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist reports going-concern language found, and GC_003 states management concluded substantial doubt as of the 10-Q issuance date."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-Q ties this doubt to the ongoing consideration of an in-court restructuring that would result in an event of default, noting lender negotiations may lead to an in-court debt restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_023",
+     "P:WOLF_10Q_FY2025Q3_GC_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_023 ties the doubt to an in-court restructuring causing an event of default; GC_004 notes lender negotiations may lead to in-court restructuring."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Total cash, cash equivalents and short-term investments were $1,329.6 million as of March 30, 2025, down from $2,174.6 million as of June 30, 2024.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_023"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The MDA_023 table shows $1,329.6M at March 30, 2025 versus $2,174.6M at June 30, 2024."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "In fiscal 2025 the company raised net proceeds of approximately $195.2 million through an at-the-market equity program and $250.0 million through additional 2030 Senior Notes, and said it may need to reduce capital expenditures to maintain debt covenant compliance.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_021 states ATM net proceeds of about $195.2M, $250.0M of additional 2030 Senior Notes, and possible capex cuts to maintain covenant compliance."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Key risks cited include a restructuring plan begun in the first quarter of fiscal 2025, the need to maintain counterparty confidence in its liquidity, and patent litigation such as the dispute with Purdue University.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_1A_007",
+     "P:WOLF_10K_FY2024_1A_033"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "1A_007 covers the restructuring plan begun in Q1 FY2025 and the need to maintain liquidity confidence; 1A_033 cites the Purdue patent dispute."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "On outlook, the 10-K described softening industrial and energy demand offset by increased electric vehicle demand, while the 10-Q flags uncertainty from tariffs and trade actions.",
+    "citations": [
+     "P:WOLF_10K_FY2024_MDA_001",
+     "P:WOLF_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The 10-K notes both softening industrial/energy demand and increased EV demand but never says one offsets the other; the tariff uncertainty is supported."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Top priority is the red flag: the filings disclose substantial doubt about the company's ability to continue operating, linked to a possible in-court debt restructuring.",
+    "citations": [
+     "T:checklist",
+     "P:WOLF_10Q_FY2025Q3_GC_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist going-concern finding and GC_002 link the substantial doubt to consideration of an in-court restructuring."
+   }
+  ]
+ },
+ "parent|MSFT|MSFT_dabd652ab17d|judge_v2": {
+  "condition": "parent",
+  "ticker": "MSFT",
+  "memo": "MSFT_dabd652ab17d",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11218,
+   "output_tokens": 986,
+   "cost_usd_estimate": 0.0646,
+   "seconds": 7.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal year 2026, ended June 30, 2026, with revenue of $331.8B; passages come from the FY2026 10-K and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:MSFT_10K_FY2026_MDA_021",
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal year, revenue, and filing periods match the tool data and the cited passages' dates."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The latest 10-Q highlights AI risks, including that models may behave unpredictably, and notes that datacenter siting and permitting rules are restricting and delaying infrastructure development and increasing costs.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_1A_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q passage states AI models may behave unpredictably and that datacenter rules are restricting and delaying development and increasing costs."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The FY2026 10-K discloses IRS Notices of Proposed Adjustment for tax years 2004 to 2013 seeking \"an additional tax payment of $28.9 billion plus penalties and interest.\"",
+    "citations": [
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K passage states the NOPAs cover 2004 to 2013 and seek $28.9 billion plus penalties and interest."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents, and short-term investments totaled $64.5 billion as of September 30, 2026, down from $76.8 billion as of June 30, 2026.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states $64.5B at September 30, 2026 and $76.8B at June 30, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management expects existing liquidity, operating cash flows and capital market access to be sufficient for operations, dividends, repurchases, debt maturities and capital expenditures for at least the next 12 months.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This is a faithful paraphrase of the 10-Q liquidity sufficiency statement."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management states that cloud and datacenter infrastructure investments will continue to increase operating costs and may decrease operating margins, with continued capital spending on AI training and other infrastructure.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_004",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_004 states that costs will increase and margins may decrease; MDA_026 states continued capex for AI training and infrastructure."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The main financial item to monitor is the bottom-quartile free-cash-flow margin and asset turnover, both trending down while management signals continued infrastructure investment.",
+    "citations": [
+     "T:ratios",
+     "P:MSFT_10Q_FY2027Q1_MDA_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Ratios show FCF margin (19th percentile) and asset turnover (16th) both declining; MDA_026 signals continued infrastructure investment."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "The declining cash and short-term investment balance and the open IRS transfer-pricing dispute also merit monitoring.",
+    "citations": [
+     "P:MSFT_10Q_FY2027Q1_MDA_021",
+     "P:MSFT_10K_FY2026_1A_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Cash fell from $76.8B to $64.5B; the 10-K describes ongoing IRS NOPAs centered on intercompany transfer pricing."
+   }
+  ]
+ },
+ "parent|WOLF|WOLF_ac2fd93fa9b3|judge_v2": {
+  "condition": "parent",
+  "ticker": "WOLF",
+  "memo": "WOLF_ac2fd93fa9b3",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12867,
+   "output_tokens": 988,
+   "cost_usd_estimate": 0.0712,
+   "seconds": 8.4
+  },
+  "rows": [
+   {
+    "sid": "snapshot:2",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2024, which ended June 30, 2024, on revenue of $0.8B; filing passages come from the FY2024 10-K and the Q3 FY2025 10-Q for the period ended March 30, 2025.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:WOLF_10K_FY2024_MDA_001",
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "T:ratios gives fiscal 2024 and $0.8B revenue; as_of lists the FY2024 10-K and Q3 FY2025 10-Q (period ended 2025-03-30)."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Going-concern language was found: management concluded there is substantial doubt about the company's ability to continue as a going concern, citing its ongoing consideration of an in-court restructuring.",
+    "citations": [
+     "T:checklist",
+     "P:WOLF_10Q_FY2025Q3_GC_002",
+     "P:WOLF_10Q_FY2025Q3_GC_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "GC passages state substantial doubt due to ongoing consideration of an in-court restructuring; the checklist confirms going-concern language was found."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of March 30, 2025, the company had approximately $6.5 billion of debt obligations and had engaged external advisors to evaluate a potential out-of-court or in-court capital restructuring.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states about $6.5 billion of debt as of March 30, 2025 and that external advisors were engaged for an out-of-court or in-court restructuring."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Unrestricted cash, cash equivalents and short-term investments were $1,329.6 million as of March 30, 2025, down from $2,174.6 million at June 30, 2024.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states $1,329.6 million unrestricted at March 30, 2025; the table shows $2,174.6 million at June 30, 2024."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "That compares with scheduled debt repayments of $575 million and debt service costs of $322 million over the next 12 months, with roughly $600 million of AMIC cash tax refund submissions planned.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage gives $575M debt repayments and $322M debt service over 12 months, plus planned submissions for about $600M in AMIC refunds."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "The filing warns any restructuring would likely be substantially dilutive to existing shareholders and would likely limit use of net operating loss carryforwards.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage says any restructuring would likely be substantially dilutive and would likely limit use of NOL carryforwards."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management reports softening demand and electric vehicle demand growing at a slower pace than initially expected, alongside uncertain tariff and trade-policy impacts.",
+    "citations": [
+     "P:WOLF_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage notes softening demand, increased EV demand at a slower pace than initially expected, and uncertain tariff impacts."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Top priority is the red flag: the filings disclose substantial doubt about the company's ability to continue as a going concern, tied to possible in-court debt restructuring.",
+    "citations": [
+     "T:checklist",
+     "P:WOLF_10Q_FY2025Q3_GC_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The red flag and GC_004 tie substantial doubt to a possible in-court debt restructuring."
+   }
+  ]
+ },
+ "chunk|AAPL|AAPL_d8bdb3883b5c|judge_v2": {
+  "condition": "chunk",
+  "ticker": "AAPL",
+  "memo": "AAPL_d8bdb3883b5c",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11172,
+   "output_tokens": 1252,
+   "cost_usd_estimate": 0.0697,
+   "seconds": 10.4
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2026 (year ended September 26, 2026, revenue $478.8B), and the latest filing is the FY2026 10-K filed November 3, 2026, with no later 10-Q.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:AAPL_10K_FY2026_MDA_011"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal year, period end, revenue, filing date and the absence of a later 10-Q all match the screen data."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Key risk factors include reliance on single or limited sources for many critical components, so a supplier disruption could cause substantial recovery time and lost sales.",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_006"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage cites reliance on single or limited sources, and says interruptions can require substantial recovery time and cause lost sales."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The company also cites competitive pressure to manage frequent product transitions and significant artificial intelligence investments that \"may not be beneficial or profitable.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_009",
+     "P:AAPL_10K_FY2026_1A_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both passages state the need to manage frequent product transitions and that AI may not be beneficial or profitable."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of September 26, 2026, cash, cash equivalents and marketable securities totaled $136.9 billion, against $78.7 billion of fixed-rate notes, $10.0 billion of which is payable within 12 months.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_011"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $136.9B, $78.7B and $10.0B figures match MDA_011 as of September 26, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "As of the same date, manufacturing purchase obligations were $89.7 billion, and during 2026 the company repurchased $85.8 billion of stock and paid $15.7 billion of dividends and equivalents.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_012",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $89.7B obligations, $85.8B repurchases and $15.7B dividends match the cited passages."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management reports supply constraints and rising costs for memory and storage that it expects to intensify, and it expects gross margins to face \"volatility and downward pressure.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_002 says constraints are expected to intensify for memory and storage; MDA_008 quotes volatility and downward pressure."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Apple ranks in the bottom quartile of its cluster on gross margin, debt/equity and current ratio, which ties to management's warning of downward margin pressure from component costs.",
+    "citations": [
+     "T:ratios",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The bottom-quartile metrics are supported, but MDA_008 attributes downward margin pressure to general risk factors, not specifically to component costs."
+   }
+  ]
+ },
+ "chunk|CRWD|CRWD_0253e2256718|judge_v2": {
+  "condition": "chunk",
+  "ticker": "CRWD",
+  "memo": "CRWD_0253e2256718",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 13154,
+   "output_tokens": 1237,
+   "cost_usd_estimate": 0.0774,
+   "seconds": 11.7
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2026 (revenue of $4.8B), and filing passages come from the 10-K for fiscal 2026 and the 10-Q for the quarter ended October 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:CRWD_10K_FY2026_MDA_024",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "T:ratios shows fiscal 2026 revenue of $4.8B; the cited passages come from the FY2026 10-K and the 10-Q for the period ended October 31, 2026."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K's risk summary says the July 19 Incident has had, and is expected to continue to have, an adverse effect on business, customer relations, reputation and results, alongside a history of losses and intense competition.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K risk summary lists the July 19 Incident's adverse effects, a history of losses, and intense competition."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The company also flags litigation, including matters connected with the July 19 Incident, and the 10-Q highlights acquisition integration risk and possible losses on Falcon Fund private investments.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_072",
+     "P:CRWD_10Q_FY2027Q3_1A_006"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The litigation risk factor mentions the July 19 Incident; the 10-Q discusses acquisition integration risk and possible losses on Falcon Funds investments."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of October 31, 2026, cash and cash equivalents were $5.4 billion, compared with $5.2 billion as of January 31, 2026, and management expects these plus operating cash flows to cover needs for at least 12 months.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034",
+     "P:CRWD_10K_FY2026_MDA_024"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Cash was $5.4B at October 31, 2026 and $5.2B at January 31, 2026; management expects 12-month sufficiency."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management states it is not currently possible to reasonably estimate the loss or range of loss from proceedings related to the July 19 Incident.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This is stated directly in the 10-Q liquidity section."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "There were no significant changes to Senior Notes obligations during the nine months ended October 31, 2026, while non-cancelable purchase commitments totaled $7.1 billion as of that date.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states no significant Senior Notes changes and $7.1B in purchase commitments as of October 31, 2026."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "No going-concern language was found, and management expects gross margin \"to increase modestly over the long term,\" though it could fluctuate period to period.",
+    "citations": [
+     "T:checklist",
+     "P:CRWD_10Q_FY2027Q3_MDA_011"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist shows no going-concern language found; the gross margin quote and the fluctuation caveat match the 10-Q MD&A."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Unquantified exposure from July 19 Incident proceedings remains a key qualitative risk against the $5.4 billion cash position as of October 31, 2026.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage says July 19 losses cannot be estimated and gives $5.4B cash at October 31, 2026; the 'key risk' framing is interpretive."
+   }
+  ]
+ },
+ "chunk|HPE|HPE_312aa76e91d1|judge_v2": {
+  "condition": "chunk",
+  "ticker": "HPE",
+  "memo": "HPE_312aa76e91d1",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 10040,
+   "output_tokens": 621,
+   "cost_usd_estimate": 0.0526,
+   "seconds": 6.2
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2025 (year ended October 31, 2025, revenue $34.3B), and the filings reviewed are the FY2025 10-K and the 10-Q for the quarter ended July 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:HPE_10K_FY2025_MDA_046",
+     "P:HPE_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "T:ratios gives fiscal 2025, year-end October 31, 2025, and $34.3B revenue; the passages confirm the FY2025 10-K and the July 31, 2026 10-Q."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The FY2025 10-K risk summary cites execution of the as-a-Service strategy, dependence on third-party and single-source suppliers, intense competition, and integration of Juniper Networks following the Merger.",
+    "citations": [
+     "P:HPE_10K_FY2025_1A_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "All four risks appear in the 10-K risk factors summary."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of July 31, 2026, total debt was $20,244 million versus $22,365 million at October 31, 2025, with cash, cash equivalents and restricted cash of $6,278 million.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Total debt and cash figures match the liquidity table for both dates."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Available borrowing resources were $6,531 million as of July 31, 2026, and management expects funds to be sufficient for liquidity needs \"for at least the next twelve months.\"",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042",
+     "P:HPE_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$6,531 million matches the table, and the quoted twelve-month sufficiency language appears in the 10-Q MD&A."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management sees demand shifting toward AI, hybrid cloud and edge computing, believes the Juniper acquisition positions it for these markets, but notes increased competitive pressure.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The trends section describes demand moving toward AI, hybrid cloud and edge, the Juniper positioning, and increased competitive pressure."
+   }
+  ]
+ },
+ "chunk|IBM|IBM_35dcafc4ab14|judge_v2": {
+  "condition": "chunk",
+  "ticker": "IBM",
+  "memo": "IBM_35dcafc4ab14",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 15858,
+   "output_tokens": 1488,
+   "cost_usd_estimate": 0.0932,
+   "seconds": 12.8
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2025 on revenue of $67.5B, and the filings reviewed are the FY2025 10-K filed February 24, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:IBM_10K_FY2025_MDA_069",
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2025 ratios, $67.5B revenue, the 10-K filing date and the 10-Q period end all match the screen's as_of data."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K risk factors highlight tax exposure including OECD global minimum tax rules, pension funding and liquidity risk, currency and financing-business risks, and reliance on limited suppliers for some semiconductors.",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_016",
+     "P:IBM_10K_FY2025_1A_018",
+     "P:IBM_10K_FY2025_1A_008"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cited risk factors cover OECD minimum tax, pension funding liquidity risk, currency and financing risks, and limited semiconductor suppliers."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, IBM reported $11.1 billion of cash, restricted cash and short-term marketable securities, versus $14.5 billion at year-end 2025, plus $10.0 billion in undrawn global credit facilities.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063",
+     "P:IBM_10K_FY2025_MDA_069"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The $11.1B, $14.5B and $10.0B figures match; filing says no current plans to draw, but does not explicitly state the facilities are undrawn."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Debt levels increased $2.6 billion from December 31, 2025, after $9.4 billion of 2026 issuance, while ratings remained A-, A3 and A- for senior long-term debt.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Passage states the $2.6B debt increase, $9.4B issued in 2026, and A-/A3/A- senior debt ratings unchanged."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management states debt covenants are \"well within the required levels\" and there are no ratings-trigger provisions, though derivative agreements could terminate below investment grade, with $728 million in liability positions at September 30, 2026.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Covenants well within levels, no ratings triggers, derivative termination clause, and $728M liability position are all stated."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "For the first nine months of 2026, total revenue grew 4.9 percent as reported, and management describes hybrid cloud and AI as \"the two most consequential technologies for enterprise performance.\"",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012",
+     "P:IBM_10K_FY2025_MDA_065"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q reports 4.9% revenue growth as reported; the 10-K contains the quoted hybrid cloud and AI statement."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "The 2026 increase in debt and lower cash balance as of September 30, 2026 merit monitoring against the stated aim of operating at a single A credit rating.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_063"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Debt increase and single A aim are in the cited passage; it gives $11.1B cash but no prior figure showing a decline."
+   }
+  ]
+ },
+ "chunk|INTC|INTC_c4a77aeab9b9|judge_v2": {
+  "condition": "chunk",
+  "ticker": "INTC",
+  "memo": "INTC_c4a77aeab9b9",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 14092,
+   "output_tokens": 1020,
+   "cost_usd_estimate": 0.0768,
+   "seconds": 8.7
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the FY2025 10-K filed January 23, 2026, and the Q3 2026 10-Q for the period ended September 26, 2026, filed October 30, 2026.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The cited passages confirm the Sep 26, 2026 period end. The filing dates (Jan 23 and Oct 30, 2026) appear only in the uncited tool metadata."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K risk factors highlight catastrophic-event disruption, including water availability for fabs in Arizona and Israel, strategic-transaction risks such as the $2.8 billion charge in Q3 2024 primarily related to Mobileye goodwill, and product security vulnerabilities.",
+    "citations": [
+     "P:INTC_10K_FY2025_1A_054",
+     "P:INTC_10K_FY2025_1A_049",
+     "P:INTC_10K_FY2025_1A_038",
+     "T:checklist"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "All three risk factors are stated in the cited passages, including Arizona/Israel water availability and the $2.8B Q3 2024 Mobileye-related charge."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 26, 2026, total cash and short-term investments were $54,005 million and total debt $50,134 million, versus $37,416 million and $46,585 million as of December 27, 2025.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cash, short-term investment and debt figures for both dates match the 10-Q table."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "In Q3 2026 Intel received net proceeds of $22.6 billion from a public common stock offering, after issuing $6.5 billion of senior notes in Q2 2026.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039",
+     "P:INTC_10Q_FY2026Q3_MDA_040"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states $22.6B net proceeds from the Q3 2026 offering and $6.5B of senior notes issued in Q2 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Amended credit facilities reached $15.0 billion of total capacity on October 1, 2026, with no commercial paper or revolver borrowings outstanding as of September 26, 2026; management believes funding is sufficient for the next 12 months.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_040",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states $15.0B capacity on Oct 1, 2026, no CP or revolver borrowings at Sep 26, and funding sufficient for 12 months."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects strong data center demand to continue into Q4 2026, while client demand trends are expected to worsen in Q4 2026 and persist in 2027, amid substrate and memory shortages expected to persist into next year.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This matches the 10-Q market trends and supply constraints outlook."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Watch whether the 2025 recovery in operating and free-cash-flow margins continues as client demand weakens and component shortages persist.",
+    "citations": [
+     "T:ratios",
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Operating and FCF margins improved in 2025 versus 2024, and the 10-Q describes weakening client demand and persistent shortages."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Total debt rose to $50,134 million as of September 26, 2026, though cash and short-term investments also increased to $54,005 million.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Debt rose from $46,585M to $50,134M, and cash plus short-term investments rose to $54,005M."
+   }
+  ]
+ },
+ "chunk|LAZR|LAZR_70ea2bbc13e0|judge_v2": {
+  "condition": "chunk",
+  "ticker": "LAZR",
+  "memo": "LAZR_70ea2bbc13e0",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 13160,
+   "output_tokens": 1054,
+   "cost_usd_estimate": 0.0737,
+   "seconds": 9.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2024, and the filings are the FY2024 10-K and the Q3 2025 10-Q, using only data and filings published before 2025-12-01.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:LAZR_10K_FY2024_MDA_023",
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The screen's as_of section lists fiscal 2024 ratios, the FY2024 10-K and the Q3 2025 10-Q, plus the before-2025-12-01 test-case rule."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Going-concern language was found: as of the Q3 2025 10-Q, management concluded there is substantial doubt about the company's ability to continue as a going concern for at least twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_GC_002",
+     "P:LAZR_10Q_FY2025Q3_GC_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist reports going-concern language found, and GC_002 states substantial doubt for at least twelve months from issuance."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-Q states that without additional cash it will not meet operating and liquidity needs during the first quarter of 2026 and may breach the minimum liquidity covenant before the end of the fourth quarter of 2025.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_037 states it will lack sufficient cash in Q1 2026 and may breach the minimum liquidity covenant before the end of Q4 2025."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "The company says it may need to curtail or cease operations and/or potentially seek relief under the U.S. Bankruptcy Code, while exploring a capital restructuring, capital raises or a potential asset sale.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_037 mentions curtailing or ceasing operations, possible Bankruptcy Code relief, and exploring restructuring, capital raises and a potential sale."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2025, the company reported an accumulated deficit of $2.3 billion and expects continued operating losses for at least the foreseeable future.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_034 states the $2.3 billion accumulated deficit and expected continued operating losses for the foreseeable future."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Risk factors note curtailed supplier payments, stopped payments related to Iris LiDAR products for Volvo amid an ongoing dispute, and possible loss of trade credit and key employees.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "1A_004 describes curtailed supplier payments, stopped Volvo Iris payments amid the dispute, trade credit risk and key employee retention risk."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "The outlook search gave only a weak match; the 10-Q describes a wind-down of the data and insurance businesses expected to cut operating expenses by approximately $31.6 million on a full-year run-rate basis.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist flags the outlook match as low confidence, and MDA_005 states the wind-down cuts operating expenses by about $31.6 million on a run-rate basis."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The top priority is the red flag on going-concern language, tied to near-term funding needs, a possible minimum liquidity covenant breach and the outcome of the restructuring process.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The going-concern red flag, funding shortfall, possible covenant breach and restructuring exploration all appear in the checklist and MDA_037."
+   }
+  ]
+ },
+ "chunk|META|META_48b399d282ed|judge_v2": {
+  "condition": "chunk",
+  "ticker": "META",
+  "memo": "META_48b399d282ed",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 13385,
+   "output_tokens": 1400,
+   "cost_usd_estimate": 0.0815,
+   "seconds": 12.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2025 revenue $201.0B is in T:ratios; the filing types, 10-K filing date and 10-Q period end match the screen and passages."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-Q flags reliance on third-party technical infrastructure and supply-chain challenges, with $454.52 billion of non-cancelable contractual commitments as of September 30, 2026, mostly for cloud capacity and infrastructure.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_1A_005",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q risk factor covers third-party infrastructure reliance, supply-chain challenges, and $454.52B of commitments mostly for cloud capacity and infrastructure."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K warns that investments in AI initiatives and Reality Labs reduce operating margin and that unsuccessful investments would harm financial performance.",
+    "citations": [
+     "P:META_10K_FY2025_1A_041"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K says AI and Reality Labs investments reduce operating margin and that unsuccessful investments will harm business and financial performance."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, versus $81.59 billion as of December 31, 2025, supported by $24.91 billion of May 2026 note proceeds.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$82.45B at Sept 30, 2026 and $81.59B at Dec 31, 2025 match; $24.91B of May 2026 note proceeds contributed to the increase."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "During the nine months to September 30, 2026, $85.82 billion of capital expenditures were made and $10.80 billion of money market funds were reclassified as restricted cash for infrastructure escrow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Passage states $85.82B of capex and $10.80B of money market funds reclassified as restricted cash for infrastructure escrow in the nine months."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Management expects available funds to cover needs for the next 12 months and beyond, but also expects to seek additional capital through debt, equity or other financing from time to time.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Material Cash Requirements says funds are sufficient for 12 months and beyond, and management expects to seek additional financing."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Priority items are the rising debt/equity ratio, the 2025 drop in free-cash-flow margin and the scale of infrastructure commitments, including roughly $355.73 billion of uncommenced leases as of September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Debt/equity rose 0.12x→0.27x and FCF margin fell to 22.9% in 2025; $355.73B of uncommenced leases matches the 10-Q."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Management states it expects infrastructure investments tied to AI initiatives to continue to increase, which bears on future margins and cash flow.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The passage says AI infrastructure investments are expected to increase; it does not discuss the impact on future margins or cash flow."
+   }
+  ]
+ },
+ "chunk|MU|MU_1c98aee0d8f7|judge_v2": {
+  "condition": "chunk",
+  "ticker": "MU",
+  "memo": "MU_1c98aee0d8f7",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11073,
+   "output_tokens": 743,
+   "cost_usd_estimate": 0.0592,
+   "seconds": 6.6
+  },
+  "rows": [
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K warns that economic downturns could reduce demand for memory and storage, causing significant decreases in average selling prices and product sales.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_030"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage says adverse economic conditions reduce demand, which could significantly decrease average selling prices and product sales."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "Other cited risks include government incentives that are subject to reduction, termination or clawback, and intellectual property claims that could bring significant costs.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_023",
+     "P:MU_10K_FY2026_1A_058"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both passages describe incentives subject to reduction, termination or clawback, and IP claims bringing significant costs."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, compared with $11.94 billion as of August 28, 2025.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both figures and both dates match the passage exactly."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "In 2026 Micron made $10.04 billion of debt repayments and received $12.75 billion of customer contract liability deposits on strategic customer agreements.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The financing activities section states $10.04B of debt repayments and $12.75B of customer deposits in 2026."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects take-or-pay strategic customer agreements to yield gross margins, even at floor pricing, \"meaningfully above our peak quarterly margins in any past cycle.\"",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ],
+    "label": "partially_supported",
+    "issue": "other",
+    "reason": "The filing limits this margin expectation to agreements with price bands; the sentence applies it to all take-or-pay agreements."
+   },
+   {
+    "sid": "what_to_watch:4",
+    "section": "what_to_watch",
+    "text": "Management notes that cash generated from operations is highly dependent on selling prices, which can vary significantly from period to period.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "This is a near-verbatim statement from the liquidity section."
+   }
+  ]
+ },
+ "chunk|NFLX|NFLX_42cf926f608e|judge_v2": {
+  "condition": "chunk",
+  "ticker": "NFLX",
+  "memo": "NFLX_42cf926f608e",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11052,
+   "output_tokens": 1465,
+   "cost_usd_estimate": 0.0735,
+   "seconds": 12.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "The filing passages come from the FY2025 10-K (period ended December 31, 2025) and the Q3 2026 10-Q (period ended September 30, 2026, filed October 21, 2026).",
+    "citations": [
+     "P:NFLX_10K_FY2025_MDA_014",
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The cited passages show the period-end dates, but the October 21, 2026 filing date appears only in the screen's as_of, which is not cited."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K risk factors cited include tax risks across multiple jurisdictions, with some authorities \"challenging our tax positions,\" a rising number of litigation matters, and dependence on its own CDN and third-party technology.",
+    "citations": [
+     "P:NFLX_10K_FY2025_1A_039",
+     "P:NFLX_10K_FY2025_1A_015",
+     "P:NFLX_10K_FY2025_1A_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The tax-challenge quote, the rise in litigation matters, and reliance on its own CDN and third-party technology all appear in the cited risk factors."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, cash, cash equivalents, restricted cash and short-term investments were $8,226,455 thousand, down from $9,067,872 thousand at December 31, 2025, mainly due to stock repurchases, capital spending and acquisitions.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Figures match, and the stated drivers (repurchases, property and equipment purchases, acquisitions) match the passage."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Debt rose to $15,132,394 thousand as of September 30, 2026, from $14,462,836 thousand at year-end 2025, and principal and interest due in the next twelve months was $3,194 million, versus $1,690 million at December 31, 2025.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10K_FY2025_MDA_014"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Debt figures and the $3,194M and $1,690M next-twelve-month principal and interest match the 10-Q and 10-K passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Nine-month operating cash flow included a $2.8 billion termination fee from the terminated WBD transaction, and management expects operations, available funds and financing access to cover cash needs for the next twelve months and beyond.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10Q_FY2026Q3_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $2.8B WBD termination fee and management's sufficiency statement are both stated in the cited passages."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Total contractual obligations were $46,868,258 thousand as of September 30, 2026, including $25,222,800 thousand of content obligations.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The contractual obligations table shows a total of $46,868,258 thousand, with content obligations of $25,222,800 thousand."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "No going-concern language was found, and the search for management outlook gave only a weak match, returning mainly results discussion such as a Q3 2026 operating margin of 34.6% versus 28.2%.",
+    "citations": [
+     "T:checklist",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist shows no going-concern language and a low-confidence outlook match; the passage shows 34.6% vs 28.2% operating margin."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Leverage and liquidity metrics sit in the bottom quartile of the cluster, alongside gross and free-cash-flow margins, which matters as debt and near-term note payments rose through September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Bottom-quartile metrics and the debt increase are supported, but the cited 10-Q passage gives no prior figure showing near-term note payments rose."
+   }
+  ]
+ },
+ "chunk|NVDA|NVDA_0272664d9d74|judge_v2": {
+  "condition": "chunk",
+  "ticker": "NVDA",
+  "memo": "NVDA_0272664d9d74",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11780,
+   "output_tokens": 899,
+   "cost_usd_estimate": 0.0651,
+   "seconds": 7.6
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the fiscal 2026 10-K filed February 25, 2026 and the fiscal 2027 Q2 10-Q for the period ended July 26, 2026, filed August 26, 2026.",
+    "citations": [
+     "P:NVDA_10K_FY2026_MDA_019",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The cited passages give the period dates, but the filing dates (Feb 25 and Aug 26, 2026) are not in them."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The latest 10-Q highlights export-control risk, noting that reports of product diversion or customer compliance failures may negatively impact the business, relationships and reputation.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q says diversion reports or customer/partner compliance failures may hurt the business, relationships and reputation."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K also flags revenue concentration in a limited number of partners and distributors, plus exposure to business disruptions affecting suppliers and foundries concentrated in certain geographies.",
+    "citations": [
+     "P:NVDA_10K_FY2026_1A_003",
+     "P:NVDA_10K_FY2026_1A_027"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "1A_003 lists revenue concentration in partners and distributors; 1A_027 covers disruptions affecting foundries and suppliers consolidated in certain geographies."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of July 26, 2026, NVIDIA had $33.5 billion aggregate principal amount of senior notes outstanding and a $25.0 billion commercial paper program with no amounts outstanding.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states $33.5B of senior notes and a $25.0B commercial paper program with nothing outstanding as of July 26, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "As of July 26, 2026, it held $56.6 billion in cash, cash equivalents and marketable debt securities plus $42.8 billion of marketable equity securities, and management believes liquidity is sufficient for at least the next twelve months.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The figures and the liquidity sufficiency statement match MDA_022 exactly."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management's outlook stresses that shortages of land, power, shell and capital could constrain customer deployments, and that its own land, power and shell commitments and guarantees depend on customer and partner performance.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_005 states these resource shortages could delay deployments and that commitments and guarantees depend on customer and partner performance."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Operating cash flow growth in the first half of fiscal 2027 was partially offset by higher accounts receivable from extended payment terms on large multi-quarter agreements.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_021 states operating cash rose on higher revenue, partially offset by receivables from extended payment terms on multi-quarter agreements."
+   }
+  ]
+ },
+ "chunk|ORCL|ORCL_4d1274f53b3d|judge_v2": {
+  "condition": "chunk",
+  "ticker": "ORCL",
+  "memo": "ORCL_4d1274f53b3d",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12279,
+   "output_tokens": 1464,
+   "cost_usd_estimate": 0.0784,
+   "seconds": 13.3
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover the fiscal year ended May 31, 2026, and filings include the 10-K for that year (filed June 22, 2026) and the 10-Q for the quarter ended August 31, 2026 (filed September 11, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The screen's as_of section gives these fiscal year end, filing types, periods and filing dates exactly."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The main-risks search gave only a weak match, returning general risk factors on economic and political uncertainty, operational disruption and the accuracy of accounting estimates.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_060",
+     "P:ORCL_10K_FY2026_1A_055"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist flags main risks as low confidence. The cited passages cover economic and political uncertainty, operational disruption and accounting estimates."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of August 31, 2026, working capital was $8,116 million and cash, cash equivalents and marketable securities were $37,077 million, up from $4,803 million and $31,894 million as of May 31, 2026.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The working capital and cash figures for August 31 and May 31, 2026 match the 10-Q table."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "The quarterly increase reflected $19.9 billion of ATM Program equity proceeds and $11.4 billion of customer prepayments, partly offset by $28.5 billion of capital expenditures and $4.6 billion of borrowings reclassified to current liabilities.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q lists the $19.9B ATM proceeds and $11.4B prepayments, offset by $28.5B capex and the $4.6B reclassification."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "In fiscal 2026, the company issued $42.7 billion of senior notes, net of issuance costs, while spending $55.7 billion on capital expenditures.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K states $42.7B of senior note proceeds, net of issuance costs, and $55.7B of capital expenditures in fiscal 2026."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "No going-concern language was found, and management believes existing liquidity and available financing will be sufficient for at least the next twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist reports no going-concern language. The 10-Q states liquidity will be sufficient for at least the next twelve months."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects cloud and software revenues to continue increasing, and remaining performance obligations were $664 billion as of August 31, 2026 versus $455 billion a year earlier.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q expects cloud and software revenues to increase and states RPO of $664B versus $455B."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Heavy capital expenditures funded through debt, preferred stock and ATM equity issuance are the key drivers to monitor in coming filings.",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The filings list debt, preferred and ATM proceeds alongside capex. They do not say capex was funded through these, and operating cash flow was also large."
+   }
+  ]
+ },
+ "chunk|SMCI|SMCI_5509cb0bf9ab|judge_v2": {
+  "condition": "chunk",
+  "ticker": "SMCI",
+  "memo": "SMCI_5509cb0bf9ab",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 9401,
+   "output_tokens": 1184,
+   "cost_usd_estimate": 0.0613,
+   "seconds": 10.0
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover the fiscal year ended June 30, 2026, and filings reviewed are the fiscal 2026 10-K filed August 31, 2026 and the Q1 fiscal 2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "As_of data gives the FY2026 ratio year end, the 10-K filed 2026-08-31 and the Q1 FY2027 10-Q for the period ended 2026-09-30."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The checklist search for main risks returned only a weak match, surfacing generic risk-factor text rather than a clear ranking of key risks.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Checklist marks main risks low_confidence; the cited passage is a generic risk-factor summary."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K notes the company has been, is, and may be subject to lawsuits, government inquiries and investigations that could have a material adverse effect.",
+    "citations": [
+     "P:SMCI_10K_FY2026_1A_045"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states the company has been, is, and may be subject to lawsuits and investigations with possible material adverse effect."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash and cash equivalents were $6,897.5 million as of September 30, 2026, down from $7,521.5 million as of June 30, 2026, with working capital needs for inventory and receivables cited as a driver.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Cash figures and the working capital driver (inventory, receivables) match the 10-Q passage."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Growth has been financed through operations, borrowing facilities, receivables factoring, common stock, Mandatory Convertible Preferred Stock and convertible notes due 2028, 2029 and 2030.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020",
+     "P:SMCI_10Q_FY2027Q1_MDA_025"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Financing sources are listed in MDA_020; the 2028, 2029 and 2030 convertible notes are named in MDA_025."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects AI-driven data center demand to continue, while citing macroeconomic factors, tariffs and fiscal 2026 component supply constraints affecting delivery timing and pricing.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_004",
+     "P:SMCI_10K_FY2026_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both passages cite AI demand expectations and macro factors including tariffs; the 10-K cites FY2026 supply constraints affecting delivery timing and pricing."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Priority is cash generation: free-cash-flow margin of -17.8% and gross margin of 10.8% sit in the bottom quartile of the cluster, while cash declined in the latest quarter.",
+    "citations": [
+     "T:ratios",
+     "T:checklist",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "FCF margin -17.8% (0th percentile) and gross margin 10.8% (20th percentile) are bottom quartile; cash fell from $7,521.5M to $6,897.5M."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Main-risk identification relied on a weak filing match and needs analyst review, including the disclosed legal proceedings and government inquiries.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Checklist marks main risks low confidence with an analyst-review warning; the passage discloses legal proceedings and government inquiries."
+   }
+  ]
+ },
+ "chunk|TXN|TXN_4ec4af867df9|judge_v2": {
+  "condition": "chunk",
+  "ticker": "TXN",
+  "memo": "TXN_4ec4af867df9",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 7881,
+   "output_tokens": 859,
+   "cost_usd_estimate": 0.0487,
+   "seconds": 7.3
+  },
+  "rows": [
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K flags cyclical demand swings, the loss or curtailment of purchases by large customers, and trade measures as key risks, along with goodwill impairment and complex regulatory compliance.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_004",
+     "P:TXN_10K_FY2025_1A_020",
+     "P:TXN_10K_FY2025_1A_014"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Cited risk factors cover cyclical demand, large-customer curtailment, trade measures, goodwill impairment and complex regulatory compliance."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, the revolving credit facility was undrawn, there was no commercial paper outstanding, and nine-month operating cash flow was $7.64 billion.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Undrawn credit facility, no commercial paper and $7.64 billion nine-month operating cash flow match the passage."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "The company agreed to acquire Silicon Labs for a total enterprise value of approximately $7.5 billion, funded with cash on hand and debt financing, with closing expected in the first half of 2027.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$7.5 billion enterprise value, planned cash and debt funding, and first-half 2027 closing all match the passage."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "It entered a 364-day delayed draw term loan facility of up to $5 billion for the deal, with no outstanding borrowings as of September 30, 2026.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 364-day delayed draw term loan up to $5 billion, with no borrowings at September 30, 2026, matches."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "Management expects 2026 capital expenditures of $2 billion to $3 billion and notes that its largely fixed cost base makes margins sensitive to factory loadings.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_015",
+     "P:TXN_10Q_FY2026Q3_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $2–3 billion 2026 capex expectation and fixed-cost sensitivity to factory loadings are both stated in the cited passages."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Leverage could rise as the Silicon Labs acquisition is funded partly with debt, including a facility for up to $5 billion.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Hedged inference; the passage states expected debt financing and a delayed draw facility of up to $5 billion."
+   }
+  ]
+ },
+ "parent|AAPL|AAPL_4e396da423c7|judge_v2": {
+  "condition": "parent",
+  "ticker": "AAPL",
+  "memo": "AAPL_4e396da423c7",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11047,
+   "output_tokens": 1120,
+   "cost_usd_estimate": 0.0666,
+   "seconds": 9.4
+  },
+  "rows": [
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Key risks include tariffs and geopolitical tensions affecting a supply chain concentrated in Asia, and supply constraints with rising costs for advanced semiconductors, memory and storage.",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_006",
+     "P:AAPL_10K_FY2026_1A_009"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Tariffs, geopolitical tensions, Asia-based outsourcing and supply constraints with rising costs for semiconductors, memory and storage are all stated."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The company also flags that its significant artificial intelligence investments, including data center capacity commitments, may not be beneficial or profitable.",
+    "citations": [
+     "P:AAPL_10K_FY2026_1A_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "1A_026 cites significant AI investments, including data center capacity commitments, and says AI may not be beneficial or profitable."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of September 26, 2026, cash, cash equivalents and marketable securities totaled $136.9 billion, against $78.7 billion of Notes, with $10.0 billion payable within 12 months, plus $2.0 billion of commercial paper.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_011"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$136.9B cash, $78.7B Notes with $10.0B due within 12 months, and $2.0B commercial paper all match MDA_011."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Manufacturing purchase obligations were $89.7 billion as of September 26, 2026, and during 2026 the company repurchased $85.8 billion of stock and paid $15.7 billion in dividends and dividend equivalents.",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_012",
+     "P:AAPL_10K_FY2026_MDA_013"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$89.7B manufacturing obligations, $85.8B repurchases and $15.7B dividends match MDA_012 and MDA_013."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects memory and storage cost pressures to intensify and believes gross margins will be \"subject to volatility and downward pressure.\"",
+    "citations": [
+     "P:AAPL_10K_FY2026_MDA_002",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_002 expects memory and storage trends to intensify; MDA_008 contains the quoted gross margin language."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "It ranks in the bottom quartile of its cluster on gross margin, debt/equity and current ratio, while management signals downward gross margin pressure from component costs.",
+    "citations": [
+     "T:ratios",
+     "P:AAPL_10K_FY2026_MDA_008"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Quartile rankings follow from the screen, but MDA_008 links downward pressure to general risk factors, not specifically to component costs."
+   }
+  ]
+ },
+ "parent|CRWD|CRWD_8e8822cf64cf|judge_v2": {
+  "condition": "parent",
+  "ticker": "CRWD",
+  "memo": "CRWD_8e8822cf64cf",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12666,
+   "output_tokens": 1345,
+   "cost_usd_estimate": 0.0776,
+   "seconds": 12.1
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the fiscal 2026 10-K (filed March 5, 2026) and the Q3 fiscal 2027 10-Q for the period ended October 31, 2026 (filed November 23, 2026).",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_002",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Passages identify the 10-K FY2026 and the 10-Q for the period ended October 31, 2026, but the filing dates appear only in the screen metadata, which is not cited."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K lists the July 19 Incident as having had, and expected to continue to have, an adverse effect on sales, customer relations, reputation and results, alongside a history of losses and intense competition.",
+    "citations": [
+     "P:CRWD_10K_FY2026_1A_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The summary lists the July 19 Incident's ongoing adverse effects, a history of losses, and intense competition."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-Q adds risks tied to the pending all-stock Zscaler acquisition, including stockholder dilution and integration challenges, plus foreign-currency exposure that hedging may not offset.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_1A_006"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The cited passage covers Zscaler dilution, integration risks and FX hedging; 'all-stock' is stated only in uncited MDA_034."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash and cash equivalents were $5.4 billion as of October 31, 2026, versus $5.2 billion as of January 31, 2026, and management expects liquidity to cover needs for at least the next 12 months.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034",
+     "P:CRWD_10K_FY2026_MDA_024"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$5.4B and $5.2B cash figures and the 12-month sufficiency expectation are stated in both passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Senior Notes obligations had no significant changes in the nine months to October 31, 2026, while Zscaler's $1,725 million 0.00% Convertible Senior Notes due 2028 would become convertible into CrowdStrike stock, cash or both after closing.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_042 states no significant Senior Notes changes; MDA_034 details the $1,725M Zscaler notes' convertibility after closing."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "No going-concern language was found in the filings reviewed, although the company says losses from July 19 Incident proceedings cannot currently be reasonably estimated.",
+    "citations": [
+     "T:checklist",
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist shows no going-concern language; MDA_034 says July 19 Incident losses cannot be reasonably estimated."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects gross profit to increase in dollar amount and gross margin to \"increase modestly over the long term,\" while noting period-to-period fluctuation.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_011"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_011 states this expectation verbatim, including possible period-to-period fluctuation."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Acquisition activity is a key item: the Zscaler all-stock merger is expected to close in the second half of fiscal 2028, and Fiddler Labs carries $400.0 million in base consideration.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Zscaler is expected to close in the second half of the fiscal year ending January 31, 2028; Fiddler Labs base consideration is $400.0M."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Unquantified liability from July 19 Incident proceedings remains an open exposure against the $5.4 billion cash position as of October 31, 2026.",
+    "citations": [
+     "P:CRWD_10Q_FY2027Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_034 says July 19 Incident losses cannot be estimated and reports $5.4B cash as of October 31, 2026."
+   }
+  ]
+ },
+ "parent|HPE|HPE_5203edc29e57|judge_v2": {
+  "condition": "parent",
+  "ticker": "HPE",
+  "memo": "HPE_5203edc29e57",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 10150,
+   "output_tokens": 863,
+   "cost_usd_estimate": 0.0579,
+   "seconds": 7.8
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover the fiscal year ended October 31, 2025, and filing passages come from the FY2025 10-K and the Q3 FY2026 10-Q for the period ended July 31, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:HPE_10K_FY2025_MDA_046",
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "T:ratios fiscal year 2025 ends 2025-10-31; filings listed are FY2025 10-K and Q3 FY2026 10-Q, period ended July 31, 2026."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The FY2025 10-K risk summary cites go-to-market execution, reliance on third-party and single-source suppliers, cybersecurity, competition, and integration of Juniper Networks following the Merger.",
+    "citations": [
+     "P:HPE_10K_FY2025_1A_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Risk summary lists go-to-market execution, third-party/single-source suppliers, cybersecurity, competition, and Juniper integration."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of July 31, 2026, total debt was $20,244 million versus $22,365 million as of October 31, 2025, with cash, cash equivalents and restricted cash of $6,278 million.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Table shows total debt $20,244M vs $22,365M and cash of $6,278M as of July 31, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management expects available funds, operating cash and capital market access to meet liquidity needs \"for at least the next twelve months,\" with available borrowing resources of $6,531 million as of July 31, 2026.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_039",
+     "P:HPE_10Q_FY2026Q3_MDA_042"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Liquidity sufficiency statement and $6,531M available borrowing resources both appear in the cited 10-Q passages."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "In the Q3 FY2026 10-Q, management cites memory component shortages, higher-than-normal inventory and tariff uncertainty, and expects macroeconomic conditions could impact revenue and margin growth in the near term.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Passage cites memory shortages, higher-than-normal inventory, tariff uncertainty, and potential near-term impact on revenue and margin growth."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Supply constraints in memory and SSDs and elevated inventory levels flagged in the latest 10-Q may weigh on working capital and margins.",
+    "citations": [
+     "P:HPE_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Memory/SSD constraints and elevated inventory are stated, but the passage never ties them to working capital or margins."
+   }
+  ]
+ },
+ "parent|IBM|IBM_e763b3b0020d|judge_v2": {
+  "condition": "parent",
+  "ticker": "IBM",
+  "memo": "IBM_e763b3b0020d",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 10588,
+   "output_tokens": 1374,
+   "cost_usd_estimate": 0.0698,
+   "seconds": 12.0
+  },
+  "rows": [
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The FY2025 10-K flags financing-related risks, including pension funding needs in market downturns, currency exposure, financing-business credit and residual-value risks, and customer credit risk on receivables sold mostly on open credit.",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_018"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage covers pension funding in downturns, currency risk, financing credit and residual-value risks, and open-credit receivables risk."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "Other cited risks include possible goodwill or intangible impairment from acquisitions, reliance on limited suppliers for server processor technology, skilled-labor shortages, and AI execution, regulatory and security risks.",
+    "citations": [
+     "P:IBM_10K_FY2025_1A_008"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage lists goodwill impairment, limited suppliers for server processor technology, skill shortages, and AI regulatory and security risks."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, IBM reported $11.1 billion of cash, restricted cash and marketable securities, down $3.4 billion from December 31, 2025, and debt of $63.8 billion, up $2.6 billion.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The figures ($11.1B, down $3.4B; debt $63.8B, up $2.6B) match the passage exactly."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "The 10-Q notes $9.4 billion of debt issued during 2026, unchanged A-/A3/A- senior ratings, an undrawn $10.0 billion in global credit facilities, and debt covenants \"well within the required levels.\"",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_064"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage states $9.4B issued, unchanged A-/A3/A- ratings, a $10.0B facility with no plans to draw, and covenants well within levels."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management reported nine-month 2026 revenue growth of 4.9 percent as reported, free cash flow of $7.8 billion, and completion of the Confluent acquisition in the first quarter of 2026.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage gives revenue growth of 4.9% as reported, FCF of $7.8B, and the Confluent acquisition in Q1 2026."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The priority item is balance-sheet structure: IBM is in the cluster's bottom quartile on debt/equity and current ratio, and debt rose to $63.8 billion as of September 30, 2026.",
+    "citations": [
+     "T:checklist",
+     "T:ratios",
+     "P:IBM_10Q_FY2026Q3_MDA_012"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The screen flags bottom quartile on D/E and current ratio (percentiles 88 and 7), and the passage gives debt of $63.8B."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Cash, restricted cash and marketable securities fell to $11.1 billion as of September 30, 2026, partly reflecting investing outflows that included the Confluent acquisition.",
+    "citations": [
+     "P:IBM_10Q_FY2026Q3_MDA_012"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The cash figure matches, but the passage does not attribute the cash decline to investing outflows or Confluent."
+   }
+  ]
+ },
+ "parent|INTC|INTC_1a071ad4e645|judge_v2": {
+  "condition": "parent",
+  "ticker": "INTC",
+  "memo": "INTC_1a071ad4e645",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12153,
+   "output_tokens": 831,
+   "cost_usd_estimate": 0.0652,
+   "seconds": 7.4
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the FY2025 10-K filed January 23, 2026 and the newer Q3 2026 10-Q for the period ended September 26, 2026, filed October 30, 2026.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037",
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Period end Sep 26, 2026 appears in the passages, but the filing dates (Jan 23 and Oct 30, 2026) appear only in the screen metadata, not in cited passages."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K flags customer concentration, with the three largest customers accounting for 43% of net revenue in 2025, alongside risks from product security vulnerabilities, strategic transactions and catastrophic events.",
+    "citations": [
+     "P:INTC_10K_FY2025_1A_049",
+     "P:INTC_10K_FY2025_1A_038",
+     "P:INTC_10K_FY2025_1A_054"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 43% concentration for 2025 and the security, strategic transaction and catastrophic event risks all appear in the cited 10-K passages."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 26, 2026, total cash and short-term investments were $54,005 million and total debt was $50,134 million, compared with $37,416 million and $46,585 million as of December 27, 2025.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "All four figures match the 10-Q liquidity table for both dates."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "In Q3 2026 Intel received net proceeds of $22.6 billion from a public common stock offering, and credit facility capacity reached $15.0 billion on October 1, 2026, with no revolver or commercial paper borrowings outstanding as of September 26, 2026.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_039"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $22.6B offering, the $15.0B capacity on October 1, 2026 and no outstanding CP or revolver borrowings are all stated."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "The 10-K disclosed an August 2025 downgrade of the corporate credit rating from BBB+ to BBB, citing execution risks, delayed deleveraging and weaker than expected demand.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K states the August 2025 downgrade from BBB+ to BBB with these cited reasons."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects strong data center demand to continue, but expects client market weakness to worsen in Q4 2026 and persist in 2027, with component shortages persisting into next year.",
+    "citations": [
+     "P:INTC_10Q_FY2026Q3_MDA_003"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The Q3 10-Q states continued strong data center demand, client trends worsening in Q4 2026 and persisting into 2027, and shortages persisting into next year."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Management notes that discretionary working-capital actions that benefited cash flow may cause a corresponding detriment in future periods as they reverse or normalize.",
+    "citations": [
+     "P:INTC_10K_FY2025_MDA_037"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K says these actions benefited cash flow but may cause a corresponding detriment as they cease, reverse or normalize."
+   }
+  ]
+ },
+ "parent|LAZR|LAZR_6863e66862e3|judge_v2": {
+  "condition": "parent",
+  "ticker": "LAZR",
+  "memo": "LAZR_6863e66862e3",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11566,
+   "output_tokens": 1193,
+   "cost_usd_estimate": 0.0701,
+   "seconds": 10.3
+  },
+  "rows": [
+   {
+    "sid": "snapshot:2",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal year 2024, and filings cover the FY2024 10-K (period ended December 31, 2024) and the Q3 2025 10-Q (period ended September 30, 2025, filed November 13, 2025).",
+    "citations": [
+     "T:ratios",
+     "P:LAZR_10K_FY2024_MDA_023",
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The screen's as_of section gives fiscal year 2024 ratios and both filings with matching period-end and filing dates."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The Q3 2025 10-Q discloses that management concluded substantial doubt exists about the company's ability to continue as a going concern for at least twelve months.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_GC_002",
+     "P:LAZR_10Q_FY2025Q3_GC_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "GC_002 states substantial doubt exists about going concern for at least twelve months from issuance."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The company did not make October 15, 2025 interest payments on its 2030 Convertible Notes, creating events of default, and noteholders agreed to forbear until November 24, 2025.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004",
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passages state interest was missed, an event of default followed the grace period, and forbearance was extended to November 24, 2025."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "The notes are secured by substantially all assets, cross-default provisions apply, and the company states it lacks sufficient liquidity to repay accelerated indebtedness.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "1A_004 states the notes are secured by substantially all assets, cross-default applies, and liquidity is insufficient to repay if accelerated."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2025, liquidity totaled $74.0 million, while $173.2 million of cash was used in operations in the nine months, and the accumulated deficit was $2.3 billion.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "MDA_034 states $74.0M of liquidity, $173.2M used in operations over nine months, and a $2.3B accumulated deficit."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "The company has curtailed some supplier payments, stopped payments on Iris LiDAR products for Volvo amid a dispute, and is exploring restructuring, capital raises or a potential asset sale.",
+    "citations": [
+     "P:LAZR_10Q_FY2025Q3_1A_004",
+     "P:LAZR_10Q_FY2025Q3_GC_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passages state supplier payments were curtailed, Volvo Iris payments stopped, and restructuring, capital raises or a sale are being explored."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "The outlook search gave only a weak match; the closest item is a wind-down of data and insurance businesses expected to cut operating expenses by approximately $31.6 million on a run-rate basis.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist marks the outlook as low confidence; MDA_005 states about $31.6M of run-rate opex reduction from the wind-down."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The top priority is the red flag on going concern, tied to the missed 2030 Convertible Notes interest and forbearance expiring November 24, 2025.",
+    "citations": [
+     "T:checklist",
+     "P:LAZR_10Q_FY2025Q3_GC_006",
+     "P:LAZR_10Q_FY2025Q3_1A_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The going-concern red flag is in the screen; 1A_004 links going concern to the missed interest and forbearance to November 24."
+   }
+  ]
+ },
+ "parent|META|META_78f1eb8cbfa4|judge_v2": {
+  "condition": "parent",
+  "ticker": "META",
+  "memo": "META_78f1eb8cbfa4",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 13511,
+   "output_tokens": 1295,
+   "cost_usd_estimate": 0.0799,
+   "seconds": 10.4
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2025 (revenue $201.0B), and filing passages come from the FY2025 10-K filed January 29, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:META_10K_FY2025_MDA_003",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2025 ratios, $201.0B revenue, 10-K filing date and Q3 2026 10-Q period all match the screen and passages."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Main risks include heavy AI and Reality Labs spending; Reality Labs reduced operating profit by approximately $12.78 billion in the nine months ended September 30, 2026, versus approximately $19.19 billion for full-year 2025.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10K_FY2025_1A_041"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both passages describe AI and Reality Labs spending and state the $12.78B nine-month and $19.19B full-year 2025 reductions."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, Meta had $454.52 billion of non-cancelable contractual commitments, mostly tied to third-party cloud capacity and technical infrastructure, plus roughly $355.73 billion of leases not yet commenced.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $454.52B commitments, mostly cloud and infrastructure, and $355.73B of uncommenced leases are stated in the cited passages."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Cash, cash equivalents and marketable securities were $82.45 billion as of September 30, 2026, up from $81.59 billion as of December 31, 2025, and $10.80 billion of money market funds was reclassified as restricted.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_031",
+     "P:META_10K_FY2025_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $82.45B and $81.59B balances and the $10.80B reclassification to restricted cash equivalents all match the passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Notes outstanding totaled $84.00 billion as of September 30, 2026, with $2.75 billion maturing in August 2027, and management expects available funds to be sufficient over the next 12 months and beyond.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The $84.00B of notes, $2.75B maturing August 2027, and the funding-sufficiency expectation are all stated in MDA_034."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management cites macroeconomic and geopolitical uncertainty and lower Reels monetization, expects 2026 Reality Labs operating losses of about $18 billion to $19 billion, and plans a non-voting Class C share recapitalization effective January 2027.",
+    "citations": [
+     "P:META_10Q_FY2026Q3_MDA_009",
+     "P:META_10Q_FY2026Q3_1A_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Macro uncertainty, lower Reels monetization, $18–19B RL loss guidance, and the Class C recapitalization effective January 2027 all appear."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "The key item to monitor is rising leverage alongside very large infrastructure commitments, as debt/equity reached 0.27x and the company expects to keep raising capital through debt, equity or other financing.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_034"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Debt/equity rose to 0.27x per history; MDA_034 states expected capital raising and large infrastructure commitments."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Free-cash-flow margin dropped to 22.9% in 2025 while capital expenditures reached $85.82 billion in the first nine months of 2026, so cash conversion merits attention.",
+    "citations": [
+     "T:ratios",
+     "P:META_10Q_FY2026Q3_MDA_031"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "FCF margin fell from 32.9% to 22.9% in 2025; nine-month 2026 capex was $85.82B per MDA_031."
+   }
+  ]
+ },
+ "parent|MU|MU_c4dd43c4cef3|judge_v2": {
+  "condition": "parent",
+  "ticker": "MU",
+  "memo": "MU_c4dd43c4cef3",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11066,
+   "output_tokens": 963,
+   "cost_usd_estimate": 0.0635,
+   "seconds": 9.4
+  },
+  "rows": [
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "Key risk factors include economic downturns that could cut demand and significantly decrease average selling prices, possible clawback of government incentives, and intellectual property claims.",
+    "citations": [
+     "P:MU_10K_FY2026_1A_030",
+     "P:MU_10K_FY2026_1A_023",
+     "P:MU_10K_FY2026_1A_058"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "All three risks (downturns reducing demand and average selling prices, incentive clawback, IP infringement claims) appear in the cited risk factors."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "Cash and marketable investments totaled $73.45 billion as of September 3, 2026, up from $11.94 billion as of August 28, 2025, with $2.00 billion available under the Revolving Credit Facility.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$73.45B, $11.94B and $2.00B revolver availability match MDA_010 exactly."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "In 2026 the company repaid $10.04 billion of debt and received $12.75 billion of customer deposits, nearly all scheduled to be repaid between 2029 and 2031.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_018",
+     "P:MU_10K_FY2026_MDA_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$10.04B debt repayments (MDA_018) and $12.75B deposits, nearly all repayable 2029–2031 (MDA_010), match."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Management estimates net capital expenditures of approximately $25 billion in the first six months of 2027, and higher in the second half of 2027.",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_010"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Capex net of government incentives is about $25B in 1H 2027 and higher in 2H 2027, per MDA_010."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects take-or-pay strategic customer agreements to yield gross margins, even at floor pricing, \"meaningfully above our peak quarterly margins in any past cycle.\"",
+    "citations": [
+     "P:MU_10K_FY2026_MDA_002"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The verbatim quote matches; agreements are take-or-pay, and the floor-pricing expectation applies to banded agreements, which is implied."
+   }
+  ]
+ },
+ "parent|NFLX|NFLX_0572358457bc|judge_v2": {
+  "condition": "parent",
+  "ticker": "NFLX",
+  "memo": "NFLX_0572358457bc",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11758,
+   "output_tokens": 905,
+   "cost_usd_estimate": 0.0651,
+   "seconds": 7.8
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover the fiscal year ended December 31, 2025, and the filings reviewed are the FY2025 10-K filed January 23, 2026 and the Q3 2026 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:NFLX_10K_FY2025_MDA_002",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The screen's as_of section gives the 2025-12-31 ratio year, the 10-K filed 2026-01-23 and the 10-Q for the period ended 2026-09-30."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K risk factors highlight international operations exposure, including currency fluctuations, local content quotas and tax disputes, plus rising litigation and dependence on proprietary and third-party technology such as its own CDN.",
+    "citations": [
+     "P:NFLX_10K_FY2025_1A_039",
+     "P:NFLX_10K_FY2025_1A_015",
+     "P:NFLX_10K_FY2025_1A_026"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cited risk factors cover currency, local content quotas, tax challenges, rising litigation, and proprietary/third-party technology including its own CDN."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, cash, cash equivalents, restricted cash and short-term investments were $8,226,455 thousand, down from $9,067,872 thousand at December 31, 2025, mainly due to stock repurchases, capital spending and acquisitions.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cash figures match, and the stated causes (stock repurchases, property and equipment purchases, acquisitions) are in the passage."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Debt was $15,132,394 thousand as of September 30, 2026, up from $14,462,836 thousand, and principal and interest due in the next twelve months was $3,194 million versus $1,690 million at December 31, 2025.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10K_FY2025_MDA_014"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The debt balances and next-twelve-month principal and interest figures ($3,194M and $1,690M) match the 10-Q and 10-K passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Operating cash flow in 2026 included a $2.8 billion termination fee tied to the terminated WBD transaction, and management expects cash flows and financing access to be sufficient for the next twelve months and beyond.",
+    "citations": [
+     "P:NFLX_10Q_FY2026Q3_MDA_018",
+     "P:NFLX_10Q_FY2026Q3_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states the $2.8B WBD termination fee was in operating cash flow and that funding is expected to be sufficient for twelve months and beyond."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "The filings gave only a weak match for management outlook; the Q3 2026 results section shows revenue up 12% and operating margin of 34.6% versus 28.2% a year earlier.",
+    "citations": [
+     "T:checklist",
+     "P:NFLX_10Q_FY2026Q3_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist marks the outlook as low confidence; Q3 2026 revenue rose 12% and operating margin was 34.6% versus 28.2%."
+   }
+  ]
+ },
+ "parent|NVDA|NVDA_41314f36b648|judge_v2": {
+  "condition": "parent",
+  "ticker": "NVDA",
+  "memo": "NVDA_41314f36b648",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 11382,
+   "output_tokens": 1031,
+   "cost_usd_estimate": 0.0661,
+   "seconds": 8.9
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal year 2026, on revenue of $215.9B; filings used are the FY2026 10-K (period ended January 25, 2026) and the Q2 FY2027 10-Q (period ended July 26, 2026).",
+    "citations": [
+     "T:ratios",
+     "P:NVDA_10K_FY2026_MDA_019",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal year 2026, revenue $215.9B, and filing periods match the screen's ratios and as_of data."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The Q2 FY2027 10-Q highlights export-control risk, including uncertain replacement rules and pending legislation such as the GAIN AI Act and RASA that could materially affect the business.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage describes an uncertain replacement rule, the GAIN AI Act and RASA, each with possible material impact."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "The 10-K also flags geopolitical and disruption risk, with component manufacturing and final assembly concentrated in areas including China, Hong Kong, Israel, Korea and Taiwan.",
+    "citations": [
+     "P:NVDA_10K_FY2026_1A_027"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage lists China, Hong Kong, Israel, Korea and Taiwan as where component manufacturing and final assembly are concentrated."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of July 26, 2026, cash, cash equivalents and marketable debt securities were $56,586 million, versus $49,670 million at January 25, 2026, plus $42.8 billion of marketable equity securities.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_021",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$56,586M vs $49,670M and $42.8B of marketable equity securities all match the cited passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "As of July 26, 2026, NVIDIA had $33.5 billion of senior notes outstanding and nothing drawn on a $25.0 billion commercial paper program, and management believes liquidity is sufficient for at least twelve months.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_1A_007",
+     "P:NVDA_10Q_FY2027Q2_MDA_022"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$33.5B senior notes, $25.0B CP program with nothing outstanding, and the twelve-month liquidity belief are all stated."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Supply and capacity commitments rose from $119 billion to $279 billion as of July 26, 2026, and new SB Energy guarantees are capped at $105 billion in the aggregate.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Commitments rose from $119B to $279B; SB Energy guarantees are capped at $105B in the aggregate."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Rapidly growing off-balance-sheet exposure merits monitoring, including $279 billion of supply commitments, guarantees capped at $105 billion, and equity investment commitments of $25 billion as of July 26, 2026.",
+    "citations": [
+     "P:NVDA_10Q_FY2027Q2_MDA_005"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Figures match, but the 'off-balance-sheet' label is not in the source, and the guarantees were entered in August 2026, not as of July 26."
+   }
+  ]
+ },
+ "parent|ORCL|ORCL_02521d67fc28|judge_v2": {
+  "condition": "parent",
+  "ticker": "ORCL",
+  "memo": "ORCL_02521d67fc28",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 12246,
+   "output_tokens": 1166,
+   "cost_usd_estimate": 0.0723,
+   "seconds": 9.3
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the fiscal 2026 10-K (period ended May 31, 2026, filed June 22, 2026) and the latest 10-Q (period ended August 31, 2026, filed September 11, 2026).",
+    "citations": [
+     "P:ORCL_10K_FY2026_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_030"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Period-end dates appear in the passages, but the filing dates (June 22 and September 11) come from the uncited screen as_of data."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The checklist search for main risks returned only a weak match, so the cited risk factors on macroeconomic conditions and indebtedness should be reviewed rather than treated as a complete risk summary.",
+    "citations": [
+     "T:checklist",
+     "P:ORCL_10K_FY2026_1A_060",
+     "P:ORCL_10K_FY2026_1A_055"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist flags main risks as low confidence, and the cited risk factors cover macroeconomic conditions and indebtedness."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "As of May 31, 2026, Oracle reported $129.5 billion of outstanding indebtedness maturing between calendar years 2026 and 2066, and flagged refinancing, interest-rate and credit-rating downgrade risks.",
+    "citations": [
+     "P:ORCL_10K_FY2026_1A_055"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "$129.5B of debt maturing 2026–2066, plus refinancing, interest-rate and downgrade risks, are all stated in the passage."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of August 31, 2026, cash, cash equivalents and marketable securities were $37,077 million, up from $31,894 million at May 31, 2026, helped by $19.9 billion of net ATM Program proceeds.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_030",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Cash of $37,077M vs $31,894M and $19.9B of net ATM proceeds match the 10-Q passages."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Quarterly capital expenditures rose to $28.5 billion from $8.5 billion on data center expansion, and management expects fiscal 2027 capex to exceed fiscal 2026 while believing liquidity suffices for at least the next twelve months.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Capex of $28.5B vs $8.5B, data center expansion, higher FY2027 capex and twelve-month liquidity sufficiency are all stated."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects cloud and software revenues to keep increasing, with cloud at 60% of revenues for the quarter ended August 31, 2026 and remaining performance obligations of $664 billion versus $455 billion a year earlier.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_005",
+     "P:ORCL_10Q_FY2026Q1_MDA_035"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Expected revenue growth, 60% cloud share, and RPO of $664B vs $455B match the passages."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Rising data center capex, funded partly through debt and equity issuance, links these weak ratios to the stated refinancing and credit-rating risks.",
+    "citations": [
+     "P:ORCL_10Q_FY2026Q1_MDA_035",
+     "P:ORCL_10K_FY2026_1A_055"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "Rising capex and ATM issuance are stated, but debt funding of capex is only hypothetical, and the weak ratios are not in the cited sources."
+   }
+  ]
+ },
+ "parent|SMCI|SMCI_5052c7a9896f|judge_v2": {
+  "condition": "parent",
+  "ticker": "SMCI",
+  "memo": "SMCI_5052c7a9896f",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 9222,
+   "output_tokens": 1256,
+   "cost_usd_estimate": 0.062,
+   "seconds": 11.2
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Ratios cover fiscal 2026 (year ended June 30, 2026, revenue $39.1B), with filing text from the FY2026 10-K filed August 31, 2026 and the Q1 FY2027 10-Q for the period ended September 30, 2026.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Fiscal 2026, revenue $39.1B, year-end June 30, 2026, and the filing dates and periods all match the screen's ratios and as_of data."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The checklist found only a weak match for main risks; the retrieved 10-K text flags exposure to lawsuits, government inquiries and investigations that could have a material adverse effect.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist marks main risks as low confidence, and the passage describes lawsuits, government inquiries and investigations with possible material adverse effect."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "Cash and cash equivalents were $6,897.5 million as of September 30, 2026, down from $7,521.5 million as of June 30, 2026.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states cash of $6,897.5M at September 30, 2026 versus $7,521.5M at June 30, 2026."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "Operating cash flow was negative, with net cash used in operating activities of $(6,809.9) million in fiscal 2026 and $(434.0) million in the quarter ended September 30, 2026, tied to higher inventory and receivables.",
+    "citations": [
+     "P:SMCI_10K_FY2026_MDA_035",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The cash flow tables show $(6,809.9)M and $(434.0)M; the passages cite working capital needs from higher inventory and receivables."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "Growth has been funded through borrowing facilities, receivable factoring, common stock, Mandatory Convertible Preferred Stock and convertible notes, and management believes it has adequate liquidity for the next 12 months.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_020",
+     "P:SMCI_10Q_FY2027Q1_MDA_025"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q lists these financing sources, including factoring, and states adequate liquidity for the 12 months after issuance."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "Management expects AI-driven data center demand to continue, while noting macroeconomic pressures and fiscal 2026 supply constraints for memory, storage, GPU and CPU components.",
+    "citations": [
+     "P:SMCI_10Q_FY2027Q1_MDA_004",
+     "P:SMCI_10K_FY2026_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Both filings expect the AI demand trend to continue; the 10-K notes fiscal 2026 memory, storage, GPU and CPU constraints."
+   },
+   {
+    "sid": "what_to_watch:1",
+    "section": "what_to_watch",
+    "text": "Cash generation is the main issue: free-cash-flow margin and gross margin sit in the bottom quartile of the cluster while operating cash outflows continued into Q1 FY2027.",
+    "citations": [
+     "T:ratios",
+     "P:SMCI_10Q_FY2027Q1_MDA_020"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "FCF margin (0th percentile) and gross margin (20th percentile) are in the bottom quartile; Q1 operating cash use was $434.0M."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "The main-risks search gave only a weak match and needs analyst review of the full risk factors, including legal and investigation exposure.",
+    "citations": [
+     "T:checklist",
+     "P:SMCI_10K_FY2026_1A_045"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist flags main risks as a weak match needing review; the passage covers legal and investigation exposure."
+   }
+  ]
+ },
+ "parent|TXN|TXN_2c8d61109d35|judge_v2": {
+  "condition": "parent",
+  "ticker": "TXN",
+  "memo": "TXN_2c8d61109d35",
+  "judge": {
+   "model": "claude-opus-5-5",
+   "input_tokens": 9461,
+   "output_tokens": 1261,
+   "cost_usd_estimate": 0.0631,
+   "seconds": 14.4
+  },
+  "rows": [
+   {
+    "sid": "snapshot:3",
+    "section": "snapshot",
+    "text": "Filing passages come from the FY2025 10-K filed February 6, 2026, and the Q3 2026 10-Q for the period ended September 30, 2026, filed October 23, 2026.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ],
+    "label": "partially_supported",
+    "issue": "detail_not_in_source",
+    "reason": "The passage IDs match the FY2025 10-K and Q3 2026 10-Q, but filing dates appear only in the screen's as_of, not in the cited passages."
+   },
+   {
+    "sid": "filing_highlights:1",
+    "section": "filing_highlights",
+    "text": "The 10-K cites demand risk from semiconductor cyclicality, loss or curtailment of purchases by large customers, inventory adjustments, tariffs and export controls.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The risk factor lists cyclicality, large-customer curtailment, inventory adjustments, tariffs and export controls as demand risks."
+   },
+   {
+    "sid": "filing_highlights:2",
+    "section": "filing_highlights",
+    "text": "Other listed risks include possible impairment of a \"significant amount of goodwill\" and costly compliance with complex laws and regulations.",
+    "citations": [
+     "P:TXN_10K_FY2025_1A_020",
+     "P:TXN_10K_FY2025_1A_014"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passages mention a significant amount of goodwill and potential impairment, and complex laws whose compliance may be onerous and expensive."
+   },
+   {
+    "sid": "filing_highlights:3",
+    "section": "filing_highlights",
+    "text": "As of September 30, 2026, TXN had $4.21 billion of cash and cash equivalents and $3.93 billion of short-term investments, with its revolving credit facility undrawn and no commercial paper outstanding.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q states the $4.21B cash, $3.93B short-term investments, undrawn facility and no commercial paper as of September 30, 2026."
+   },
+   {
+    "sid": "filing_highlights:4",
+    "section": "filing_highlights",
+    "text": "These balances compare with $3.23 billion of cash and cash equivalents and $1.66 billion of short-term investments as of December 31, 2025.",
+    "citations": [
+     "P:TXN_10K_FY2025_MDA_009"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-K states $3.23B cash and $1.66B short-term investments as of December 31, 2025."
+   },
+   {
+    "sid": "filing_highlights:5",
+    "section": "filing_highlights",
+    "text": "TXN agreed to acquire Silicon Labs in an all-cash deal valued at about $7.5 billion, expected to close in the first half of 2027, funded by cash and debt, including a $5 billion delayed draw term loan undrawn as of September 30, 2026.",
+    "citations": [
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The passage gives the all-cash deal, ~$7.5B enterprise value, first-half 2027 close, cash plus debt funding, and the undrawn $5B delayed draw term loan."
+   },
+   {
+    "sid": "filing_highlights:6",
+    "section": "filing_highlights",
+    "text": "No going-concern language was found, and management states it has the resources to fund its needs for at least the next 12 months, expecting $2 billion to $3 billion of 2026 capital expenditures.",
+    "citations": [
+     "T:checklist",
+     "P:TXN_10Q_FY2026Q3_MDA_015"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The checklist shows no going-concern language; the 10-Q states 12-month funding adequacy and $2-3B of 2026 capex."
+   },
+   {
+    "sid": "what_to_watch:2",
+    "section": "what_to_watch",
+    "text": "Leverage merits monitoring, as debt / equity rose to 0.86x in 2025 and the Silicon Labs purchase is to be partly debt-financed.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_017"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "Debt/equity rose from 0.80x to 0.86x, and the acquisition will be funded partly with debt financing."
+   },
+   {
+    "sid": "what_to_watch:3",
+    "section": "what_to_watch",
+    "text": "Margin direction is also worth tracking, since management ties profit margins to factory loadings and expects LFAB loadings to increase over time.",
+    "citations": [
+     "T:ratios",
+     "P:TXN_10Q_FY2026Q3_MDA_004"
+    ],
+    "label": "supported",
+    "issue": "none",
+    "reason": "The 10-Q links profit margins to factory loadings and expects LFAB loadings to increase over time."
+   }
+  ]
+ }
+}
